@@ -1,0 +1,3445 @@
+{
+  "spiel_id": "sternenschweif",
+  "spiel_name": "Sternenschweif",
+  "aktuelle_version": "v1.8",
+  "github_url": "https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md",
+  "versionen": [
+    {
+      "version": "v1.8",
+      "datum": "20.12.2026",
+      "titel": "Speerwurf, Eigenschaften bei Verbündeten und Kampf-AP im Probenlog",
+      "text": "44 von 236 im Spiel geprüft, 100 nicht gezielt prüfbar, 92 offen. Bei 191 ist der Diebstahl bestätigt.\n- Speerwürfe verwenden in ALLES das Talent Wurfwaffen (Nr. 387).\n- Nachbesserung bei Nr. 188. Eigenschaften seid gelesen funktioniert ab WICHTIG auf beiden Feldern eines Verbündeten.\n- Der Probenlog zeigt nach der AP-Verteilung die Summe und den Anteil je Empfänger, auch im Original mit Probenlog.\n- TEST maximiert die gewürfelte Gegnerzahl bei Zufallskämpfen. Die Gegnerart bleibt zufällig. Die Kampfliste kann weniger Gegner enthalten.\n- Die Anleitung zur Routenplanung (Nr. 170) ist nachgebessert.\n- Die Anleitung zu den Lagerwachen (Nr. 191) ist nachgebessert.",
+      "korrekturen": [
+        {
+          "nr": "170",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "188",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "191",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "387",
+          "art": "neu"
+        }
+      ]
+    },
+    {
+      "version": "v1.7",
+      "datum": "19.12.2026",
+      "titel": "Zauberproben für Blitz und Spurlos, Aufstieg nach Typwechsel und Zufallskämpfe im Probenlog",
+      "text": "- Andrean hat 38 von 235 Korrekturen im Spiel geprüft. Für den bisherigen Stand von 233 gilt die folgende Aufteilung. 38 sind bestätigt, 93 nicht gezielt prüfbar, 102 noch offen. Dazu kommen zwei offene Korrekturen in ALLES. Das ergibt 38 + 93 + 104 = 235.\n- Blitz dich find verwendet in ALLES die normale Heldenzauberprobe (Nr. 385).\n- Spurlos prüft in ALLES ebenfalls die Zauberfertigkeit (Nr. 386).\n- Nachbesserung bei Nr. 372. Beim Aufstieg verlieren Nichtzauberer unbrauchbare alte Zauberversuche.\n- Das Probenlog zeigt auch erfolglose Begegnungswürfe, die Kampfnummer bei Ereignissen und die Wirkung von Gegnerzaubern. Die Gegenüberstellung erklärt die Unterschiede zur Schicksalsklinge.\n- Die Zauberliste erläutert, warum die Elfen auf Weg 7 keinen Balsam wählen. Nachbesserung der Prüfanleitung für Nr. 111 mit einem eigenen Testweg in TEST.",
+      "korrekturen": [
+        {
+          "nr": "111",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "372",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "385",
+          "art": "neu"
+        },
+        {
+          "nr": "386",
+          "art": "neu"
+        }
+      ]
+    },
+    {
+      "version": "v1.6",
+      "datum": "16.12.2026",
+      "titel": "Shurin, Selbstziele, Blaue Keuche, Gardianum und Wegnummern im Probenlog",
+      "text": "- Andrean hat 29 von 233 Änderungen im Spiel bestätigt. 91 sind prüfbar und noch offen, 113 nicht gezielt prüfbar.\n- Wiederholte Einnahme von Shurinknollengift während der Erholung vergiftet erneut (ALLES, Nr. 382).\n- Unzulässige Selbstziele im Kampf erhalten eine Meldung (ALLES, Nr. 383).\n- Bei Dumpfschädel beträgt die Chance auf Blaue Keuche fünf Prozent (ALLES, Nr. 384).\n- Nachbesserung beim Zurückblättern in der Warenauswahl (ALLES, Nr. 24).\n- Nachbesserung am persönlichen Gardianum gegen Fulminictus und Ignifaxius anderer Helden (ab WICHTIG, Nr. 378).\n- Das Probenlog zeigt Weg, Dungeon oder Ebene und angeforderten Kampfklang. Die Steigerungsliste erläutert die automatische Wahl. TEST erleichtert die Klangprüfung bei über 20 SP.",
+      "korrekturen": [
+        {
+          "nr": "378",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "24",
+          "art": "nachgebessert"
+        },
+        {
+          "nr": "382",
+          "art": "neu"
+        },
+        {
+          "nr": "383",
+          "art": "neu"
+        },
+        {
+          "nr": "384",
+          "art": "neu"
+        }
+      ]
+    },
+    {
+      "version": "v1.5",
+      "datum": "11.12.2026",
+      "titel": "Prüfanleitung je Nummer, Probenlog wie in der Schicksalsklinge, Listen, Testfassung",
+      "text": "Andrean hat mit Sternenschweif begonnen und die ersten Korrekturen bestätigt – vielen Dank! Für seine Testrunde gibt es jetzt dieselben Hilfsmittel wie für die Schicksalsklinge.\n- „So prüfst du es“ bei jeder Nummer: wo im Spiel, was man tut, was das Original zeigt, was mit Fix anders ist und welche Probenlog-Zeile es zeigt. Was sich im Spiel nicht gezielt zeigen lässt, ist so markiert, mit kurzer Begründung. Der Stand steht unten unter Teststand.\n- Probenlog wie in der Schicksalsklinge: zusätzlich jeder Treffer mit Schaden (Helden und Gegner, Nah- und Fernkampf, kritischer Treffer), Zauberschaden mit Feuerbann und Gardianum, Gegnerzauber mit Probe, Gardianum-Schild, freier Gegenschlag und Patzerfolge, Tür aufbrechen, gewürfelte Gegnerzahl, Überfallwurf im Lager, Zufallsbegegnungen auf Reisen, Krankheitsprobe, Ansteckung und täglicher Krankheitsverlauf, Wundfieber, Regeneration im Schlaf, Göttergunst, Schaden durch Fallen, Stürze und Steinschlag, Wunderwurf im Tempel und der nächtliche Dieb in der Herberge. Die Würfe laufen weiter genau wie im Original (in zwölf Wiederholungsläufen nachgeprüft). Neue Filter „Kampf“ und „Ereignisse“ in der HTML-Seite.\n- Listen in Analyse/: Talente, Zauber mit den Spruchbüchern der Gegner, Gegenstände (mit Werten und Besonderheiten wie Zuschlägen gegen bestimmte Gegner) und eine Kampfliste (Auszug aus FIGHT.LST: wo und wann jeder Kampf ausgelöst wird, auch welche nie vorkommen), je als .md und .json.\n- Testfassung SCHWEIF_TEST_CHANCEN (siehe Tabelle oben): seltene Ereignisse gezielt erreichbar, nur zum Prüfen.\n- Rückfragen von Andrean: Nr. 130, 131 und 95 hatten falsche Beschreibungen (berichtigt). Bei Nr. 131 gab unsere Behebung beim Lotosgift eine leere Flasche zurück, das war falsch und ist zurückgenommen. Nr. 165 (Import: Wasserschlauch auf Rucksackplatz 1 weg) war unwirksam behoben und ist jetzt repariert. Nr. 48 und 148 sind im Spiel nicht erreichbar. Die Meldung „MR sinkt um 2“ beim Menchalkaktus (Nr. 369) ist gewollt.\n- Neu behoben: Spielmodus „Fortgeschritten“ geht beim Import einer Schicksalsklinge-Gruppe verloren – Nr. 379 (WICHTIG, gemeldet von Andrean); Umschalttaste schluckt beim Speichern den ersten Buchstaben – Nr. 380 (ALLES, Komfort, Wunsch von Andrean); Pelz abfackeln in der Zwergenbinge nimmt den falschen Gegenstand – Nr. 381 (WICHTIG).\n- Bei der Durchsicht berichtigt: Nr. 197 setzte die Blickrichtung nach dem Laden falsch, Nr. 120 verbot abtrünnigen Helden drei Zauber ganz, Nr. 15 las ein Fach zu weit (alle drei jetzt richtig). Bei Nr. 352 (Lagergebühr) gilt eine bekannte Grenze, siehe dort.\nSpielstände bleiben kompatibel, die Standard-EXE bleibt bytegleich.",
+      "korrekturen": [
+        {
+          "nr": "352",
+          "art": "neu"
+        },
+        {
+          "nr": "369",
+          "art": "neu"
+        },
+        {
+          "nr": "381",
+          "art": "neu"
+        }
+      ]
+    },
+    {
+      "version": "v1.4",
+      "datum": "26.11.2026",
+      "titel": "Original mit Probenlog",
+      "text": "Auf Wunsch von Andrean im Crystals-Forum: das Spiel ganz ohne Fehlerbehebungen, nur mit Probenlog. So lässt sich das unveränderte Original beim Würfeln beobachten und mit den Bugfix-Fassungen vergleichen.\n- PATCHEN.bat erzeugt jetzt zusätzlich Build\\SCHWEIF_ORIGINAL_PROBENLOG.EXE, gestartet wird sie mit SCHWEIF_ORIGINAL_MIT_PROBENLOG_STARTEN.bat (Linux: bash Linux/starten.sh original). Das Probenlog ist dabei immer an.\n- Sie würfelt genau wie das Original: dieselben Zufallszahlen in derselben Reihenfolge (geprüft mit zwölf Wiederholungsläufen, u. a. Kampf, Lager, Landreise und Dungeon). Alle Zusatzfunktionen und Behebungen sind aus, die CD-Prüfung bleibt wie im Original.\n- Die Fehlerbehebungen selbst sind unverändert (WICHTIG und ALLES wie in 1.3).\nSpielstände bleiben kompatibel, die Standard-EXE bleibt bytegleich.",
+      "korrekturen": []
+    },
+    {
+      "version": "v1.3",
+      "datum": "05.11.2026",
+      "titel": "Probenlog zeigt den Stufenanstieg",
+      "text": "Auf Wunsch von Andrean im Crystals-Forum: Das Probenlog zeigt jetzt auch alle Würfe beim Stufenanstieg. Die Würfe selbst laufen genau wie bisher, mit denselben Zufallszahlen in derselben Reihenfolge. Spielstände bleiben kompatibel, die Standard-EXE bleibt bytegleich.\n- Talente und Zauber: jeder Steigerungsversuch mit altem Wert, Wurf und Ergebnis, auch beim automatischen Steigern. Gut zu sehen: Das Spiel würfelt dafür eine gleichverteilte Zahl von 2 bis 12 (ab Wert 11: 3 bis 18), nicht 2W6 bzw. 3W6\n- Eigenschaften: die gesteigerte positive Eigenschaft und beim Senken der negativen Eigenschaft alle drei W20\n- LE und AE: der LE-Wurf (bei Zauberkundigen W6 + 2 Punkte für LE und AE) und beim Magier der Tausch von 10 Zaubersteigerungen gegen AE\n- Probenlog-Fenster, Linux-Anzeige und HTML-Seite kennen die neuen Zeilen, die HTML-Seite hat dafür den Filter „Stufenanstieg“",
+      "korrekturen": []
+    },
+    {
+      "version": "v1.2.1",
+      "datum": "01.11.2026",
+      "titel": "Startdateien repariert",
+      "text": "Keine Änderung am Spiel, die EXEs sind dieselben wie in 1.2. Die Windows-Startdateien schließen beim Kopieren des Spielordners jetzt den Bugfix-Ordner selbst aus. Lag das Paket im Spielordner, kopierte es sich sonst immer tiefer in sich hinein, und DOSBox startete nicht (gemeldet von Andrean im Crystals-Forum für die Schicksalsklinge). Unter Linux ist dasselbe für einen Clone im Spielordner abgesichert.",
+      "korrekturen": []
+    },
+    {
+      "version": "v1.2",
+      "datum": "31.10.2026",
+      "titel": "Probenlog",
+      "text": "Wie in der Schicksalsklinge 1.3, auf vielfachen Wunsch aus dem Crystals-DSA-Forum: Jetzt sieht man, was das Spiel würfelt. Jede Probe erscheint live in einem zweiten Fenster neben dem Spiel und wird mitgeschrieben, auch die versteckten Proben, die man sonst nie mitbekommt. Gestartet wird das mit SCHWEIF_FIX_WICHTIG_MIT_PROBENLOG_STARTEN.bat (Linux: bash Linux/starten.sh wichtig log). Ohne diese Startdatei läuft alles wie bisher. Beschreibung: Probenlog/LIESMICH.md. Keine neuen Fehlerbehebungen.\n- Eigenschaftsproben (MU, KL, KK …) mit Wert, Zuschlag, W20 und Ergebnis\n- Talent- und Zauberproben mit Talent bzw. Zauber, Talentwert, Zuschlag, den drei Eigenschaften und jedem der drei W20, dazu die Restpunkte\n- Fernkampf und jede Attacke und Parade im Kampf, von Helden und Gegnern\n- Probenlog/Probenlog_Sternenschweif.html zeigt eine Sitzung hinterher als Tabelle mit Erfolgsquote je Held, Talent und Zauber (in Chrome/Edge auch live)\n- Windows: Die Startdateien kopieren den Spielordner jetzt in den Spielstand-Ordner und nehmen diesen als Laufwerk C:. Die DOSBox von GOG kann kein Overlay-Laufwerk, dadurch landeten bisher Spielstände im Spielordner statt im Spielstand-Ordner\n- Linux: Ablageordner für Spielstände (ABLAGE=), Overlay mit DOSBox Staging, Vollbild, Tempo und dauerhafte Einstellungen in Linux/starten.conf, siehe Linux/LIESMICH.md\n- Die Proben laufen exakt gleich ab (gleich viele Würfe in derselben Reihenfolge), das Spielstandformat ist unverändert. Damals im Spiel noch ungetestet (heutiger Stand: Teststand)",
+      "korrekturen": []
+    },
+    {
+      "version": "v1.1.1",
+      "datum": "31.10.2026",
+      "titel": "Unterstützung für Linux (patchen.sh, starten.sh)",
+      "text": "Keine neuen Fehlerbehebungen, die Bugfix-EXEs sind Byte für Byte dieselben wie in Version 1.1. Neu ist die Unterstützung für Linux:\n- Linux-Skripte im Ordner Linux/: patchen.sh erzeugt die Bugfix-Fassungen aus der eigenen GOG-Fassung (gleiche Prüfsummen wie unter Windows), starten.sh wichtig|alles startet sie in DOSBox. Dazu Patch/patchen.py als Gegenstück zu patchen.ps1\n- Das Bright-Eyes-Repository von Henne direkt verlinkt",
+      "korrekturen": []
+    },
+    {
+      "version": "v1.1",
+      "datum": "30.10.2026",
+      "titel": "Zauber laut Lösungsbuch: Visibili für die ganze Gruppe und Gardianum",
+      "text": "Abgleich mit der Zauberliste im Lösungsbuch zur Schicksalsklinge. Zauber, die dort beschrieben sind, im Spiel aber nichts oder zu wenig tun:\n- Visibili macht die ganze Gruppe unsichtbar, wie das Lösungsbuch zur Schicksalsklinge den Zauber beschreibt. Sind alle Helden unsichtbar, fällt der Kampf aus. Bisher wurde nur der Zaubernde unsichtbar, und in einer Gruppe gab es trotzdem jeden Kampf (Wunsch aus dem Crystals-Forum) – Nr. 377 (WICHTIG)\n- Gardianum schützt jetzt. Der Schild (Stufe + eingesetzte AE) fängt feindliche Fulminictus und Ignifaxius ab, bis er verbraucht ist. Bisher kostete er nur AE – Nr. 378 (WICHTIG)",
+      "korrekturen": [
+        {
+          "nr": "377",
+          "art": "neu"
+        },
+        {
+          "nr": "378",
+          "art": "neu"
+        }
+      ]
+    },
+    {
+      "version": "v1.0",
+      "datum": "29.10.2026",
+      "titel": "Erste Veröffentlichung der Bugfix-Fassung (225 behobene Fehler)",
+      "text": "- Orks im Gefängnis werfen die abgenommene Ausrüstung nicht mehr weg, sie liegt danach in den Truhen – Nr. 212\n- Lagerhaus: der Warenwert verdoppelt sich nicht mehr bei jedem Einlagern, die Lagerkosten explodieren nicht – Nr. 352\n- Laden und fahrender Händler: man zahlt nur noch für die Ware, die man auch bekommt (auch Nr. 20) – Nr. 84\n- Kräuterwirkungen verfallen wieder ordentlich, die Werte kippen nicht mehr – Nr. 369\n- Der Kampf gegen Horriphobus endet wieder – Nr. 364\n- Schlüsselbund: kein Absturz mehr ab 18 Schlüsseln, kein verschwundener Schlüssel beim Abnehmen (auch Nr. 362) – Nr. 14\n- Eine leere Gruppe hängt das Spiel nicht mehr auf – Nr. 363\n- Herberge: eine abgebrochene Umbuchung behält das alte Zimmer – Nr. 155 ✅ im Spiel getestet\n- Kein Sprung auf 42,9 Millionen Dukaten mehr, wenn das Geld unter null fällt (Exploit) – Nr. 25",
+      "korrekturen": [
+        {
+          "nr": "1",
+          "art": "neu"
+        },
+        {
+          "nr": "2",
+          "art": "neu"
+        },
+        {
+          "nr": "4",
+          "art": "neu"
+        },
+        {
+          "nr": "5",
+          "art": "neu"
+        },
+        {
+          "nr": "6",
+          "art": "neu"
+        },
+        {
+          "nr": "8",
+          "art": "neu"
+        },
+        {
+          "nr": "12",
+          "art": "neu"
+        },
+        {
+          "nr": "13",
+          "art": "neu"
+        },
+        {
+          "nr": "14",
+          "art": "neu"
+        },
+        {
+          "nr": "18",
+          "art": "neu"
+        },
+        {
+          "nr": "20",
+          "art": "neu"
+        },
+        {
+          "nr": "25",
+          "art": "neu"
+        },
+        {
+          "nr": "32",
+          "art": "neu"
+        },
+        {
+          "nr": "37",
+          "art": "neu"
+        },
+        {
+          "nr": "39",
+          "art": "neu"
+        },
+        {
+          "nr": "43",
+          "art": "neu"
+        },
+        {
+          "nr": "45",
+          "art": "neu"
+        },
+        {
+          "nr": "51",
+          "art": "neu"
+        },
+        {
+          "nr": "59",
+          "art": "neu"
+        },
+        {
+          "nr": "63",
+          "art": "neu"
+        },
+        {
+          "nr": "71",
+          "art": "neu"
+        },
+        {
+          "nr": "72",
+          "art": "neu"
+        },
+        {
+          "nr": "77",
+          "art": "neu"
+        },
+        {
+          "nr": "78",
+          "art": "neu"
+        },
+        {
+          "nr": "79",
+          "art": "neu"
+        },
+        {
+          "nr": "84",
+          "art": "neu"
+        },
+        {
+          "nr": "93",
+          "art": "neu"
+        },
+        {
+          "nr": "94",
+          "art": "neu"
+        },
+        {
+          "nr": "98",
+          "art": "neu"
+        },
+        {
+          "nr": "102",
+          "art": "neu"
+        },
+        {
+          "nr": "106",
+          "art": "neu"
+        },
+        {
+          "nr": "109",
+          "art": "neu"
+        },
+        {
+          "nr": "110",
+          "art": "neu"
+        },
+        {
+          "nr": "111",
+          "art": "neu"
+        },
+        {
+          "nr": "114",
+          "art": "neu"
+        },
+        {
+          "nr": "118",
+          "art": "neu"
+        },
+        {
+          "nr": "119",
+          "art": "neu"
+        },
+        {
+          "nr": "120",
+          "art": "neu"
+        },
+        {
+          "nr": "121",
+          "art": "neu"
+        },
+        {
+          "nr": "122",
+          "art": "neu"
+        },
+        {
+          "nr": "123",
+          "art": "neu"
+        },
+        {
+          "nr": "124",
+          "art": "neu"
+        },
+        {
+          "nr": "126",
+          "art": "neu"
+        },
+        {
+          "nr": "127",
+          "art": "neu"
+        },
+        {
+          "nr": "128",
+          "art": "neu"
+        },
+        {
+          "nr": "129",
+          "art": "neu"
+        },
+        {
+          "nr": "130",
+          "art": "neu"
+        },
+        {
+          "nr": "134",
+          "art": "neu"
+        },
+        {
+          "nr": "135",
+          "art": "neu"
+        },
+        {
+          "nr": "138",
+          "art": "neu"
+        },
+        {
+          "nr": "140",
+          "art": "neu"
+        },
+        {
+          "nr": "143",
+          "art": "neu"
+        },
+        {
+          "nr": "144",
+          "art": "neu"
+        },
+        {
+          "nr": "145",
+          "art": "neu"
+        },
+        {
+          "nr": "146",
+          "art": "neu"
+        },
+        {
+          "nr": "149",
+          "art": "neu"
+        },
+        {
+          "nr": "151",
+          "art": "neu"
+        },
+        {
+          "nr": "153",
+          "art": "neu"
+        },
+        {
+          "nr": "154",
+          "art": "neu"
+        },
+        {
+          "nr": "155",
+          "art": "neu"
+        },
+        {
+          "nr": "157",
+          "art": "neu"
+        },
+        {
+          "nr": "159",
+          "art": "neu"
+        },
+        {
+          "nr": "160",
+          "art": "neu"
+        },
+        {
+          "nr": "161",
+          "art": "neu"
+        },
+        {
+          "nr": "165",
+          "art": "neu"
+        },
+        {
+          "nr": "166",
+          "art": "neu"
+        },
+        {
+          "nr": "170",
+          "art": "neu"
+        },
+        {
+          "nr": "173",
+          "art": "neu"
+        },
+        {
+          "nr": "174",
+          "art": "neu"
+        },
+        {
+          "nr": "179",
+          "art": "neu"
+        },
+        {
+          "nr": "180",
+          "art": "neu"
+        },
+        {
+          "nr": "182",
+          "art": "neu"
+        },
+        {
+          "nr": "183",
+          "art": "neu"
+        },
+        {
+          "nr": "185",
+          "art": "neu"
+        },
+        {
+          "nr": "186",
+          "art": "neu"
+        },
+        {
+          "nr": "187",
+          "art": "neu"
+        },
+        {
+          "nr": "188",
+          "art": "neu"
+        },
+        {
+          "nr": "191",
+          "art": "neu"
+        },
+        {
+          "nr": "192",
+          "art": "neu"
+        },
+        {
+          "nr": "193",
+          "art": "neu"
+        },
+        {
+          "nr": "194",
+          "art": "neu"
+        },
+        {
+          "nr": "196",
+          "art": "neu"
+        },
+        {
+          "nr": "197",
+          "art": "neu"
+        },
+        {
+          "nr": "199",
+          "art": "neu"
+        },
+        {
+          "nr": "203",
+          "art": "neu"
+        },
+        {
+          "nr": "204",
+          "art": "neu"
+        },
+        {
+          "nr": "206",
+          "art": "neu"
+        },
+        {
+          "nr": "207",
+          "art": "neu"
+        },
+        {
+          "nr": "208",
+          "art": "neu"
+        },
+        {
+          "nr": "212",
+          "art": "neu"
+        },
+        {
+          "nr": "213",
+          "art": "neu"
+        },
+        {
+          "nr": "214",
+          "art": "neu"
+        },
+        {
+          "nr": "215",
+          "art": "neu"
+        },
+        {
+          "nr": "216",
+          "art": "neu"
+        },
+        {
+          "nr": "220",
+          "art": "neu"
+        },
+        {
+          "nr": "353",
+          "art": "neu"
+        },
+        {
+          "nr": "354",
+          "art": "neu"
+        },
+        {
+          "nr": "356",
+          "art": "neu"
+        },
+        {
+          "nr": "357",
+          "art": "neu"
+        },
+        {
+          "nr": "361",
+          "art": "neu"
+        },
+        {
+          "nr": "362",
+          "art": "neu"
+        },
+        {
+          "nr": "363",
+          "art": "neu"
+        },
+        {
+          "nr": "364",
+          "art": "neu"
+        },
+        {
+          "nr": "368",
+          "art": "neu"
+        },
+        {
+          "nr": "370",
+          "art": "neu"
+        },
+        {
+          "nr": "374",
+          "art": "neu"
+        },
+        {
+          "nr": "375",
+          "art": "neu"
+        },
+        {
+          "nr": "379",
+          "art": "neu"
+        },
+        {
+          "nr": "7",
+          "art": "neu"
+        },
+        {
+          "nr": "9",
+          "art": "neu"
+        },
+        {
+          "nr": "10",
+          "art": "neu"
+        },
+        {
+          "nr": "11",
+          "art": "neu"
+        },
+        {
+          "nr": "15",
+          "art": "neu"
+        },
+        {
+          "nr": "16",
+          "art": "neu"
+        },
+        {
+          "nr": "17",
+          "art": "neu"
+        },
+        {
+          "nr": "21",
+          "art": "neu"
+        },
+        {
+          "nr": "22",
+          "art": "neu"
+        },
+        {
+          "nr": "24",
+          "art": "neu"
+        },
+        {
+          "nr": "26",
+          "art": "neu"
+        },
+        {
+          "nr": "27",
+          "art": "neu"
+        },
+        {
+          "nr": "29",
+          "art": "neu"
+        },
+        {
+          "nr": "31",
+          "art": "neu"
+        },
+        {
+          "nr": "33",
+          "art": "neu"
+        },
+        {
+          "nr": "34",
+          "art": "neu"
+        },
+        {
+          "nr": "36",
+          "art": "neu"
+        },
+        {
+          "nr": "38",
+          "art": "neu"
+        },
+        {
+          "nr": "41",
+          "art": "neu"
+        },
+        {
+          "nr": "42",
+          "art": "neu"
+        },
+        {
+          "nr": "44",
+          "art": "neu"
+        },
+        {
+          "nr": "46",
+          "art": "neu"
+        },
+        {
+          "nr": "47",
+          "art": "neu"
+        },
+        {
+          "nr": "48",
+          "art": "neu"
+        },
+        {
+          "nr": "49",
+          "art": "neu"
+        },
+        {
+          "nr": "50",
+          "art": "neu"
+        },
+        {
+          "nr": "52",
+          "art": "neu"
+        },
+        {
+          "nr": "53",
+          "art": "neu"
+        },
+        {
+          "nr": "54",
+          "art": "neu"
+        },
+        {
+          "nr": "55",
+          "art": "neu"
+        },
+        {
+          "nr": "56",
+          "art": "neu"
+        },
+        {
+          "nr": "57",
+          "art": "neu"
+        },
+        {
+          "nr": "58",
+          "art": "neu"
+        },
+        {
+          "nr": "60",
+          "art": "neu"
+        },
+        {
+          "nr": "61",
+          "art": "neu"
+        },
+        {
+          "nr": "62",
+          "art": "neu"
+        },
+        {
+          "nr": "65",
+          "art": "neu"
+        },
+        {
+          "nr": "67",
+          "art": "neu"
+        },
+        {
+          "nr": "68",
+          "art": "neu"
+        },
+        {
+          "nr": "73",
+          "art": "neu"
+        },
+        {
+          "nr": "74",
+          "art": "neu"
+        },
+        {
+          "nr": "75",
+          "art": "neu"
+        },
+        {
+          "nr": "76",
+          "art": "neu"
+        },
+        {
+          "nr": "80",
+          "art": "neu"
+        },
+        {
+          "nr": "81",
+          "art": "neu"
+        },
+        {
+          "nr": "82",
+          "art": "neu"
+        },
+        {
+          "nr": "83",
+          "art": "neu"
+        },
+        {
+          "nr": "85",
+          "art": "neu"
+        },
+        {
+          "nr": "86",
+          "art": "neu"
+        },
+        {
+          "nr": "87",
+          "art": "neu"
+        },
+        {
+          "nr": "88",
+          "art": "neu"
+        },
+        {
+          "nr": "89",
+          "art": "neu"
+        },
+        {
+          "nr": "90",
+          "art": "neu"
+        },
+        {
+          "nr": "91",
+          "art": "neu"
+        },
+        {
+          "nr": "92",
+          "art": "neu"
+        },
+        {
+          "nr": "95",
+          "art": "neu"
+        },
+        {
+          "nr": "97",
+          "art": "neu"
+        },
+        {
+          "nr": "99",
+          "art": "neu"
+        },
+        {
+          "nr": "101",
+          "art": "neu"
+        },
+        {
+          "nr": "103",
+          "art": "neu"
+        },
+        {
+          "nr": "104",
+          "art": "neu"
+        },
+        {
+          "nr": "105",
+          "art": "neu"
+        },
+        {
+          "nr": "107",
+          "art": "neu"
+        },
+        {
+          "nr": "108",
+          "art": "neu"
+        },
+        {
+          "nr": "112",
+          "art": "neu"
+        },
+        {
+          "nr": "115",
+          "art": "neu"
+        },
+        {
+          "nr": "116",
+          "art": "neu"
+        },
+        {
+          "nr": "125",
+          "art": "neu"
+        },
+        {
+          "nr": "131",
+          "art": "neu"
+        },
+        {
+          "nr": "132",
+          "art": "neu"
+        },
+        {
+          "nr": "133",
+          "art": "neu"
+        },
+        {
+          "nr": "136",
+          "art": "neu"
+        },
+        {
+          "nr": "139",
+          "art": "neu"
+        },
+        {
+          "nr": "141",
+          "art": "neu"
+        },
+        {
+          "nr": "142",
+          "art": "neu"
+        },
+        {
+          "nr": "147",
+          "art": "neu"
+        },
+        {
+          "nr": "148",
+          "art": "neu"
+        },
+        {
+          "nr": "150",
+          "art": "neu"
+        },
+        {
+          "nr": "152",
+          "art": "neu"
+        },
+        {
+          "nr": "158",
+          "art": "neu"
+        },
+        {
+          "nr": "162",
+          "art": "neu"
+        },
+        {
+          "nr": "163",
+          "art": "neu"
+        },
+        {
+          "nr": "164",
+          "art": "neu"
+        },
+        {
+          "nr": "167",
+          "art": "neu"
+        },
+        {
+          "nr": "168",
+          "art": "neu"
+        },
+        {
+          "nr": "169",
+          "art": "neu"
+        },
+        {
+          "nr": "171",
+          "art": "neu"
+        },
+        {
+          "nr": "172",
+          "art": "neu"
+        },
+        {
+          "nr": "176",
+          "art": "neu"
+        },
+        {
+          "nr": "178",
+          "art": "neu"
+        },
+        {
+          "nr": "181",
+          "art": "neu"
+        },
+        {
+          "nr": "184",
+          "art": "neu"
+        },
+        {
+          "nr": "189",
+          "art": "neu"
+        },
+        {
+          "nr": "190",
+          "art": "neu"
+        },
+        {
+          "nr": "195",
+          "art": "neu"
+        },
+        {
+          "nr": "198",
+          "art": "neu"
+        },
+        {
+          "nr": "200",
+          "art": "neu"
+        },
+        {
+          "nr": "201",
+          "art": "neu"
+        },
+        {
+          "nr": "202",
+          "art": "neu"
+        },
+        {
+          "nr": "209",
+          "art": "neu"
+        },
+        {
+          "nr": "211",
+          "art": "neu"
+        },
+        {
+          "nr": "218",
+          "art": "neu"
+        },
+        {
+          "nr": "219",
+          "art": "neu"
+        },
+        {
+          "nr": "222",
+          "art": "neu"
+        },
+        {
+          "nr": "224",
+          "art": "neu"
+        },
+        {
+          "nr": "227",
+          "art": "neu"
+        },
+        {
+          "nr": "230",
+          "art": "neu"
+        },
+        {
+          "nr": "231",
+          "art": "neu"
+        },
+        {
+          "nr": "232",
+          "art": "neu"
+        },
+        {
+          "nr": "300",
+          "art": "neu"
+        },
+        {
+          "nr": "301",
+          "art": "neu"
+        },
+        {
+          "nr": "304",
+          "art": "neu"
+        },
+        {
+          "nr": "307",
+          "art": "neu"
+        },
+        {
+          "nr": "351",
+          "art": "neu"
+        },
+        {
+          "nr": "366",
+          "art": "neu"
+        },
+        {
+          "nr": "372",
+          "art": "neu"
+        },
+        {
+          "nr": "380",
+          "art": "neu"
+        }
+      ]
+    }
+  ],
+  "korrekturen": [
+    {
+      "nr": "6",
+      "titel": "Orks werfen abgenommene Ausrüstung weg (wie Nr. 212)",
+      "was_war_falsch": "Was die Orks bei der Gefangennahme abnehmen, ist für immer weg, die Truhen mit der Ausrüstung sind leer.",
+      "so_pruefst_du_es": "Gleicher Schalter und gleiche Stelle wie Nr. 212 (FIX_0006 = FIX_0212), also auch dieselbe Prüfung: Gefangennahme durch das Orkheer, danach die Truhen im Orkgefängnis und in Ebene 3 öffnen (siehe Nr. 212). Im Original sind sie leer, mit Fix liegen Kräuter, Tränke, Magisches, Rüstungen und der Rest wieder darin. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "12",
+      "titel": "Orkgefängnis: bei Alarm zwei Kämpfe hintereinander",
+      "was_war_falsch": "Auf einem Feld im Orkgefängnis folgt nach einem Alarm-Kampf sofort ein zweiter, auch nach Flucht oder Niederlage.",
+      "so_pruefst_du_es": "Im Spiel nicht erreichbar. Der doppelte Kampf entsteht nur im Alarmzweig auf Feld (18,15) im Orkgefängnis (Dungeon 7), aber der Alarm-Merker g_dng07_alarm wird nirgends gesetzt (in Dungeon 7 rufen die Lärmfelder nur die leere blut_nop). Mit Testhilfe: bei Alarm im Original zwei Ork-Kämpfe direkt nacheinander, auch nach Flucht oder Niederlage im ersten; mit Fix nur einer. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "13",
+      "titel": "Höhlenspinnen kommen bis zur Nestzerstörung wieder",
+      "was_war_falsch": "Die Höhlenspinnen im Orkgefängnis greifen bei jedem Betreten des Feldes erneut an, bis das Nest zerstört ist.",
+      "so_pruefst_du_es": "Orkgefängnis (Dungeon 7), Spinnenfeld (1,36): Die Höhlenspinnen greifen in beiden Fassungen bei jedem Betreten wieder an, bis das Nest auf (2,37) zerstört ist. Der Fix ändert daran nichts, er meldet nur „Kampf hat stattgefunden“ (ret = 1); dasselbe gilt für die Schröterfelder (27,20–22), (29,23–25), (23–24,28–29) und den Orkkampf auf (10,13). Sichtbar wäre höchstens, dass die Gruppe nach dem Kampf stehen bleibt und nicht weiterläuft. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "59",
+      "titel": "NSC verlässt die Gruppe ohne Abschiedstext",
+      "was_war_falsch": "Ist ein NSC im Gewölbe des Namenlosen-Kults unter Tjolmar nicht handlungsfähig, verlässt er die Gruppe kommentarlos.",
+      "so_pruefst_du_es": "Tjolmar, Gewölbe: mit einem NSC in der Gruppe (nicht NSC 2), der nicht handlungsfähig ist (z. B. bewusstlos), die Treppe zur dritten Ebene (Gewölbe des Namenlosen-Kults) hinabsteigen. Im Original ist der NSC wortlos weg. Mit Fix kommt „KLARE SACHE. IN DIESEM UNHEIMLICHEN GEMÄUER WÄRE … NUR EINE LAST. IHR LASST … HIER.“ offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "102",
+      "titel": "Gewölbe des Namenlosen: Ereignisse zufällig",
+      "was_war_falsch": "Im Gewölbe des Namenlosen-Kults unter Tjolmar werden Zufallsbegegnungen und Kartenereignisse manchmal zufällig ausgelöst oder unterdrückt.",
+      "so_pruefst_du_es": "Gewölbe des Namenlosen-Kults (Dungeon 3), auf neue Felder ohne Ereignis gehen. Mit Fix kommt auf jedem neuen leeren Feld mit 2 % „… HAT EINE GEHEIMTÜR ENTDECKT, ABER IHR KÖNNT DEN ÖFFNUNGSMECHANISMUS NICHT FINDEN!“. Im Original hängt das vom Zufallsinhalt eines Registers ab und kommt praktisch nie oder ständig. Der zweite Teil (Versatz beim Teleport) wirkt nicht, weil die Karte 32×32 groß ist. Testhilfe: TEST-Fassung: Geheimtür-Vermutung zu 50 %. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "114",
+      "titel": "Lorenfahrt: Abspringen gefahrlos, aber ohne AP",
+      "was_war_falsch": "Beim Abspringen von der Lore in der Binge gibt es nie Schaden, aber auch nie Abenteuerpunkte.",
+      "so_pruefst_du_es": "Binge, Stollen mit Lorenbahn (Dungeon 12): Lore schmieren (Wagenschmiere) und fahren, bei „DIE LORE WIRD IMMER SCHNELLER. SOLL … ABSPRINGEN?“ mit Ja springen. Im Original ist die GE-Probe ohne Zuschlag, es gibt keinen Schaden und 0 AP. Mit Fix gilt GE +2/+3/+4 (je nach Sprungstelle 6/9/13), bei Misslingen 2/3/4 LE Schaden, und immer 6/9/13 AP. Probenlog: Eigenschaftsprobe GE (Zuschlag +0 im Original, +2/+3/+4 mit Fix). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "122",
+      "titel": "Ingerimms Schmiede: Meldung fehlt, „und“ falsch",
+      "was_war_falsch": "In Ingerimms Schmiede fehlt eine Meldung, und Aufzählungen von Heldennamen setzen das „und“ manchmal falsch.",
+      "so_pruefst_du_es": "Ingerimms Schmiede (Dungeon 16), geschlossene Steintür von innen: dreimal „VERSUCHEN, DIE TÜR ZU ÖFFNEN?“ (oder Foramen) wählen. Im Original endet das ohne Meldung, mit Fix kommt „LANGSAM WIRD EUCH KLAR, DASS IHR HIER UNTEN EINGESCHLOSSEN SEID …“. Zweiter Teil: Steht beim Schmieden des Golems mehr als ein Held ohne Lederhose/-stiefel/-wams in der Gruppe (z. B. die ersten beiden), nennt das Original „A, B“, der Fix „A und B“. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "123",
+      "titel": "Unendlich Geld aus Truhen",
+      "was_war_falsch": "Nimmt man aus einem Geldstapel in einer Truhe nur einen Teil, bekommt man trotzdem den ganzen Stapel gutgeschrieben – immer wieder.",
+      "so_pruefst_du_es": "Eine Truhe öffnen, die mehrere Dukaten als einen Geldeintrag enthält (Anzahl > 1). Den Eintrag wählen und bei der Mengenfrage 1 eingeben. Im Original wird der ganze Stapel gutgeschrieben, in der Truhe bleiben trotzdem n − 1, und das lässt sich bis zur leeren Truhe wiederholen. Mit Fix gibt es genau 1 Dukaten. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "140",
+      "titel": "Pelzwand: Abzug beim falschen Gegenstand",
+      "was_war_falsch": "An der kalten Pelzwand in der Binge wird beim falschen Gegenstand abgezogen, im schlimmsten Fall an einem Zauberwert des Helden.",
+      "so_pruefst_du_es": "Binge mit Feuerschlund und Pelzwänden (Dungeon 13), kalte Pelzwand. Ein Held ohne Wasserschlauch rutscht aus (GE-Probe +2 misslingt) und bekommt Pelz an die Finger, ein anderer Held trägt einen gefüllten Wasserschlauch. „WOLLT IHR DIE HÄNDE REINIGEN?“ mit Ja beantworten. Im Original bleibt der Schlauch voll, stattdessen sinkt beim Träger ein Wert vor dem Inventar (Zauberwert) bzw. ein fremder Stapel; mit Fix verliert der Wasserschlauch eine Füllung. Probenlog: Eigenschaftsprobe GE (+2). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "143",
+      "titel": "Zwergenbinge: Portal versetzt andere Teilgruppe",
+      "was_war_falsch": "Bei geteilter Gruppe kann das Portal in der Zwergenbinge eine andere Teilgruppe in eine falsche Zeile oder Wand versetzen.",
+      "so_pruefst_du_es": "Zwergenbinge (Dungeon 10): Gruppe teilen und Teilgruppe B innen auf (16,5) stellen. Teilgruppe A geht mit Goldschlüssel außen vor das Portal (12,4) und beantwortet „WOLLT IHR DIE BINGE BETRETEN?“ mit Nein. Im Original steht B danach auf (16,3), jede Gruppe in Zeile 5 wird versetzt. Mit Fix trifft das nur Gruppen auf (12,5)/(13,5). Beim Verlassen (13,4) gilt das Gleiche für Zeile 3. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "151",
+      "titel": "Zwergengrab: Frevel ohne Kriegsaxt",
+      "was_war_falsch": "Nimmt man im Zwergengrab der Binge die Kriegsaxt bei vollem Gepäck, zürnt Ingerimm, obwohl man die Axt gar nicht bekommt.",
+      "so_pruefst_du_es": "Binge, Stollen mit Lorenbahn (Dungeon 12), Steinhaufen mit Kriegsaxt („WOLLT IHR DIE AXT NEHMEN?“) mit Ja beantworten, während alle Rucksäcke voll sind. Im Original gibt es keine Axt, trotzdem gilt es als Frevel (Ingerimm −100): In Finsterkoppen öffnen die Zwerge danach nicht mehr („ES IST WOHL NIEMAND ZU HAUSE.“). Mit Fix bleibt die Axt liegen, ohne Folgen. Gegenprobe mit freiem Platz: Axt, Erdbeben-Text und Frevel. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "157",
+      "titel": "Orkfestung Ebene 3: ausgewürfelte Gegner fehlen",
+      "was_war_falsch": "Auf zwei Feldern der dritten Ebene der Orkfestung erscheinen ausgewürfelte Zusatzgegner nie, und nach manchen Kämpfen lösen Ereignisse zufällig aus.",
+      "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar. Behoben ist nur die Rückgabe nach dem Hallenkampf (u. a. (7,13)), dem Orkveteran (25,7)/(25,10) und der Mumie vor dem Sarkophag: Mit Fix bleibt die Gruppe nach diesen Kämpfen stehen. Die Kämpfe selbst und ihre Merker sind in beiden Fassungen gleich. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "160",
+      "titel": "Zwergenbinge: Gruppe falsch, fremder Gegenstand weg",
+      "was_war_falsch": "Nach der Altarvision in der Zwergenbinge passen aktive Gruppe und Gruppennummer nicht zusammen, und an der morschen Truhe kann ein fremder Gegenstand verloren gehen.",
+      "so_pruefst_du_es": "Zwergenbinge (Dungeon 10), morsche Truhe: In der Gruppe haben zwei Helden Dietriche, und der erste davon (in Gruppenreihenfolge) ist bewusstlos. Truhe öffnen. Im Original behält der Öffnende seine Dietriche, beim Bewusstlosen verschwindet der Gegenstand auf dem gleichen Platz; mit Fix sind die Dietriche des Öffnenden weg. Der erste Teil (Gruppennummer während der Altarvision) hat keine sicher erkennbare Folge. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "182",
+      "titel": "Orkfestung Ebene 1: Ereignisse zufällig",
+      "was_war_falsch": "Auf der ersten Ebene der Orkfestung werden Folgeereignisse und Zufallsbegegnungen falsch ausgelöst oder unterdrückt.",
+      "so_pruefst_du_es": "Im Spiel kaum sichtbar. Orkfestung Ebene 1 (Dungeon 6), Textfelder wie die große Halle (17,23): Im Original überschreibt die Kampfprüfung die Meldung „Ereignis behandelt“, und die Gruppe läuft nach dem Text weiter. Mit Fix bleibt sie auf dem Feld stehen. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "192",
+      "titel": "Bolzenfalle im Phex-Tempel tötet hintere Helden",
+      "was_war_falsch": "Die Bolzenfalle im Phex-Tempel trifft jeden weiteren Helden härter; ab dem dritten ist sie sicher tödlich.",
+      "so_pruefst_du_es": "Phex-Tempel in Tiefhusen (Dungeon 5): über (23,11) gehen (macht die Falle scharf), ohne Opfergabe auf (22,11) treten: „IHR SEID HEFTIG VON BOLZEN AUS DER WAND GETROFFEN WORDEN!“. Im Original wächst der Schaden von Held zu Held (erster etwa 21–36 LE, zweiter etwa 50–80, ab dem dritten tödlich). Mit Fix bekommt jeder Held 2 × (W6+6), also 14–24 LE. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "194",
+      "titel": "Orkfestung Ebene 3: Schaden bei jedem Betreten",
+      "was_war_falsch": "Auf einem Feld der dritten Ebene der Orkfestung nehmen die Helden bei jedem Betreten Schaden, und Ereignisse lösen teils zufällig aus.",
+      "so_pruefst_du_es": "Im Spiel kaum sichtbar. Behoben ist nur die überschriebene Rückgabe in Ebene 3 (Dungeon 8): Nach Textfeldern wie der Latrine bleibt die Gruppe mit Fix stehen. Der Schaden auf (2,19) („… WIRD SCHWER VON EINEM BOLZEN GETROFFEN …“, 8–15 LE) kommt in beiden Fassungen bei jedem Betreten, bis die Falle entschärft oder der Hebel umgelegt ist. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "199",
+      "titel": "Unrathaufen im Orkgefängnis: endlos Gegenstände",
+      "was_war_falsch": "Nach vier Funden im Unrathaufen des Orkgefängnisses bringt jede weitere Suche einen unbestimmten Gegenstand – beliebig oft, mit Absturzgefahr.",
+      "so_pruefst_du_es": "Orkgefängnis (Dungeon 7), Unrathaufen auf (26,21) oder (23,29): „WOLLT IHR DEN HAUFEN DENNOCH DURCHSUCHEN?“ mit Ja beantworten, bis vier Funde gemacht sind (je 5 %). Im Original bringt danach jede weitere Suche einen Fund mit unbestimmtem Gegenstand und Text (Absturzgefahr). Mit Fix kommt nur noch „IHR STOCHERT EIN WENIG IN DEM HAUFEN HERUM, KÖNNT ABER NICHTS VON INTERESSE ENTDECKEN.“ offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "203",
+      "titel": "Flammenschlüssel beliebig oft holbar",
+      "was_war_falsch": "Am aufgetauten Brunnen im Gewölbe unter Tjolmar kann man den Flammenschlüssel immer wieder nehmen.",
+      "so_pruefst_du_es": "Gewölbe unter Tjolmar, Ebene 1: nach dem Eisblock (Hartes schmelze, Kriegerin) beim Brunnen „IN DEM BECKEN SEHT IHR EINEN FLAMMENDROTEN SCHLÜSSEL. WOLLT IHR IHN AN EUCH NEHMEN?“ zuerst mit Nein beantworten, dann wiederkommen und Ja wählen. Im Original kommt die Frage danach immer wieder, und jedes Ja gibt einen weiteren Schlüssel. Mit Fix kommt danach nur „DER BRUNNEN SPRUDELT IN KLEINEN FONTÄNEN, SONST …“. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "204",
+      "titel": "Hesinde-Statue: geschwächter Held entgeht der Strafe",
+      "was_war_falsch": "An der Hesinde-Statue im Gewölbe unter Tjolmar bricht ein ausgewählter Held mit weniger als 7 LE nicht zusammen, sondern bekommt die Belohnung.",
+      "so_pruefst_du_es": "Hesinde-Ansehen ≥ 100, Gruppe ohne Zauberkundigen mit mindestens 4 AE. Gewölbe unter Tjolmar, Ebene 1, Hesinde-Statue (5,13): „… 7 LEBENSENERGIEPUNKTE ZU OPFERN?“ mit Ja beantworten und einen Helden mit weniger als 7 LE wählen. Im Original bekommt er die Belohnung (LE-Max −7, KL +2). Mit Fix bricht er zusammen („… BRICHT SCHREIEND VOR DER STATUE ZUSAMMEN …“, LE auf 1, AG +1). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "212",
+      "titel": "Orkgefängnis: beschlagnahmte Ausrüstung für immer weg",
+      "was_war_falsch": "Alles, was die Orks bei der Gefangennahme abnehmen (Kräuter, Tränke, Magisches, Rüstungen, Waffen), ist verloren – die Truhen damit sind leer.",
+      "so_pruefst_du_es": "Sich vom Orkheer gefangen nehmen lassen (Reiseereignis, ergeben oder kämpfen). Am ersten Tag in der Zelle nehmen die Orks alles ab. Nach der Flucht im Orkgefängnis die Truhen (10,18) (Rüstungen) und (27,2) (Kräuter, Tränke, Magisches) sowie in Ebene 3 die Ablage (3,29) (übrige Gegenstände) öffnen. Im Original sind sie leer, mit Fix ist dort die eigene Ausrüstung. Waffen tauchen in beiden Fassungen nicht wieder auf (siehe Befund). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "354",
+      "titel": "Phexhelm und Phexschild vervielfachen",
+      "was_war_falsch": "Gibt man Phexhelm und Phexschild einem abgetrennten Helden, behält er sie, und der Poltergeist legt trotzdem neue in die Truhe.",
+      "so_pruefst_du_es": "Phex-Tempel (Tiefhusen), Schatzkammer-Truhe (26,19): Phexhelm und Phexschild nehmen (der Poltergeist erscheint). Gruppe teilen, sodass ein Held der anderen Teilgruppe beide trägt, mit der Hauptgruppe warten, bis der Poltergeist kommt („IHR SEID SCHLAUER, ALS ICH DACHTE …“). Im Original behält der Held beide und die Truhe ist trotzdem wieder voll. Mit Fix sind Helm und Schild beim anderen Helden weg und genau einmal in der Truhe. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "357",
+      "titel": "Asthenilschwert per ESC behalten",
+      "was_war_falsch": "Mit ESC bei der Tauschfrage behält man Salamanderstein und Asthenilschwert, ohne dass es als Frevel gilt.",
+      "so_pruefst_du_es": "Ingerimms Schmiede (Dungeon 16), Truhe mit dem Salamanderstein (18,18): Bei „WOLLT IHR DEN STEIN NEHMEN?“ Ja wählen, bei „tauschen? / oder den Stein einfach mitnehmen?“ ESC drücken. Im Original öffnet sich die Ablage trotzdem, man nimmt den Stein ohne Frevel-Text, und der Golem gibt später zusätzlich das Asthenilschwert. Mit Fix bricht ESC ab, der Stein bleibt liegen. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "361",
+      "titel": "Volles Inventar: Asthenilring oder magischer Wasserschlauch weg",
+      "was_war_falsch": "Hat der Held keinen Platz, sind Asthenilring bzw. magischer Wasserschlauch ohne Meldung und für immer verloren.",
+      "so_pruefst_du_es": "Zwergenbinge (Dungeon 10), Kohlebecken (17,1) mit vollem Rucksack (bzw. an der Traglastgrenze) den Ring aus der Glut ziehen, die GE-Probe +4 gelingt. Im Original kommt der Text, aber der Ring fehlt, und das Becken liefert ihn nie wieder. Mit Fix nimmt ihn ein anderer Held bzw. es kommt die Frage zum Ablegen. Dasselbe gilt für den magischen Wasserschlauch beim Tauchen im vollen Becken (Dungeon 15, 1 % je Feld). Testhilfe: TEST-Fassung: Fund beim Tauchen fast immer. Probenlog: Eigenschaftsprobe GE (+4). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "368",
+      "titel": "Hesinde-Statue als AP-Quelle",
+      "was_war_falsch": "Lehnt man das Opfer an der Hesinde-Statue ab, bekommt jeder Held trotzdem 20 AP, beliebig oft.",
+      "so_pruefst_du_es": "Hesinde-Ansehen ≥ 100, Gewölbe unter Tjolmar, Ebene 1, Hesinde-Statue (5,13): die Opferfrage mit Nein beantworten, weggehen und wiederkommen. Im Original bekommt jeder Held bei jeder Ablehnung 20 AP, beliebig oft. Mit Fix gibt es AP nur nach einem Opfer, und danach reagiert die Statue nicht mehr. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "381",
+      "titel": "Zwergenbinge: Pelz abfackeln nimmt den falschen Gegenstand",
+      "was_war_falsch": "Bei „DAS ZEUG ABFACKELN?“ gibt das Spiel die Heldennummer statt des Inventarplatzes der Fackel weiter: meist kommt „FACKEL … VERBRAUCHT“ und der Pelz bleibt, schlimmstenfalls wird ein Körpergegenstand zur brennenden Fackel.",
+      "so_pruefst_du_es": "Zwergenbinge, Pelzwand: einen Helden die Wand berühren lassen und später „das Zeug abfackeln?“ wählen, ohne brennende Fackel, aber mit einer unangezündeten Fackel bei einem Helden. Original: „LEIDER KANN DIE FACKEL NICHT MEHR VERWENDET WERDEN …“, der Pelz bleibt. Mit Fix brennt die Fackel und der Pelz wird abgefackelt. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "31",
+      "titel": "Ortswechsel überschreibt den gemerkten alten Ort",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. Beim Wechsel Finsterkoppen ↔ Dungeon 9 ↔ Binge setzt das Original den gemerkten alten Ort (old_town/old_dungeon) falsch. Diese Felder liest aber kein Modul; die Rückkehr läuft über feste Positionen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "60",
+      "titel": "Teleport mit unbekannter Herkunft",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel unerreichbar. Alle Aufrufer von teleport (Dungeon 3 an drei Feldern, Phex-Tempel) übergeben immer eine bekannte Herkunft. Der Fall „keine passende Herkunft“ mit Zufallsziel kommt nie vor. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "89",
+      "titel": "Kobold Mumpitz: Auswahl liest außerhalb",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel unerreichbar. Die Gegenstandsauswahl liefert nur −1 (Abbruch) oder einen gültigen Platz, Fehlerfall und Fix unterscheiden sich nur bei anderen negativen Werten. Beim Geschenk an den Kobold (Binge, Dungeon 11) verhalten sich beide Fassungen gleich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "104",
+      "titel": "Altsvellt-Sumpf: alte Ebene überschrieben",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. Beim Verlassen des Altsvellt-Sumpfs („WOLLT IHR DIESEN SUMPF WIRKLICH VERLASSEN?“) überschreibt das Original den gemerkten alten Dungeon mit 0. Das Feld old_dungeon liest kein Modul (wie Nr. 31). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "105",
+      "titel": "Spinnennetze: Schreiben nach Adresse 0",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel unerreichbar. Die Spinnennetze im Orkgefängnis liegen genau auf den Feldern, die der Code kennt, ein unbekanntes Netzfeld gibt es nicht. Der zweite Teil (negative Wartezeit beim Zerschlagen) bräuchte zwei Helden mit zusammen KK über 49 (nur mit Zaubern). Dann würde die Uhr mit Fix nicht zurückgestellt. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "115",
+      "titel": "Lore: Lesen vor der Gültigkeitsprüfung",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. Ohne Wagenschmiere liest das Original an der Lore (Dungeon 12) einen Heldenzeiger vor dem Heldenfeld, benutzt ihn aber nicht (die Schmier-Frage kommt dann gar nicht). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "133",
+      "titel": "Binge: Position doppelt gesetzt",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. Am Fallblock in der Binge (Dungeon 11) setzt das Original die gemerkte Vorposition der versetzten Gruppen auf das Ziel, aber die Vorposition wird danach nicht gelesen. Die Suche nach dem hintersten Helden am Seil läuft im Original ohne Untergrenze, es findet sich aber immer ein handlungsfähiger Held. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "164",
+      "titel": "Ingerimms Schmiede: Schreiben hinter das Feld",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel unerreichbar. Kehrt auf den heißen Platten ein Held um, steht er immer in einer Gruppe, der Fall „keine Gruppe gefunden“ kommt nicht vor. Die Rückgabe von dng16_double_key wertet der Aufrufer nicht aus. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "218",
+      "titel": "Unratfund heißt immer „einen Dolch“",
+      "was_war_falsch": "Im Unrathaufen des Orkgefängnisses heißt jeder Fund „einen Dolch“, obwohl man auch Schmuck, einen goldenen Schlüssel oder eine Bronzeflasche erhält.",
+      "so_pruefst_du_es": "Orkgefängnis, Unrathaufen (26,21) oder (23,29) durchsuchen, bis Funde kommen (je 5 %). Im Original heißt jeder der vier Funde „ZU EURER GROSSEN ÜBERRASCHUNG FINDET IHR BEIM HERUMSTOCHERN EINEN DOLCH.“, obwohl man Schmuck, den goldenen Schlüssel oder die Bronzeflasche erhält. Mit Fix nennt der Text den richtigen Gegenstand. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "366",
+      "titel": "Tierkunde an den Spinnennetzen invertiert",
+      "was_war_falsch": "Vor den Höhlenspinnen wird gewarnt, wenn jemand die Tierkunde-Probe verpatzt, und nicht, wenn sie gelingt.",
+      "so_pruefst_du_es": "Orkgefängnis, Feld (17,24) („… EIN SELTSAMER, SCHARFER GERUCH LIEGT IN DER LUFT.“). Im Original warnt „ICH RIECHE HÖHLENSPINNEN!“ nur, wenn mindestens ein Held die Tierkunde-Probe +6 verpatzt. Mit Fix kommt die Warnung, wenn mindestens einer sie schafft. Am Probenlog lässt sich das je Fall zuordnen. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dungeons (35)",
+      "herkunft": ""
+    },
+    {
+      "nr": "5",
+      "titel": "Wegereignisse lösen an zufälligen Stellen aus",
+      "was_war_falsch": "Manche Wegereignisse treten unterwegs an unerwarteten Stellen oder zusätzlich auf.",
+      "so_pruefst_du_es": "Im Spiel nicht gezielt auslösbar. travel_stage gibt zwischen 1/8 und 1/3 sowie zwischen 2/3 und 7/8 des Weges einen zufälligen Speicherwert zurück, und Wegereignisse mit Bedingung „Stufe 0/1/2“ (z. B. Rondra-Geweihte bei Kvirasim, Wegereignisse in O113/O117/O119/O120/O124) können dadurch an falscher Stelle oder zusätzlich kommen. Original passiert das nur, wenn zufällig 0, 1 oder 2 auf dem Stapel steht. Mit Fix kommen diese Ereignisse nur noch am Wegstück, für das sie gedacht sind. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "8",
+      "titel": "Zufallsbegegnungen in einer Geländeart falsch",
+      "was_war_falsch": "In einer Geländeart fällt jede sechste Zufallsbegegnung aus, und eine Gegnerart kommt öfter als gedacht.",
+      "so_pruefst_du_es": "Durch Steppe reisen (Reiseanzeige „IHR DURCHWANDERT EIN STEPPENGEBIET“), bis Zufallsbegegnungen kommen. Original führt der Begegnungswurf W60 = 6…15 zu gar keinem Kampf (etwa jede sechste Steppenbegegnung fällt aus), und bei 1…4 kommt die Gegnerart aus Tabellenzeile 0x1d statt 0x21. Mit Fix gibt es bei 6…15 einen Kampf gegen die Gegner aus Zeile 0x1d. Ohne Probenlog sieht man das nur über viele Begegnungen hinweg. Testhilfe: TEST-Fassung: Zufallsbegegnung 1:10 je Wegpunkt. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "37",
+      "titel": "Absturz-Tagebucheintrag auch ohne Absturz",
+      "was_war_falsch": "Auf einem Weg steht bei jeder Durchreise im Tagebuch, ein Held sei knapp einem Absturz entgangen – oft mit Unsinnsnamen, auch wenn nichts passiert ist.",
+      "so_pruefst_du_es": "Weg 142 (Gebirge, Steinschlag „PLÖTZLICH LOCKERT SICH EIN STEIN UNTER DEN FÜSSEN VON …“) ein zweites Mal bereisen, wenn kein Sturz kommt, oder gleich mit einer Ein-Helden-Gruppe (dann gibt es nie einen Sturz). Danach ins Tagebuch sehen. Original steht dort trotzdem „… IST BEI EINEM ABSTURZ NUR KNAPP DEM TODE ENTGANGEN.“, oft mit Unsinnsnamen, und auch nach einem tödlichen Sturz. Mit Fix gibt es den Eintrag nur nach einem echten Sturz, den der Held überlebt hat. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "43",
+      "titel": "Steinbock frisst die letzte Süßigkeit umsonst",
+      "was_war_falsch": "Bietet man dem Steinbock die letzte Lakritze oder das letzte Bonbon an, ist es weg, aber er nimmt das Angebot nicht an.",
+      "so_pruefst_du_es": "Mit genau 1 Lakritze (oder 1 Bonbon) im Gepäck Weg 114 (Gebirge, Steinbock auf schmalem Pfad) bereisen, „IHM ETWAS ZU FRESSEN HINWERFEN?“ wählen und die Süßigkeit werfen. Original ist sie weg, aber der Steinbock schleudert sie als „UNNÜTZES DING“ den Hang hinunter und bleibt stehen. Mit Fix frisst er sie, die Szene mit den verklebten Zähnen kommt, und der Weg ist frei. Mit 2 oder mehr Stück klappt es auch im Original. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "45",
+      "titel": "Kräuterstelle an Weg 165 beliebig oft ernten",
+      "was_war_falsch": "An einer Kräuterstelle nahe Lowangen findet man bei jeder Durchreise erneut Wirselkraut, Einbeeren und eine Alraune, ohne dass es schwerer wird.",
+      "so_pruefst_du_es": "Weg 165 (Wald, laut BUGFIXES nahe Lowangen) mehrmals hin und zurück bereisen. Der beste Pflanzenkundige würfelt jedes Mal, bei Erfolg kommt „… ENTDECKT AM WEGESRAND 2 PORTIONEN WIRSELKRAUT, 3 EINBEEREN UND 1 ALRAUNE!“. Original hängt der Zuschlag am Zähler von Weg 153 und bleibt deshalb gleich (bei unbesuchtem Weg 153 +8). Mit Fix steigt er je Durchreise um 3 (+8, +11, +14 …), höchstens bis +125. Probenlog: Talentprobe Pflanzenkunde (Zuschlag). offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "63",
+      "titel": "Wirselkraut an Weg 201 beliebig oft ernten",
+      "was_war_falsch": "An einer Kräuterstelle findet man bei jeder Durchreise wieder Wirselkraut, die Probe wird nie schwerer.",
+      "so_pruefst_du_es": "Weg 201 (Wald) mehrmals hin und zurück bereisen und die Pflanzenkunde-Probe ansehen („… ENTDECKT AM WEGESRAND 1 PORTION WIRSELKRAUT!“). Original richtet sich der Zuschlag nach dem Zähler der Kräuterstelle bei Kvirasim (Weg 3) und wird hier nie schwerer. Mit Fix steigt er je Durchreise um 3. Probenlog: Talentprobe Pflanzenkunde (Zuschlag). offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "77",
+      "titel": "Vorratslager: Debugtext als Mengenfrage",
+      "was_war_falsch": "Im Vorratslager erscheint bei zwei Funden statt der Mengenfrage ein Text wie „k=3, i=2“.",
+      "so_pruefst_du_es": "Gemeint ist das verlassene Holzfällerlager auf Weg 49 (dasselbe wie Nr. 353). Den Debugtext „k=…, i=…“ kann man mit den Originaldaten nicht hervorrufen: Er käme nur bei mehr als 1 Paar Stiefel oder mehr als 1 Seil, und FEAT049.DAT enthält von beiden je 1 Stück. Der Trick aus Nr. 353 vermehrt nur Waren mit Mengenfrage, also Decken, Äxte, Trockennahrung und Schuhe. Was man im Spiel sieht: Stiefel und Seil werden ohne Mengenfrage mitgenommen, mit und ohne Fix gleich. Das behobene Speicherleck sieht man nicht. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "93",
+      "titel": "Absturz beim Bauern mit dem gebrochenen Rad",
+      "was_war_falsch": "Hilft man dem Bauern mit dem gebrochenen Rad, kann das Spiel abstürzen oder Unsinnsnamen zeigen, und der Text nennt nur drei Helden.",
+      "so_pruefst_du_es": "Mit weniger als 7 handlungsfähigen Helden Weg 97 (Steppe, Bauer mit schiefem Wagen) bereisen und „DEM MANN EURE HILFE ANBIETEN?“ wählen. Vorher speichern, das Ereignis kommt nur einmal. Original greift die Schleife auf leere Heldenplätze zu: Je nach Speicherinhalt erscheinen Meldungen mit Unsinnsnamen, oder das Spiel stürzt kurz darauf ab (z. B. beim nächsten Klang). Mit Fix stecken nur die echten Helden ihre Waffen ins Gepäck, dann folgt der Überfall der fünf zerlumpten Gestalten. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "118",
+      "titel": "Wasserfall-Spende: Vollheilung fast umsonst",
+      "was_war_falsch": "Die Spende am Wasserfall kostet statt der Hälfte des Geldes höchstens 63 Heller, manchmal bringt sie sogar Geld – und die Gruppe wird voll geheilt.",
+      "so_pruefst_du_es": "Weg 178 (Flussaue, Wasserfall) bereisen, mit z. B. 100 Dukaten in der Kasse „Spenden“ wählen und die Gruppenkasse vorher und nachher vergleichen. Original werden höchstens 63 Heller abgezogen, und je nach Betrag gibt es sogar bis zu 64 Heller dazu. Die Gruppe wird trotzdem voll geheilt, und das geht bei jeder Durchreise. Mit Fix kostet die Spende die Hälfte des Gruppengeldes. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "119",
+      "titel": "Warzennashorn-Schaden und Kräuterprobe Weg 36 falsch",
+      "was_war_falsch": "Das Warzennashorn richtet manchmal weniger als den vorgesehenen Mindestschaden an; an der Kräuterstelle bei Tjolmar ändert sich für die meisten Gruppen nichts Spürbares.",
+      "so_pruefst_du_es": "Weg 31 (Steppe, „IHR SEHT ETWA HUNDERT SCHRITT ABSEITS DER STRECKE EIN WARZENNASHORN GRASEN“): „Angreifen“ oder „Stehenbleiben“ wählen und den Lebensverlust des umgerannten Helden ablesen (der mit der schlechtesten Akrobatik). Original kann er trotz Mindestschaden 5 auch weniger verlieren (zweiter 3W6-Wurf), mit Fix verliert er immer mindestens 5 LE. Das Ereignis kommt nur einmal, also vorher speichern und mehrfach laden. Teil 2 (Kräuterstellen Weg 16 und Weg 36): Original läuft der Zähler über 40 hinaus und kippt nach sehr vielen Durchreisen ins Negative, mit Fix bleibt er bei 40. Das sieht man in normaler Spielzeit nicht. Probenlog: Teil 2: Talentprobe Pflanzenkunde (Zuschlag). Teil 1: keine passende Zeile. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "121",
+      "titel": "Sehr lange Reiseetappen dauern zu kurz",
+      "was_war_falsch": "Sehr lange Etappen auf der Reisekarte können viel zu schnell vorbei sein.",
+      "so_pruefst_du_es": "Im Spiel nicht erreichbar. Gerechnet wird mit dem Reisetempo, nicht mit der Etappendauer, und der 16-Bit-Überlauf käme erst ab Tempo 5042 (Eilmarsch ×13/10) bzw. 6554. Das Tempo ist aber höchstens Wetter × Weg × Zustand / 4 ≤ 585, auf dem Boot 800. Mit allen Zuschlägen (Eilmarsch, Seil, Sichern) bleibt es unter etwa 1100. Mit und ohne Fix gleich. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "124",
+      "titel": "Reisetempo im Randfall falsch",
+      "was_war_falsch": "In Randfällen stimmt das Reisetempo nicht, oder die Zahl der Wegpunkte wird nicht aktualisiert. Prüfgrenze: Die normalen Wegarten und Wetterwerte liegen im gültigen Bereich. Bei einer Bootsfahrt lässt sich die intern veraltete Wegpunktzahl nicht zuverlässig an der Kartenmarke ablesen. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "134",
+      "titel": "Schwarzmagier-Szene: Abschlusstext und Ton fehlen",
+      "was_war_falsch": "In einem Zweig der Schwarzmagier-Szene fehlen Abschlusstext und Klang.",
+      "so_pruefst_du_es": "Schwarzmagier-Szene (unterwegs nach Lowangen, nachdem der Stein abgeliefert und der Geheimgang bekannt ist) nur mit dem gefälschten Salamanderstein erreichen, ohne Sprachausgabe. Bei der Wahl „HIER HABT IHR DEN ALTEN STEIN!“ / „WIR LASSEN UNS DOCH VON EUCH NICHT EINSCHÜCHTERN“ läuft im Original die Magier-Animation hinter der Auswahl weiter. Mit Fix steht sie still wie in der Szene mit echtem Stein. Der fehlende Abschlusstext bzw. Ton nach „Hier habt Ihr den alten Stein“ fehlt auch mit Fix, nur dieser Teil ist behoben. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "146",
+      "titel": "Spendenschrein: falscher Text, Zufallswert",
+      "was_war_falsch": "Am Spendenschrein erscheint ein Text im falschen Moment, und Folgeereignisse fallen teils zufällig aus.",
+      "so_pruefst_du_es": "Altsvellt-Sümpfe (Knüppeldamm): beim Betreten spenden, nach dem Durchqueren am Ausgang auf „WOLLT IHR DEN GÖTTERN FÜR IHREN BEISTAND DANKEN …“ mit Ja antworten (nur wenn am Eingang nicht gespendet wurde). Dann einmal einen Teilbetrag und einmal das ganze Geld spenden. Original kommt „IHR SPENDET EUER GESAMTES GELD UND SETZT EURE REISE FORT.“ beim Teilbetrag und fehlt beim ganzen Geld. Mit Fix ist es umgekehrt, wie am Eingang. Probenlog (Ereignisse): Göttergunst-Änderung (Teilbetrag +n, ganzes Geld +2 × Geld/10). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "153",
+      "titel": "Reise bricht unvermittelt ab",
+      "was_war_falsch": "Eine Reise wird gelegentlich ohne Grund unterbrochen, als hätte man Rast befohlen. Prüfgrenze: Eine ungeplante Rast setzt genau den Rückgabewert 1 in einer unbelegten lokalen Variablen voraus. Weder Spielstand noch TEST gibt ihn vor. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "170",
+      "titel": "Routenplanung bei unbekannten Wegen",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Nach der Wahl zum Erkunden reist die Gruppe in beiden Fassungen sofort los. Es gibt keine weitere Planungsfrage. Geändert wird die interne Liste der folgenden Orte. Erst ab dem zweiten automatisch angehängten Abschnitt könnte sich das Weiterzählen auswirken. Bei den unbekannten Wegen der Ausgangskarte ergab sich dafür kein Beispiel. Viele Punkte auf der gezeichneten Linie genügen nicht. Auch das Zurücknehmen einer Planung ist abgesichert. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "180",
+      "titel": "Sieg über die Schwarzmagier wird nicht gemerkt",
+      "was_war_falsch": "Besiegt man die Schwarzmagier an der zweiten Stelle, wird das Gesprächsthema „Reisende“ nie freigeschaltet.",
+      "so_pruefst_du_es": "Nicht prüfbar, im Spiel kein Unterschied: Die Änderung liegt in einem Zweig, den das Spiel nie erreicht (die Kampfauswertung meldet einen Sieg genauso wie eine Flucht). Original und Fix verhalten sich an beiden Schwarzmagier-Stellen gleich. Was ein Sieg bewirken sollte, ist nicht belegbar, darum bleibt der Fehler offen. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "191",
+      "titel": "Lager, Wachen und Diebstahl",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Nach der Flucht vor einem Lagerüberfall läuft der Diebstahl mit Fix über alle 70 Versuche. Andrean hat diesen Teil bestätigt. Beim ersten Gegnertrupp im Dungeonlager verwendet der Fix denselben W11 für Mindestzahl und Anzahl. Der Wachenteil bleibt offen und ist für sich nicht gezielt prüfbar. Die KK-Probe gilt je Einsatz. Bei zweimaligem Dienst desselben Helden ist der erste um 8 erleichtert, der zweite ohne Zuschlag. Mit drei regulären Wachen kann kein weiterer Held ebenfalls zweimal antreten. Der zurückgesetzte Merker betrifft den früheren Einsatz, keinen gelungenen Wurf. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "193",
+      "titel": "Lager verwendet eine nicht gesetzte Antwort",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Ab 8 Uhr vor der Nahrungssuche im neuen Lager alte Aufträge übernehmen. Ist ein eingeteilter Held abgetrennt oder nicht einsatzfähig, erscheint die richtige Warnung auch im Original. Nur ein zufällig noch auf 1 stehender Antwortwert lässt den Ablauf weitergehen. WICHTIG bricht nach dem Verwerfen der Aufträge verlässlich ab. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "196",
+      "titel": "Reise prüft fremde Wegposition",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "A und B müssen auf demselben Weg sein, auch gegenläufig. Eine dritte nicht leere Gruppe C muss auf einem anderen Weg reisen. In der Stadt zählt C nicht. Original kann für C einen früheren Positionswert oder die Antwort zu B verwenden. Entfernungsprüfung und Wartezeit verhindern oft jede sichtbare Folge. WICHTIG prüft nur passende Wege und trennt Position und Antwort. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "353",
+      "titel": "Holzfällerlager: Abbrechen legt ein Stück dazu",
+      "was_war_falsch": "Bricht man die Mengenabfrage im verlassenen Holzfällerlager ab, liegt danach ein Gegenstand mehr dort.",
+      "so_pruefst_du_es": "Weg 49 (verlassenes Holzfällerlager): „Ja“, durchsuchen, einen Eintrag mit mindestens 2 Stück wählen (z. B. 2 Decken) und „WIEVIELE DECKEN WOLLT IHR MITNEHMEN?“ mit Rechtsklick/Esc abbrechen. Original zeigt die Liste danach ein Stück mehr („3 DECKEN“), beliebig oft wiederholbar. Mit Fix bleibt die Zahl gleich, und abgezogen wird nur, was wirklich ins Gepäck kam. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "370",
+      "titel": "Kräutersuche über „Alte Einstellungen“ ohne Malus",
+      "was_war_falsch": "Lässt man über „Alte Einstellungen“ Kräuter suchen, erholt sich der Sammler voll.",
+      "so_pruefst_du_es": "Im Lager einen Helden zum Kräutersuchen einteilen und rasten, in der nächsten Nacht „ALTE EINSTELLUNGEN AUSFÜHREN“. LE/AE-Erholung des Sammlers mit einem gleichwertigen Helden vergleichen. Original regeneriert der Sammler über die alten Einstellungen voll, weil der Merker durch „1 + 1“ im 1-Bit-Feld wieder 0 wird. Mit Fix gilt der Abzug von 2 Punkten wie bei der normalen Kräutersuche. Gleiches gilt für Jagen. Probenlog (Ereignisse): Regeneration im Schlaf. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "101",
+      "titel": "Kräuterstelle an Weg 41: Zähler ohne Grenze",
+      "was_war_falsch": "Der Wirselkraut-Fund an einem Weg bei Finsterkoppen wird mit jeder Durchreise schwerer, nach sehr vielen Durchreisen schwankt die Schwierigkeit.",
+      "so_pruefst_du_es": "Weg 41 (Steppe, laut BUGFIXES bei Finsterkoppen) bereisen und den Zuschlag der Pflanzenkunde-Probe ansehen (+3 je Durchreise, in beiden Fassungen). Der Unterschied kommt erst nach über 40 Durchreisen: Original zählt weiter und kippt nach 127 ins Negative, die Probe wird plötzlich leicht. Mit Fix bleibt der Zähler bei 40 (Zuschlag +125). Probenlog: Talentprobe Pflanzenkunde (Zuschlag). offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "112",
+      "titel": "Kriegerhüne: Wegetexte unnötig neu geladen",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. Betroffen ist die Szene mit der Rondra-Geweihten kurz nach Kvirasim (Weg 0, „Der Frau helfen“, +300 AP): Der Fix nullt nach dem Freigeben der Wegtexte nur zusätzlich die Zeiger. Weil travel_enter die Texte gleich danach neu lädt, war das schon im Original folgenlos. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "142",
+      "titel": "Lagerplatz: Suche liest hinter der Tabelle",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die Suche läuft nur bei einer unbekannten Ortskennung hinter die Ortstabelle, und alle Kennungen kommen fest aus den Reisedaten der Lagerplätze. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "150",
+      "titel": "Fähre: Zufallswert an unbekanntem Ort",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: ferry_crossing wird nur an den fünf Fährstellen aufgerufen, dort ist r immer gesetzt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "222",
+      "titel": "Steinschlag: danach evtl. falsche Wegtexte",
+      "was_war_falsch": "Nach dem Freigraben eines Steinschlags können weitere Ereignisse auf demselben Wegstück falsche Texte zeigen.",
+      "so_pruefst_du_es": "Praktisch nicht sichtbar. Nach dem Freigraben eines Steinschlags (Wege 147/148/149/151, Bergtal) bleiben im Original die Texte von SECTION2 geladen. Auf diesen Wegen braucht aber kein weiteres Ereignis im selben Durchgang eigene Ortstexte, und beim nächsten Ereignis lädt rockslide_dig selbst neu. Mit Fix werden die Wegtexte sofort wiederhergestellt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "127",
+      "titel": "Klangeinstellung: Port/IRQ-Eingabe verworfen",
+      "was_war_falsch": "In der Klangeinstellung wird bei manchen Sound-Blaster-Treibern der eingegebene Port bzw. IRQ nicht übernommen.",
+      "so_pruefst_du_es": "Die Klangeinstellung erscheint beim Start, wenn DATA\\SOUND.CFG fehlt (wie in SOUND.BAT: Datei im kopierten Spielordner unter Build\\… löschen). In DOSBox vorher set BLASTER= eingeben (sonst erkennt das Spiel die Karte selbst und fragt gar nicht) und in der DOSBox-Einstellung sbbase=240 setzen. Im Spiel einen Sound-Blaster-Treiber (Dateiname „SB…“) wählen und bei der Port-Frage 240 eingeben. Original nimmt trotzdem den Wert aus der Treiberbeschreibung (220): kein Digitalklang. Mit Fix gilt die Eingabe 240, der Klang geht. Für den IRQ gilt dasselbe. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "9",
+      "titel": "Bild-Entpacker liefert Zufallswert zurück",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Nvf::process gibt im RLE-Zweig einen ungesetzten Wert zurück, aber kein Aufrufer wertet diesen Rückgabewert aus. Mit Fix ist der Wert sauber gesetzt, am Bild ändert sich nichts. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "16",
+      "titel": "Einzelne Pixel in falscher Farbe",
+      "was_war_falsch": "Vereinzelt erscheinen Bildpunkte in einer leicht falschen Farbe.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Die Suche nach der nächsten Palettenfarbe (einfarbige 3D-Flächen, Sternenhimmel) prüft im Original alle 160 Plätze, auch Restfarben einer vorher besuchten Ansicht. Dann bekommt höchstens eine Fläche oder ein Stern einen sehr ähnlichen, leicht anderen Farbton. Welche Ansicht solche Reste hat, hängt von der Besuchsreihenfolge ab, und mit bloßem Auge sieht man es kaum (nur durch Vergleich von Bildschirmfotos). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "50",
+      "titel": "Phex-Tempel: nur eine von vier Flächen animiert",
+      "was_war_falsch": "Im Phex-Tempel bewegt sich von vier animierten Wandflächen nur eine.",
+      "so_pruefst_du_es": "Phex-Tempel (Dungeon 5): In der Schatzkammer etwas aus der Truhe nehmen. Dann kommt „… IN DER TÜRE STEHT EIN RIESIGER POLTERGEIST UND VERSPERRT EUCH DEN AUSGANG.“, und der Geist steht im Durchgang (Feld 0x11/0x1a). Den Geist aus verschiedenen Richtungen ansehen. Im Original bewegt sich von seinen vier Seitenflächen nur eine, von den anderen Seiten wirkt er erstarrt. Mit Fix sind alle vier animiert. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "68",
+      "titel": "Klangtreiber: kleines Speicherleck",
+      "was_war_falsch": "Nichts Sichtbares; beim Neuanlegen der Klänge geht etwas Speicher verloren.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Der Treiberpuffer eines Klangobjekts wird beim Löschen nicht freigegeben. Das kostet einmal ein paar KB, und der Fix gibt ihn auch nur frei, wenn der AIL-Treiber schon beendet ist (also praktisch beim Programmende). Im Spiel ändert sich dadurch nichts Sichtbares. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "73",
+      "titel": "Kampfanimation: über 40 Animationen gleichzeitig",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der Fehler bräuchte mehr als 40 gleichzeitige Kampfanimationen. Kein Kampf im Spiel hat so viele Figuren und Effekte auf einmal. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "74",
+      "titel": "Bildklasse: Randfehler ohne Aufrufweg",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der betroffene Konstruktor Pic(file) mit Archivzugriff wird im Spiel nie benutzt, es gibt keinen Aufrufweg. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "87",
+      "titel": "Verdeckte Felder bleiben in der Zeichenliste",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar. In Lowangen bei lokalen Kartenkoordinaten x = 16, y = 12 (ab 0), Blick schräg nach Nordwesten, prüften wir das Feld drei Schritte westlich und vier nördlich. ALLES blendet es schon in der Zeichenliste aus. Im fertigen Bild verdeckt es bereits die Wand. An vier geprüften Standorten blieb das Bild gleich. In Kvirasim ist die Verdeckungsprüfung mangels Tabelle wirkungslos. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "92",
+      "titel": "Hintergrundanimation zeigt evtl. falsches Teilbild",
+      "was_war_falsch": "Höchstens ein falsches Einzelbild in einer Hintergrundanimation. Prüfgrenze: Der Bildfehler setzt eine geladene Animation mit abweichender Reihenfolge und verschieden großen Teilbildern voraus. Kein verlässliches Ortsbild für einen einfachen Vergleich bekannt. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "125",
+      "titel": "Zwischensequenz: Überblendung zufällig",
+      "was_war_falsch": "In einer Zwischensequenz ist die Überblendung mal schneller, mal langsamer.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar. Die Bildfolge des Adeptus läuft mit Fix immer gleich ab; im Original kann sie je nach Speicherinhalt schneller oder langsamer laufen oder zusätzlich überblenden. Die Farben sind in beiden Fassungen gleich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "132",
+      "titel": "Ortsszene: Musikwahl zufällig",
+      "was_war_falsch": "In einer Ortsszene kann die falsche Musik laufen.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Es geht nicht um Musikwahl. Betroffen ist die Gesprächsszene „Bitte um Musik“ (FST167.TLK: „WOLLT IHR MIR NICHT ETWAS VORSPIELEN?“, nur mit einem Elfen in der Gruppe). Ohne Elfen gibt die Funktion im Original einen Zufallswert zurück. Das bewirkt höchstens ein zusätzliches oder ausbleibendes Neuzeichnen des Gesprächsbilds. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "139",
+      "titel": "Kellertür: Wandbild bei nicht quadratischer Karte",
+      "was_war_falsch": "Nur auf nicht quadratischen Karten erscheint ein Türbild im Keller versetzt.",
+      "so_pruefst_du_es": "Nicht prüfbar: Die Kellerkarte (Dungeon 2, FINAL2.MAD) ist 32×32 groß, also sind beide Kartenversätze gleich (16). Original und Fix tragen das Türbild nach dem Aufschließen an dieselbe Stelle ein. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "141",
+      "titel": "Animation: hängender Zeiger bei fehlender Datei",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt nur auf, wenn eine Animationsdatei fehlt oder keine Bilder enthält. Mit vollständigen Spieldaten passiert das nie. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "167",
+      "titel": "Sonderkampf-Sequenzen: doppeltes Freigeben",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Doppelt freigegeben würde nur, wenn die Untertitel-Einstellung während einer Zwischensequenz des Arkandor-Kampfs von an auf aus wechselt. Das Spiel setzt diesen Merker aber nur auf 1 und nie zurück. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "172",
+      "titel": "Intro: Speicher-Merker nicht gesetzt",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Das Intro-Objekt liegt in genulltem Speicher, der ungesetzte EMS-Merker ist also schon 0. Der Fix setzt ihn ausdrücklich, das Intro sieht gleich aus. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "176",
+      "titel": "Reisekarte hat einen falschen horizontalen Versatz im direkten Zeichenpfad",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar. Der Kartenlauf nach Norden ruft das Hochscrollen mit ausgeschalteter direkter Ausgabe auf. Dabei wird die geänderte Stelle übersprungen. Für den direkten Zeichenpfad verwendet ALLES den pixelgenauen Versatz der anderen Richtungen. Ein sichtbarer Sprung beim Reisen ist nicht belegt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "181",
+      "titel": "Schmerzlaut bei Schaden im Kampf",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Klang einschalten. Ein Gegner soll einen Helden im Nahkampf verletzen, der den Treffer überlebt. Auf die Schadensanzeige achten. Original und WICHTIG fordern Effekt 123 oder 124 an. ALLES wählt bis 20 SP 169 oder 166, ab 21 SP 81 oder 80, jeweils männlich oder weiblich. Das Probenlog zeigt die Anforderung. Bei stummem oder besetztem Kanal kann die Wiedergabe fehlen. TEST hebt beim Helden mit mindestens 26 LE positive leichte Nahkampftreffer auf 21 SP an. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "189",
+      "titel": "Sonderkampf-Animation läuft falsch",
+      "was_war_falsch": "Eine Animation im Sonderkampf zeigt ein falsches Feld.",
+      "so_pruefst_du_es": "Endkampf gegen Arkandor (Sonderkampf 0x493) im Gewölbe des Namenlosen-Kults (Dungeon 3). Ein Held steht auf Kampffeld (9, 8), und Arkandor greift aus Lage (8, 8)/(9, 8) mit dem Angriff an, der bis zu vier Felder trifft. Im Original prüft das Spiel statt (9, 8) das Feld (9, 0), der Held dort bleibt verschont. Mit Fix wird er getroffen. Das ist kein Animationsfehler, es ändert, wer Schaden bekommt. Probenlog (Kampf): Schaden je Treffer des Gegners (welche Helden getroffen werden). offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "190",
+      "titel": "Abspann: eine Zeile fehlt mit Sprachausgabe",
+      "was_war_falsch": "Mit Sprachausgabe fehlt im Abspann eine Zeile.",
+      "so_pruefst_du_es": "Nicht prüfbar: Die angeblich fehlende 9. Abspannzeile ist ein Leertext (\" \"). Alle acht echten Zeilen erscheinen auch im Original. Behoben ist nur ein Lesezugriff hinter das Feld in voice(), der nichts bewirkt (die Daten dort sind 0). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "195",
+      "titel": "Abblenden: Palette nur teilweise gelöscht",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die „schwarze“ Palette kommt aus genulltem Speicher, die übrigen Bytes sind also schon schwarz. Der Fix löscht sie ganz, beim Abblenden sieht man keinen Unterschied. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "198",
+      "titel": "Ohne EMS: falsche Pixel im Bildschirmrahmen",
+      "was_war_falsch": "Ohne EMS-Speicher erscheinen nach dem Auslagern einige falsche Pixel unten links im Bildschirmrahmen.",
+      "so_pruefst_du_es": "In der DOSBox-Einstellung ems=false setzen (Vorgabe im GOG-Paket ist ems=true), damit das Spiel über XMS auslagert. In einer Stadt oder einem Dungeon die 3D-Ansicht verlassen und zurückkehren, z. B. Automap öffnen und schließen oder einen Kampf beenden. Im Original stehen danach einige falsche Pixel in der Rahmenecke unten links des 3D-Fensters (das Rahmenstück mit ungerader Länge wird kaputt zurückgeholt). Mit Fix ist der Rahmen sauber. Mit EMS tritt das nicht auf. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "202",
+      "titel": "3D-Objekte: eine Palettenfarbe zu viel",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Beim Laden der 3D-Objekte wird eine Palettenfarbe zu viel umgerechnet. Der zusätzliche Eintrag wird nie benutzt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "211",
+      "titel": "Bild laden mit zu kleinem Puffer (ungenutzt)",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: gb_new_file wird von keinem Modul aufgerufen (toter Code). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "224",
+      "titel": "Kampffiguren am Rand ungleich abgeschnitten",
+      "was_war_falsch": "Kampffiguren am Bildrand werden ungleichmäßig abgeschnitten. Prüfgrenze: Die senkrechte Schnittkante einer zweifeldrigen Figur verschiebt sich um fünf Bildzeilen. Ob dort überhaupt sichtbare Pixel liegen, hängt vom einzelnen Bild und der Blickrichtung ab. Kein zuverlässiges Standbild bekannt. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "300",
+      "titel": "DIGPAK-Klangtreiber: Stapelfehler (ungenutzt)",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der Fehler steckt im DIGPAK-Teil der zugekauften AIL-Bibliothek. Das Spiel lädt nur AIL-Treiber (.ADV). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "301",
+      "titel": "Zeichenart „Oder“ kopiert falsch (ungenutzt)",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die Zeichenart BLIT_OR wird im Spiel nirgends benutzt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "351",
+      "titel": "Tiefensortierung bei 129 Flächen",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Praktisch unerreichbar: Der Fehler zeigt sich nur, wenn ein einzelnes 3D-Objekt genau 129 sichtbare Flächen hat. Dann würde ein Eckpunkt verschoben gezeichnet. Die Objekte des Spiels haben weit weniger Flächen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Klang & Grafik (27)",
+      "herkunft": ""
+    },
+    {
+      "nr": "109",
+      "titel": "Texteingabefeld: Grafikfehler und Zeichenmüll",
+      "was_war_falsch": "In Texteingabefeldern (z. B. Notizen) gibt es Grafikfehler, und Enter am Zeilenanfang kann ein Zeichen der Vorzeile verändern.",
+      "so_pruefst_du_es": "Spielstand-Menü, einen Spielstand markieren und das Symbol „Beschreibung“ wählen (Eingabefeld 6 Zeilen, rechter Rand bei etwa x = 281). Während der Eingabe rechts neben das Feld klicken (zwischen Feldrand und Bildschirmrand, auf Höhe des Felds). Im Original bleibt die Eingabe offen, weil die Klickfläche doppelt so breit gerechnet ist. Mit Fix endet die Eingabe. Dasselbe geht bei einer Kartennotiz in der Automap (Feld rechts bis etwa x = 274). ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "144",
+      "titel": "Tagebuch: Seitenzählung falsch, Überlauf möglich",
+      "was_war_falsch": "Die Seitenzahlen im Tagebuch stimmen nicht immer, und sehr lange Einträge auf vollen Seiten können das Spiel stören.",
+      "so_pruefst_du_es": "Nicht prüfbar: Der Fix ändert nur, ob das Zeichen 0xA9 beim Zeilenzählen als Namensmarke gilt. Die Namensliste D_SEARCH.DAT vergibt aber nur die Marken 0xA4 bis 0xA8, und 0xA9 („⌐“) kommt in Tagebuchtexten nicht vor. Die Seitenzahlen sind mit und ohne Fix gleich. Der eigentlich gefährliche Teil, der Überlauf des 1000-Byte-Puffers, ist nicht behoben. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "208",
+      "titel": "Automap ohne XMS/EMS kaputt, Notizreste",
+      "was_war_falsch": "Ohne XMS- oder EMS-Speicher funktioniert die Automap nicht richtig, und gelöschte Kartennotizen hinterlassen Reste im Spielstand.",
+      "so_pruefst_du_es": "Im Spiel selbst sieht man nichts. In der Automap auf Feld A eine lange Notiz (alle vier Zeilen voll) schreiben, dann auf Feld B eine kurze, speichern. Im Original stehen im Spielstand hinter der kurzen Notiz von B noch die Zeichen 101–252 der Notiz von A (das Feld wird nur auf 100 Bytes geleert). Mit Fix ist der Rest 0. Nachweis nur per Hex-Vergleich der Spielstanddatei. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "7",
+      "titel": "Karte aufdecken: Grenzprüfung doppelt",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die fehlende Untergrenze betrifft Zeile y+1, und die ist nie negativ, weil y ≥ 0 ist. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "10",
+      "titel": "Vorauswahl ohne geeigneten Jäger",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Auf den Wegen 64, 87 oder 141 kommt das Reh nur bei Ereigniszähler 1, auf 64 im Dreierzyklus, auf 87 und 141 im Viererzyklus. Ohne Speere, passende Bögen mit Pfeilen oder Armbrüste mit Bolzen zustimmen. Fehlt ein positiver Bestwert, kann bereits der erste Held markiert sein. ALLES lässt die normale Vorgabe. Bei der Lagerjagd schon die erste Wahl beobachten, wenn niemand mit Fährtensuchen und Wildnisleben punktet. Nach zwei Jägern gibt es keine dritte Liste. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "22",
+      "titel": "Automap findet sehr weite Wege nicht",
+      "was_war_falsch": "Ein Klick auf ein sehr weit entferntes Ziel der Automap ergibt „kein Weg“.",
+      "so_pruefst_du_es": "Nicht unterscheidbar: Wege über 127 Felder findet die Automap-Wegsuche auch mit Fix nicht. Der Fix beendet die Suche nur früher, statt sie leer bis 256 laufen zu lassen. Ein Unterschied entsteht höchstens bei genau 128 Feldern (Original: Treffer mit kaputter Wegmarke −128). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "24",
+      "titel": "Warenauswahl springt nach oben links",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im Laden auf der ersten Seite die linke Spalte in Zeile 2 bis 5 wählen. Einmal mit der Tastatur nach links gehen und getrennt den Zurück-Pfeil der Seiten anklicken. Die Markierung soll in ihrer Zeile bleiben. In 1.5 war der Mausklick noch falsch. Auch Lagerhaus und fahrender Händler sind berücksichtigt. Auf Folgeseiten ist Zurückblättern richtig. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "27",
+      "titel": "Texteingabe: fehlende Endnull",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Der Hilfspuffer kommt aus genulltem Speicher und ist länger als die kopierte Strecke. Die Endnull ist also schon da. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "36",
+      "titel": "Reisekarte: Richtungswahl ohne Rückgabewert",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Der einzige Aufrufer verwirft den Rückgabewert. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "44",
+      "titel": "Zahleneingabe zeigt falsche erste Ziffer",
+      "was_war_falsch": "In manchen Zahlenfeldern erscheint bei großen Vorgabewerten ein unsinniges Zeichen als erste Ziffer.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Ein Fehler zeigt sich nur, wenn ein Zahlenfeld einen Startwert mit mehr Stellen bekommt, als es Felder hat. Alle gefundenen Aufrufer übergeben passende Startwerte: Mengen ≤ 99 bei 2 Stellen, Truhenmengen mit passender Breite, Tempelspende höchstens 100 bei 4 Stellen, Rasten höchstens zweistellig, Tagebuchseiten mit passender Breite. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "46",
+      "titel": "Reisekarte: Wegsuche liest hinter der Tabelle",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Jeder Ort der Reisekarte liegt an mindestens einem Weg, die Suche findet also immer etwas. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "47",
+      "titel": "Reisekarte: Wegzeichnung im Randfall falsch",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die Aufrufer übergeben nur Orte, die auf der Route liegen. Die Schleife endet vor dem Routenende. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "53",
+      "titel": "Porträtleiste einer Teilgruppe zu breit/schmal",
+      "was_war_falsch": "Bei geteilter Gruppe wird die Porträtleiste einer nicht aktiven Gruppe manchmal in falscher Breite gezeichnet.",
+      "so_pruefst_du_es": "Nicht prüfbar: group::draw_portraits wird nur mit der aktiven Gruppe aufgerufen (Reiseteil, Rastmenü). Dort ist g_group gleich this, Original und Fix zeichnen dieselbe Breite. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "56",
+      "titel": "Tagebuch drucken: Überlauf bei langen Zeilen",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Vor dem Zentrieren bricht das Druckmodul jede Zeile unter die Druckbreite (80) um. Eine zu breite Zeile kommt nie an. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "57",
+      "titel": "Tagebuch-Heldennamen: Lesen hinter dem Feld",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Bei voller Liste (20 Namen) liest das Original einen Eintrag hinter dem Feld. Das Ergebnis wird verworfen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "58",
+      "titel": "Ortssymbole: unvollständige Änderungsprüfung",
+      "was_war_falsch": "Höchstens ein überflüssiges Neuzeichnen der Symbolleiste.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Symbole werden lückenlos belegt, die Prüfung von old[n] reicht also. Bei allen 9 Symbolen zeichnet das Original höchstens die Symbolleiste einmal unnötig neu, was man nicht sieht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "62",
+      "titel": "Porträt ziehen liest vor der Tabelle",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Schleife endet praktisch an Index 0, weil dort der kleinste Wert steht. Das Lesen davor ändert das Ergebnis nicht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "65",
+      "titel": "Genitiv-s bei Namen mit Sonderzeichen falsch",
+      "was_war_falsch": "Bei Heldennamen mit Sonderzeichen (außer ä, ö, ü) steht das Genitiv-s falsch oder fehlt.",
+      "so_pruefst_du_es": "Ein Held, dessen Name auf ß oder einen Akzentbuchstaben (é, â …) endet. Beim Heiler „Wunden behandeln“ erscheint „<… REGENERATION WÜRDE EUCH …>“ mit dem Namen im Genitiv. Im Original hängt das Spiel ein großes „S“ an (z. B. „RUßS“), mit Fix ein kleines „s“. Bei Ä/Ö/Ü am Ende bleibt es bei „S“, bei s/S kommt nichts dazu. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "80",
+      "titel": "Reisekarte: Position im Randfall falsch",
+      "was_war_falsch": "In einem Randfall wird die Gruppe auf der Reisekarte an einer falschen Stelle gezeigt.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Betroffen ist nur der Fall Start = Ziel der Route (Gruppe steht noch am Ort) mit uninitialisierten Werten len/step. Ob die Position falsch erscheint, hängt vom Stapelinhalt ab. Eine Stelle, an der es sicher auftritt, ist nicht bekannt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "97",
+      "titel": "Kompassrose verschwindet im Randfall",
+      "was_war_falsch": "In seltenen Fällen ist die Kompassrose nicht zu sehen.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die Rose weicht nur den zwei Kartenpunkten (Start, Ziel) aus und probiert dafür vier Ecken, die sich nicht überschneiden. Zwei Punkte können höchstens zwei Ecken besetzen, der fünfte Ausweg (200, 200) wird nie genommen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "99",
+      "titel": "Dialogfenster: Randfälle ohne Wirkung",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Zahlenschleife mit 0 Stellen (bx2 ungesetzt) wird nie benutzt. Das verworfene Ergebnis von choose bei n = 0 betrifft nur reine Meldungsfenster, deren Rückgabe niemand auswertet. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "103",
+      "titel": "Tagebuchsuche: Esc sucht statt abzubrechen",
+      "was_war_falsch": "Drückt man in der Tagebuchsuche Esc, startet eine Suche, statt abzubrechen.",
+      "so_pruefst_du_es": "Tagebuch öffnen, „Suchen“ wählen und in der Auswahl, wonach gesucht werden soll, Esc drücken. Im Original startet trotzdem eine Suche (mit einer Zufallsmarke). Mit Fix bricht Esc ab. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "108",
+      "titel": "Auswahlliste ohne Grenzprüfung",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Die Auswahllisten (Gegenstände, Orte) bleiben unter 350 Einträgen, gefüllt werden nur Teilmengen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "136",
+      "titel": "Fenster springt beim Verschieben",
+      "was_war_falsch": "Beim Ziehen eines Fensters springt es an eine falsche Stelle.",
+      "so_pruefst_du_es": "Ein Meldungsfenster an der Titelleiste mit der Maus greifen und ziehen. Dabei Umschalt gedrückt halten und das Fenster mit einer Pfeiltaste verschieben, dann Umschalt loslassen und mit der Maus weiterziehen. Im Original springt der Rahmen dabei um den Abstand zwischen Maus und altem Fensterrand. Mit Fix zieht er ohne Sprung weiter. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "162",
+      "titel": "Reisekarte: Ortssuche ohne Grenze",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Alle abgefragten Orte stehen in den Reisedaten, die Suche findet sie immer. Das Lesen hinter der Tabelle bräuchte einen unbekannten Ort. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "380",
+      "titel": "Umschalttaste schluckt Buchstaben bei Namenseingaben",
+      "was_war_falsch": "Beim Speichern (Name des Spielstands) und beim Umbenennen eines Helden startet die Umschalttaste das Verschieben des Fensters, der mit Shift getippte Buchstabe fehlt. Namen sind wie in der Schicksalsklinge immer in Großbuchstaben, weil sie zugleich der DOS-Dateiname sind. Wunsch von Andrean.",
+      "so_pruefst_du_es": "Speichern, „Neuer Spielstand“, den Namen mit Shift + Buchstabe beginnen. Original: Der Fensterrahmen blinkt, der erste Buchstabe fehlt. Mit Fix erscheint er (groß wie alle). Gegenprobe im Original mit der Option „Fenster fest“: dort fehlt der Buchstabe auch ohne Fix nicht. Groß und klein gemischt geht nur im Beschreibungsfeld unter dem Namen, und das schon im Original. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Oberfläche (26)",
+      "herkunft": ""
+    },
+    {
+      "nr": "1",
+      "titel": "Verzauberte Gegner patzen im Angriff ohne Folgen",
+      "was_war_falsch": "Greift ein verzauberter Gegner einen anderen Gegner an und patzt, verletzt er sich nie selbst.",
+      "so_pruefst_du_es": "Kampf gegen mehrere Gegner (z. B. Orks): ein Held holt einen Gegner mit Böser Blick auf die eigene Seite („… IST VERHEXT, UND WIRD AUF EURER SEITE KÄMPFEN.“), der greift dann seine Gefährten an. Patzt er dabei (Attacke mit W20 = 20), folgt die Patzerfolge 2–12: bei 9–11 verletzt er sich im Original nie selbst, mit Fix kommt „… VERLETZT SICH BEI DER ATTACKE.“ und er verliert W6 LE. Sehr selten (bei einem Ork etwa jeder 70. Angriff). Probenlog (Kampf): Attacke des Gegners und Patzerfolge 2–12. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "18",
+      "titel": "Flucht vom Randfeld wird manchmal verweigert",
+      "was_war_falsch": "Steht ein Held schon am Rand des Kampffelds, scheitert die Flucht gelegentlich mit „kein Weg“.",
+      "so_pruefst_du_es": "Beliebiger Kampf: einen Helden auf ein Randfeld stellen, über das man fliehen kann, dann „Bewegen“ und mit der Maus auf das Feld jenseits des Randes zeigen. Original steht in der Statuszeile manchmal „ZIEL: NICHT ERREICHBAR.“ und die Flucht geht nicht (Zufall aus einem Speicherrest), mit Fix immer „ZIEL: FLIEHEN.“ und der Held flieht. Mehrmals in verschiedenen Kämpfen versuchen. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "39",
+      "titel": "Hänger bei völlig zugestelltem Kampffeld",
+      "was_war_falsch": "Bei einem ungewöhnlich vollen Kampffeld kann das Spiel beim Aufstellen einer Figur hängen bleiben.",
+      "so_pruefst_du_es": "Im Spiel nicht gezielt herbeizuführen: fig_find_free_cell sucht ein Ausweichfeld nur in den vier geraden Richtungen; hängen bleibt das Original nur, wenn in allen vier Richtungen bis zum Rand kein freies Feld liegt, wenn eine Figur auf ein belegtes Feld gesetzt wird (z. B. nachrückende oder beschworene Gegner). Mit Fix wird danach das ganze Feld zeilenweise abgesucht. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "79",
+      "titel": "Kampf: Figur läuft selten in Zufallsrichtung",
+      "was_war_falsch": "Selten macht eine Figur im Kampf einen Schritt in eine zufällige Richtung oder bleibt einen Schritt zu früh stehen.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Die Zufallsrichtung entsteht nur, wenn keiner der vier Wegversuche der Wegsuche gelingt (Original nimmt dann einen zufälligen der vier Puffer statt Weg 0), der zu kurze Schritt nur, wenn die BP nicht für den ganzen Weg reichen und die Endmarke überschrieben wird (Länge aus altem Pufferinhalt). Welche Figur das trifft, hängt von Aufstellung und Speicherresten ab. Beobachtbar ist höchstens im Original eine Figur, die einen Schritt in eine unsinnige Richtung macht. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "98",
+      "titel": "Schlafender NSC steht wach im Kampf",
+      "was_war_falsch": "Schläft ein NSC bei einem Überfall, steht er bei kleiner Gruppe trotzdem wach im Kampf.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Ob ein Held im Kampf schläft, entscheidet sein eigener Merker (asleep), den das Lager beim Überfall setzt (OVL072 camp_wake_up) und den der Kampfaufbau nie löscht; der falsch indizierte Merker in der Aufstellung (f->heroes[i] statt [6]) wird nur zusätzlich gesetzt. Ein schlafender NSC schläft deshalb auch im Original. Die übrigen Teile (Zeile 24 bei der Aufstellung, Grenzprüfung vor dem Zugriff) wirken nur, wenn der Eintrittspunkt nahe am Feldrand liegt. Probenlog (Ereignisse): Überfallwurf im Lager. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "106",
+      "titel": "Sonderkampf: Flächenangriff trifft niemanden",
+      "was_war_falsch": "In einem Sonderkampf bleibt ein Angriff des Gegners auf alle Helden wirkungslos – der Kampf ist leichter als gedacht.",
+      "so_pruefst_du_es": "Endkampf gegen Arkandor im Gewölbe des Namenlosen-Kults unter Tjolmar (Sonderkampf mit dem großen Gegner, ausgelöst auf den Feldern vor ihm). Stehen Helden auf bestimmten Feldern vor Arkandor, greift er mit 30 % je Zug alle Helden zugleich an: Original nimmt dabei niemand Schaden, mit Fix verliert jeder handlungsfähige Held Schaden minus RS („ARKANDOR VERLETZT …“), versteinerte nicht. Der Endkampf wird mit Fix schwerer, vorher speichern. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "111",
+      "titel": "Gegnerischer Heilzauber verletzt Schwerverwundete",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Auf Weg 7 vor Gashok den Kampf mit den beiden Elfen wählen. Nur in TEST hat Balsam Vorrang, sobald der andere lebende Elf mindestens 14 LE verloren hat. Abstand spielt dann keine Rolle. Den Heiler handlungsfähig lassen, mindestens 5 AE und 5 BP. Probe und Kosten bleiben echt. Bei Erfolg heilt er die halbe fehlende LE, mindestens 7 und höchstens seine AE. Im ursprünglichen Heilcode verletzen 14 oder mehr fehlende LE das Ziel um 4 LE. Im normalen Kampf überspringt die Auswahl diesen Spruch in allen regulären Fassungen. Deshalb dort kein direkter Vergleich. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "120",
+      "titel": "Abtrünniger Held: Zauberwahl nach Speichermüll",
+      "was_war_falsch": "Ein abtrünniger (verhexter) Held entschied über Fulminictus, Ignifaxius und Plumbumbarum gegen Gefährten anhand zufälliger Speicherwerte statt anhand der Werte des Ziels. (Bis 1.4 verbot die Behebung diese Zauber ganz; seit 1.5 werden die Werte des Ziels geprüft.)",
+      "so_pruefst_du_es": "Schwer gezielt prüfbar: Es braucht einen Kampf, in dem ein Gegner einen Zauberer der Gruppe abtrünnig macht, der Fulminictus, Ignifaxius oder Plumbumbarum beherrscht. Mit Fix greift er verängstigte, fast tote oder versteinerte Gefährten mit diesen Zaubern nicht an, gesunde schon; im Original entscheidet ein zufälliger Speicherwert. Probenlog: Zauberprobe des abtrünnigen Helden. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "183",
+      "titel": "Kampffeld: falsche Wände und Blockaden",
+      "was_war_falsch": "Auf manchen Kampffeldern blockieren unsichtbare Hindernisse Wege, oder vorhandene fehlen.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: betrifft nur Kampffelder, die aus der Umgebung erzeugt werden (Kämpfe ohne festen Plan, Kennung ab 0xab), und dort einzelne Felder an Wandkanten und Diagonalen. Welche Felder sich ändern, lässt sich ohne Auswertung des Kampffelds nicht vorhersagen; sichtbar wäre nur, dass im Original ein Weg an einer Wandecke blockiert ist, der mit Fix frei ist (oder umgekehrt). nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "187",
+      "titel": "„Sichern“ im Kampf wirkt erst eine Runde später",
+      "was_war_falsch": "Wählt man im Kampf „Sichern“, bekommt der Held in dieser Runde keinen Paradebonus, er wartet nur.",
+      "so_pruefst_du_es": "Beliebiger Kampf, in dem Gegner einen Helden im Nahkampf angreifen: zu Beginn seines Zuges (volle BP) „Sichern“ wählen und im Probenlog die folgende Parade dieses Helden ansehen. Original gilt der normale PA-Wert (Sichern wird zu „Warten“), mit Fix ist er um 3 höher. Im Original kommt der Bonus erst, wenn man in der nächsten Runde „Alte Optionen“ wählt. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "213",
+      "titel": "Arax-Gift lähmt Gegner völlig",
+      "was_war_falsch": "Jeder Treffer mit einer Arax-vergifteten Waffe senkt die Bewegungspunkte des Gegners ohne Untergrenze – nach einigen Treffern kann er sich nicht mehr bewegen.",
+      "so_pruefst_du_es": "Eine Nahkampfwaffe mit Araxgift bestreichen (Gegenstand benutzen, 5 Ladungen) und gegen Orks kämpfen (8 BP). Jeder Treffer senkt die BP des Getroffenen um 2: Original steht er nach dem 4. Treffer völlig still und greift auch nicht mehr an, mit Fix behält er 1 BP, kann ein Feld gehen und greift Helden neben sich weiter an. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "364",
+      "titel": "Horriphobus: Kampf endet nie",
+      "was_war_falsch": "Ist der letzte handlungsfähige Held verängstigt und eingeschlossen, läuft der Kampf ohne Ende weiter.",
+      "so_pruefst_du_es": "Kampf gegen Gegner mit Horriphobus, z. B. die Verfolger auf Weg 225 bei Svellmia (Druiden Stufe 3), einen Helden ohne Kristallkugel so stellen, dass er keinen Fluchtweg hat (Ecke, rundum von Gefährten oder Hindernissen umstellt). Trifft ihn „… IST TOTAL VERÄNGSTIGT UND FLIEHT!“: Original steht er bis Kampfende tatenlos da (sind alle anderen kampfunfähig und erreicht ihn kein Gegner, läuft der Kampf endlos), mit Fix verliert er die Angst und handelt ab dem nächsten Zug wieder. Mit Fluchtweg flieht er in beiden Fassungen; der Fix greift auch, wenn er nicht der letzte Held ist. Probenlog (Zauber): Gegnerzauber Horriphobus mit Probe. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "29",
+      "titel": "Kampfbewegung: Animationsfolge ohne Längengrenze",
+      "was_war_falsch": "Praktisch nichts; nur ein konstruierter Laufweg könnte die Kampfanimation stören.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Die Animationsfolge eines Laufwegs fasst 0x26 Einträge (Schritte und Drehungen). Ein Heldenweg mit so vielen Schritten und Richtungswechseln kommt mit den BP der Helden und der Wegsuche (wählt den Weg mit den wenigsten Drehungen) praktisch nicht vor. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "38",
+      "titel": "Kampffeld: Belegt-Prüfung ohne Wirkung",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: place_obj_on_cb wird nur für Felder aufgerufen, die vorher als frei gesucht wurden; der leere Rumpf der Belegt-Prüfung hätte erst Folgen, wenn eine Figur auf ein schon belegtes Feld gesetzt würde. Weder Probenlog noch Testfassung oder Spielstand erzeugen diesen Fall. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "41",
+      "titel": "Paradepatzer nennt den falschen Helden",
+      "was_war_falsch": "Patzt ein verzauberter Held bei der Parade gegen einen anderen Helden, nennt der Kampftext den Angreifer.",
+      "so_pruefst_du_es": "Kampf gegen die Verfolger auf Weg 225 bei Svellmia: verhext ein Druide einen Helden mit Böser Blick, greift dieser seine Gefährten an. Patzt der angegriffene Held bei der Parade (Probenlog: Parade mit W20 = 20, dann zweite Probe), nennt das Original in „… BEGEHT EINEN PARADEPATZER.“ den Angreifer, mit Fix den Verteidiger. Selten (etwa jede 40. Parade). offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "42",
+      "titel": "Patzerfolge ohne Schaden geprüft",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Außerhalb des Schadensblocks wird nur geprüft, ob der patzende Angreifer tot ist; ohne Schaden ändert sich sein Zustand nicht, und tote Helden greifen nicht an. Auch Probenlog oder Testhilfe zeigen keinen Unterschied. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "49",
+      "titel": "Sonderkampf: Lesen vor dem Nulltest",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Der Aufbau des zweiten Sonderkampfs (Drache) liest den ersten Helden vor der Nullprüfung; eine Gruppe ohne Helden kann aber keinen Kampf beginnen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "54",
+      "titel": "Gegnerzauber bei leerer Zauberliste",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Jeder Gegner mit Magie-Id (0..12 in MONSTER.DAT) hat 3–5 Sprüche in der Zaubertabelle, eine leere Liste kommt nicht vor; ein Testgegner ließe sich nur über das Datensegment bauen (ausgeschlossen). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "75",
+      "titel": "Meldung „versteckte Gegner“ zählt manchmal falsch",
+      "was_war_falsch": "Selten fehlt ein Gegner in der Meldung über versteckte Gegner. Prüfgrenze: Exposami vergleicht im Original auch den nächsten unbelegten Listenplatz. Ob dort zufällig dieselbe Gegnerart steht, lässt sich mit einem Spielstand nicht festlegen. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "76",
+      "titel": "Sumpfrantzendokument gegen Gegner ohne Meldung",
+      "was_war_falsch": "Benutzt man das Sumpfrantzendokument im Kampf gegen einen Gegner, fehlt der Hinweis, dass es nichts nützt.",
+      "so_pruefst_du_es": "Mit dem Sumpfrantzendokument in der linken Hand im Kampf „Ggst. benutzen“ und einen Gegner als Ziel wählen. Original wird das Dokument wie außerhalb des Kampfes benutzt (das Vollbild erscheint), mit Fix kommt „WIRKLICH EINE TOLLE IDEE, ABER IM MOMENT SICHER NICHT ZU BENUTZEN.“ wie bei einem Helden als Ziel. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "90",
+      "titel": "Kampf-Figurenliste: mehrere Randfehler",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Speicherverwaltung der Figurenliste (Sperre für Kennung 0 nach clear(), Partner eines Zweifeldgegners nur setzen, wenn gefunden). Kein Aufrufer erreicht die Randfälle; ohne Testfassung mit gezielt verdorbener Liste nicht prüfbar. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "147",
+      "titel": "Heldenaktion mit unbekannter Zielart",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Eine Heldenaktion hat immer Zielart Held, Gegner, Sondergegner oder selbst; der Abbruchzweig für andere Zielarten und die nach innen verschobene Tod-Prüfung nach dem Patzer (der Held lebt ja) ändern nichts Sichtbares. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "168",
+      "titel": "Kampfaufbau: leere Prüfung",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Entfernt wird nur ein leeres „if (!r) ;“ beim Laden der Kampfgrafiken; das erzeugte Programm tut in beiden Fassungen dasselbe. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "200",
+      "titel": "Automatische Zielwahl bevorzugt eine Seite",
+      "was_war_falsch": "Die automatische Zielwahl im Kampf bevorzugt leicht eine Seite.",
+      "so_pruefst_du_es": "Kampf: mit „Zaubern“ (Fernzauber) oder Fernkampf einen Gegner wählen, den der Held von seinem Feld aus nicht treffen kann. Es kommt „ERREICHBARE ZIELFELDER WERDEN ANGEZEIGT.“ und die Felder, von denen aus es ginge, werden markiert. Original fehlen die beiden äußersten Felder geradeaus in Richtung der höheren Spalten- bzw. Zeilennummer (und die letzte Spalte am Rand), die Raute ist schief; mit Fix ist sie symmetrisch. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (24)",
+      "herkunft": ""
+    },
+    {
+      "nr": "14",
+      "titel": "Absturz beim Schlüsselbund mit 18 oder mehr Schlüsseln",
+      "was_war_falsch": "Hängen 18 oder mehr verschiedene Schlüssel am Schlüsselbund, stürzt das Spiel beim Benutzen ab.",
+      "so_pruefst_du_es": "Schlüsselbund allein benutzen, wenn mindestens 18 verschiedene Schlüssel daran hängen. Original stürzt das Spiel ab oder zeigt Unsinn, mit Fix erscheint „WELCHEN SCHLÜSSEL VOM SCHLÜSSELBUND NEHMEN?“ mit den ersten 16 Schlüsseln (weitere bleiben am Bund). Im Spiel kaum erreichbar, es passen nur 26 Schlüsselarten an den Bund. Testhilfe: Testspielstand SCHLUESL. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "25",
+      "titel": "Geld ins Minus: Millionen durch Gruppenteilung",
+      "was_war_falsch": "Muss die Gruppe mehr zahlen, als sie hat, zeigt die Geldanzeige rund 42,9 Millionen Dukaten, und abgespaltene Helden bringen echte Millionen mit.",
+      "so_pruefst_du_es": "In einer Herberge in Lowangen ohne Proviantpakete und mit weniger als 100 Hellern übernachten; in rund der Hälfte der Nächte wird man bestohlen („ALS IHR MORGENS EURE AUSRÜSTUNG ÜBERPRÜFT, STELLT IHR FEST, DASS IHR BESTOHLEN WORDEN SEID.“). Original zeigt die Geldanzeige danach rund 42,9 Millionen Dukaten, und ein abgetrennter Held (Gruppe teilen) bringt echte Millionen mit; mit Fix ist das Geld 0. Die Bettlerspende in der Stadt eignet sich für den Vergleich nicht, weil dort in WICHTIG Nr. 206 schon den Abzug verhindert. Probenlog (Ereignisse): nächtlicher Dieb in der Herberge. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "130",
+      "titel": "Gulmondblatt: keine Meldung, Spieltext überschrieben",
+      "was_war_falsch": "Isst ein Held ein Gulmondblatt, während seine KK schon erhöht ist (zweites Blatt, Kraftgürtel), erscheint gar keine Meldung, und ein Spieltext wird durch seinen Namen überschrieben.",
+      "so_pruefst_du_es": "Nur wenn die KK des Helden schon erhöht ist: ein Gulmondblatt essen (oder den Kraftgürtel anlegen) und innerhalb von 12 Stunden ein zweites Gulmondblatt aus dem Inventar essen. Original: Das Blatt verschwindet ohne jede Meldung (der überschriebene Spieltext ist nie zu sehen). Mit Fix: „… KAUT DIE GULMONDBLÄTTER, DOCH NICHTS WEITER PASSIERT!“. Beim ersten Blatt kommt in beiden Fassungen die richtige Meldung. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "185",
+      "titel": "Gegenstände weitergeben: falscher Held geprüft",
+      "was_war_falsch": "Beim Weitergeben von Gegenständen wird manchmal der falsche Held geprüft, und die Traglast wird uneinheitlich berechnet.",
+      "so_pruefst_du_es": "Held A trägt Schwert rechts und Schild links, Held B hat eine Zweihandwaffe im Rucksack. Im Heldenbogen As Schwert aufnehmen, zu B wechseln und auf den Platz der Zweihandwaffe legen (Tausch, die Zweihandwaffe käme in As rechte Hand). Original prüft Bs linke Hand und erlaubt den Tausch (A hält dann Zweihänder und Schild), mit Fix kommt „A KANN KEINE ZWEIHÄNDERWAFFE IN DIE HAND NEHMEN, WENN … ETWAS IN DER ANDEREN HAND HAT.“ Die Lastgrenze rechnet mit Fix überall mit KK samt Zuschlag (nur bei vorübergehend veränderter KK zu sehen). ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "207",
+      "titel": "Gruppentrennung mit den falschen Helden",
+      "was_war_falsch": "Bei bestimmten Ereignissen, die die Gruppe aufteilen, landen die falschen Helden in der neuen Gruppe.",
+      "so_pruefst_du_es": "Lowangen: sich an Fensterläden zu schaffen machen, bis die Garde kommt („KAUM, DASS IHR EUCH AN DEN FENSTERVERSCHLÄGEN ZU SCHAFFEN MACHT …“), „FLIEHEN?“ wählen. Bei W10 = 3–5 wird die Gruppe nur teilweise versprengt: Original wird ein Held weniger als ausgewürfelt abgetrennt (bei Wurf 1 keiner) und die Neuplatzierung trifft die falschen Helden, mit Fix stehen die ausgewürfelten Helden einzeln an zufälligen Stellen der Stadt. Dasselbe beim nächtlichen Wortwechsel mit der Stadtpatrouille, Ausgang „teilweise versprengt“. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "356",
+      "titel": "Geld verschwindet beim Vereinen von Gruppen",
+      "was_war_falsch": "Nach dem Trennen und Vereinen mit einem NSC fehlt ein Teil des Gruppengelds, je nachdem, von welcher Gruppe aus man vereint.",
+      "so_pruefst_du_es": "Gruppe mit NSC (z. B. Korima) teilen: Teilgruppe A = ein Held mit dem NSC, Teilgruppe B = die übrigen. Geld beider Teilgruppen notieren, dann von B aus (ohne NSC) „Gruppen vereinigen“. Original fehlt danach der Anteil des NSC an As Geld (bei Held plus NSC die Hälfte), mit Fix ist bis auf die übliche Abgabe von 1 % an den NSC alles da. Gegenprobe: von A aus vereinen, dann ziehen nur Helden um. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "362",
+      "titel": "Schlüssel verschwindet beim Abnehmen vom Bund",
+      "was_war_falsch": "Nimmt man bei voller Gruppe einen Schlüssel vom Bund und lehnt das Ablegen ab, ist der Schlüssel verloren.",
+      "so_pruefst_du_es": "Schlüsselbund mit mindestens einem Schlüssel, alle Rucksäcke der Gruppe voll. Den Schlüsselbund allein benutzen, einen Schlüssel wählen und bei der Frage, ob ein Held etwas ablegen soll, „Nein“. Original ist der Schlüssel danach weder am Bund noch im Gepäck, mit Fix hängt er weiter am Bund. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "363",
+      "titel": "Leere Gruppe hängt das Spiel auf",
+      "was_war_falsch": "Verschwindet der letzte Held einer Teilgruppe (Geldscheißer, Absturz im Schacht), hängt das Spiel.",
+      "so_pruefst_du_es": "Eine Teilgruppe aus einem einzigen Helden bilden und mit ihm in der Finsterkoppenbinge an der untersten Stelle des Schachts mit Seil oder Stabseil dreimal „WEITER ABSEILEN?“ wählen: Original stürzt er ab („PLÖTZLICH SCHREIT … LAUT AUF …“), die Gruppe ist leer und das Spiel hängt oder kann nicht mehr speichern; mit Fix „… KANN ABER WOHLBEHALTEN WIEDER AUS DEM LOCH STEIGEN.“. Ebenso: Einzelheld braut erfolgreich den Geldscheißer (Original verschwindet er, mit Fix passiert nichts) oder lässt sich von der Predigerin in der Stadt überzeugen (Original verlässt er die Gruppe, mit Fix bleibt er trotz des Textes). Probenlog: Talentprobe Alchimie (Geldscheißer); Eigenschaftsprobe IN (Predigerin). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "15",
+      "titel": "Schlüsselbund: falsche „hängt schon dran“-Meldung",
+      "was_war_falsch": "Hängt ein Kurzbogen am Schlüsselbund (das Original erlaubt das), meldet das Spiel beim Anhängen eines Schlüssels zusätzlich, er hänge schon am Bund; das Rezeptbuch prüfte ebenfalls ein Fach außerhalb seiner Tabelle.",
+      "so_pruefst_du_es": "Kaum prüfbar: Kurzbogen und mindestens einen Schlüssel mitnehmen, den Schlüssel an den Bund hängen, dann den Schlüsselbund mit diesem schon angehängten Schlüssel kombinieren und in der Auswahl den Kurzbogen anhängen (das kann auch das Original). Danach erneut den Bund mit einem angehängten Schlüssel kombinieren: Original kommt „DIESER SCHLÜSSEL HÄNGT BEREITS …“ doppelt, mit Fix einmal. Testspielstand SCHLUESL hat einen Bund mit allen 26 Schlüsseln. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "26",
+      "titel": "Gruppe entfernen ändert fremdes Byte",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: group_remove_npc sucht die eigene Gruppe in g_groups, und die Gruppe, die die Funktion aufruft, steht immer dort; der Zweig „nicht gefunden“ (Zugriff auf g_group_sizes[6]) wird nie erreicht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "52",
+      "titel": "Gegenstandssuche über alle Plätze kaputt",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Der kaputte Suchzweig gilt nur für die Platzangaben −2/−3; die einzigen Aufrufer (Schneeschuhe auf zwei Wegen) fragen einen festen Platz (Füße) ab. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "61",
+      "titel": "Gruppe teilen bei sechs Gruppen",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Das Teilen-Menü lehnt bei sechs Gruppen schon vorher ab, die Suche nach einer freien Gruppe ohne Grenze wird dann nie erreicht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "81",
+      "titel": "Zufälliger Gegenstandsverlust fehlerhaft",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: group::lose_random_items wird nirgends aufgerufen (kein Aufrufer im Quelltext). nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "82",
+      "titel": "Gegenstand an jeden Helden: Restmenge falsch",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Der einzige Aufruf gibt jedem Helden genau 1 Stück (Magistratsdokument); bei 1 Stück sind n und n − erhalten gleich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "83",
+      "titel": "Gruppenverwaltung schreibt hinter das Feld",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Wie Nr. 26 – die aufrufende Gruppe wird in g_groups immer gefunden, der Schreibzugriff auf g_group_sizes[6] kommt nicht vor. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "95",
+      "titel": "Leeres Zunderkästchen: doppelte oder alte Meldung",
+      "was_war_falsch": "Benutzt man ein leeres Zunderkästchen, erscheint die Meldung doppelt oder ein alter, unpassender Text.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Ein Zunderkästchen bekommt eine Ladung, und keine Stelle im Spiel zieht sie ab, es wird also nie leer (beliebig viele Fackeln anzünden ist normal). Nur mit einem veränderten Spielstand (Ladung 0) zu sehen: Meldung im Original doppelt, mit Fix einmal. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "131",
+      "titel": "Starker Zaubertrank: „punkte“ klein geschrieben",
+      "was_war_falsch": "Fehlen nach dem starken Zaubertrank noch Astralpunkte, steht in der Meldung „punkte“ statt „Punkte“. (Bis 1.4 gab die Behebung zusätzlich beim Lotosgift eine leere Flasche zurück; das war falsch, denn Lotosgift ist wie Bannstaub ein Pulver im Beutel. Seit 1.5 zurückgenommen, Rückmeldung von Andrean.)",
+      "so_pruefst_du_es": "Ein Magier, dem mehr als 30 AE fehlen (z. B. AE 20 von 60), trinkt im Inventar einen starken Zaubertrank. Original: „… UM 30 punkte.“ (klein geschrieben), mit Fix „… UM 30 Punkte.“. Fehlen 30 AE oder weniger, kommt in beiden Fassungen „… REGENERIERT DIE GESAMTE ASTRALENERGIE …“. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "169",
+      "titel": "Gegenstand benutzen: fehlende Standardfälle",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Tritt im Spiel nicht auf: Lesen und Waffe vergiften werden nur für Gegenstände aufgerufen, die in den switch-Listen stehen (Schriftstücke bzw. Gifte/Öle); der fehlende default-Fall wird nie erreicht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "171",
+      "titel": "Heldensuche: ungenutzte fehlerhafte Funktion",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Randfälle (Suche hinter das Gruppenende, Nullzeiger, Platz −1) betreffen Hilfsfunktionen der Heldensuche, die so nicht erreicht werden. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "219",
+      "titel": "Gruppenwechsel überspringt NSC-Gruppen nicht",
+      "was_war_falsch": "Beim Gruppenwechsel werden Teilgruppen, in denen nur noch der NSC handlungsfähig ist, nicht übersprungen.",
+      "so_pruefst_du_es": "Eine Teilgruppe bilden, in der nur noch der NSC handlungsfähig ist (z. B. NSC mit einem Helden, der danach bewusstlos wird). Von der anderen Gruppe aus „Auf andere Gruppe umschalten“ und diese Gruppe wählen: Original wird umgeschaltet, mit Fix kommt „IN DIESER GRUPPE IST MOMENTAN KEINER IN DER LAGE, ETWAS ZU UNTERNEHMEN.“ und die Auswahl wiederholt sich. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Gruppe & Inventar (20)",
+      "herkunft": ""
+    },
+    {
+      "nr": "2",
+      "titel": "Automatisches Steigern ignoriert die Grenze je Talent",
+      "was_war_falsch": "Beim automatischen Stufenanstieg kann ein Talent in einer Stufe öfter steigen als erlaubt.",
+      "so_pruefst_du_es": "Privater Stand TALENT2 mit Arva. Automatisch steigern. Schwerter steigt im Original zweimal, ab WICHTIG einmal. Stufenanstieg mit automatischem Steigern (Anfängermodus). Im Probenlog zählen, wie oft dasselbe Talent in dieser Stufe erfolgreich steigt. Original greift die Höchstzahl je Talent nie, ein Talent kann öfter steigen als erlaubt, und nach einem Erfolg bricht es früher ab (Fehlversuchszähler bleibt auf 1). Mit Fix steigt jedes Talent höchstens so oft wie erlaubt. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "138",
+      "titel": "Shurinknollen-Gift: Erholung extrem langsam",
+      "was_war_falsch": "Nach einer Vergiftung mit Shurinknolle kehren Körperkraft und Gewandtheit extrem langsam zurück.",
+      "so_pruefst_du_es": "Einen Helden Shurinknollengift trinken lassen (Gegenstand benutzen) und warten, bis KK und GE gesunken sind. Dann die Vergiftung heilen (Gegengift, Belmart) bzw. abklingen lassen und rasten, dabei KK/GE im Heldenbogen beobachten. Original kommt ein verlorener Punkt nur alle 128 Zeittakte zurück (wenn der Zähler überläuft), mit Fix alle 12, also etwa zehnmal so schnell. Testhilfe: Testspielstand SHURIN. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "145",
+      "titel": "Erschaffung: Eigenschaften verschieben falsch geprüft",
+      "was_war_falsch": "Das Verschieben von Eigenschaftspunkten in der Heldenerschaffung wird manchmal verweigert, obwohl es ginge, oder angeboten, obwohl es nicht geht.",
+      "so_pruefst_du_es": "Heldenerschaffung, „Werte ändern“. Gute Eigenschaften senken (jedes Senken hebt schlechte um 2), bis die schlechten Eigenschaften fast alle bei 8 sind (zusammen höchstens 1 Punkt darunter). Original kommt dann sofort „LEIDER IST KEINERLEI ÄNDERUNG MEHR MÖGLICH!“, auch wenn man gute Eigenschaften noch heben könnte (gegen Senken der schlechten). Dasselbe gilt, wenn alle guten Eigenschaften auf 13 stehen. Mit Fix geht es weiter, solange eine der beiden Verschiebungen möglich ist. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "154",
+      "titel": "Blaue Keuche steckt mit Dumpfschädel an",
+      "was_war_falsch": "Wer an Blauer Keuche erkrankt, steckt die anderen mit Dumpfschädel an.",
+      "so_pruefst_du_es": "Ein Held hat Blaue Keuche (entsteht zu 5 % je Tag aus Dumpfschädel). Weiterreisen bzw. rasten, bis sich jemand ansteckt (20 % je Held und Tag, solange keine Erholung eintritt). Original erkranken die anderen an Dumpfschädel, mit Fix an Blauer Keuche. Im Heldenbogen bei den Krankheiten zu sehen. Testhilfe: Testspielstand KEUCHE. Von uns im Port nachgestellt (KEUCHE, Krankheitstag ausgelöst): bei gleichen Würfen (98, 58, 89, 86, 61) prüft das Original die Gefährten auf Dumpfschädel, mit Fix auf Blaue Keuche. Probenlog (Ereignisse): Krankheitsprobe/Ansteckung und Krankheitsverlauf. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "161",
+      "titel": "Automatische Zaubersteigerung lückenhaft",
+      "was_war_falsch": "Beim automatischen Stufenanstieg werden manche Zauber übergangen oder doppelt bedacht.",
+      "so_pruefst_du_es": "Privater Stand MAGIE161. Caldrin automatisch steigern lassen. Die ersten Zauber sind im Original Blitz, Blitz, Eisenrost. Ab WICHTIG sind es Blitz, Eisenrost, Fulminictus. Stufenanstieg einer Hexe, eines Druiden, eines Magiers oder eines Elfen mit automatischem Steigern, die Zauberversuche im Probenlog ansehen. Original wird beim Magier der erste Schulzauber je Runde zweimal versucht, und bei Hexe/Druide/Elf beginnt die erste Typzauber-Schleife ab der zweiten Runde mitten in der Liste, frühe Zauber werden übergangen. Bei Hexe und Druide fehlt außerdem der dritte Durchgang. Mit Fix kommt jeder Zauber der Listen der Reihe nach je einmal dran. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "165",
+      "titel": "DSA-1-Import: Magier und Hexe mit vollem Rucksack verlieren Rucksackplatz 1",
+      "was_war_falsch": "Für den neuen Magierstab bzw. Hexenbesen löscht der Import bei vollem Rucksack den ersten Rucksackplatz (z. B. den Wasserschlauch). Die Behebung bis 1.4 war wirkungslos, seit 1.5 repariert (Rückmeldung von Andrean). Außerdem wurde negatives Geld auf 1000 Heller gesetzt.",
+      "so_pruefst_du_es": "In der Schicksalsklinge einen Magier (oder eine Hexe) mit Stab bzw. Besen in der Hand und vollem Rucksack (16 Plätze, keine Schlüssel) speichern und in Sternenschweif importieren. Original: Rucksackplatz 1 fehlt danach. Mit Fix: alles da, der neue Stab bzw. Besen liegt in der Hand. Ist ein Rucksackplatz frei, verliert keine Fassung etwas. Geldteil: Ein Held mit negativem Geld im DSA-1-Stand hat im Original danach 10 Dukaten, mit Fix 0. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "179",
+      "titel": "Kein Hunger und Durst beim Rasten",
+      "was_war_falsch": "Während Rast und Schlaf bekommen die Helden weder Hunger noch Durst.",
+      "so_pruefst_du_es": "In der Wildnis oder im Dungeon (nicht in der Herberge) 8 Stunden rasten und Hunger/Durst im Heldenbogen vorher und nachher vergleichen. Original steigt der Hunger beim Rasten gar nicht (2/3 bzw. 1/3 wird zu 0) und der Durst nur, wenn der Hungerzeitgeber abgelaufen ist. Mit Fix steigt der Hunger um etwa 2/3 Punkt je Stunde, der Durst um 2/3 bzw. 4/3 (zufällig gerundet). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "214",
+      "titel": "Tanzen für Geld nutzt Musizieren",
+      "was_war_falsch": "Beim Tanzen für Geld zählt nicht der Tanzen-Wert, sondern Musizieren – ein guter Musiker verdient doppelt.",
+      "so_pruefst_du_es": "Stadt, „Talent anwenden“ → Tanzen mit einem Helden, der viel Musizieren und wenig Tanzen hat (oder umgekehrt). Original wird auf Musizieren geprobt (ein guter Musiker verdient auch beim Tanzen 100…300 Heller), mit Fix auf Tanzen. Probenlog: Talentprobe Tanzen (Original zeigt Musizieren). ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "215",
+      "titel": "Tollwut-Anfall: Beruhigen gelingt verkehrt herum",
+      "was_war_falsch": "Bei einem Tollwut-Anfall gelingt das Beruhigen nur, wenn mindestens ein Held an seiner Charisma-Probe scheitert; bestehen alle, misslingt es.",
+      "so_pruefst_du_es": "Ein Held mit Tollwut bekommt ab Tag 3 einen Anfall („… HAT PLÖTZLICH SCHAUM VOR DEM MUND …“), „BERUHIGT HABT?“ wählen. Im Probenlog stehen die CH-Proben aller Helden. Original: bestehen alle, kommt „ES GELINGT EUCH NICHT, … ZU BERUHIGEN.“, scheitert einer, gelingt es. Mit Fix gelingt es nur, wenn alle bestehen. Testhilfe: Testspielstand TOLLWUT oder TEST-Fassung (Tollwut sicher). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "369",
+      "titel": "Kräuterboni bleiben nach Verdrängung erhalten",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "💰 Im Heldenbogen dreimal Atmonblüten essen. Jede belegt zehn der 20 Plätze und erhöht zehn Talente um je 2. Nach fünf Stunden mit den Ausgangswerten vergleichen. Im Original können verdrängte Boni bleiben. Ab WICHTIG werden sie zurückgenommen. Talentänderungen erfolgen still, auch beim Verdrängen und Ablauf. Die Wertmeldung etwa für MR beim Menchalkaktus ist hier kein Prüfmerkmal. Ein allgemeiner Verzehrtext ist bei eingeschalteter Meldung vorgesehen. Warum auch er bei Andrean fehlte, ist offen. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "107",
+      "titel": "Werte ändern ohne gewählten Typ Prüfgrenze: Ohne gewählten Typ hängt die Entscheidung im Original vom Restwert einer lokalen Dialogantwort ab. Der Entwurf legt diesen Wert nicht fest. nicht gezielt prüfbar",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "116",
+      "titel": "Automatische Erschaffung liest über das Listenende hinaus",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar. Normalerweise sind die Versuche vorher verbraucht. ALLES begrenzt den Zugriff auf 25 Talente und 45 Zauber. Mehrfache Einträge bleiben absichtlich erhalten. Die Steigerungsliste erläutert Reihenfolge und Grenzen für jeden Typ. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "152",
+      "titel": "Alchimie/Schätzen: kleine Randfehler",
+      "was_war_falsch": "Kaum sichtbar; Schätzen kann einen Preis von 0 nennen.",
+      "so_pruefst_du_es": "Talent Schätzen auf einen sehr billigen Gegenstand (Wert unter 2 Heller, halber Wert ergibt 0) anwenden, bis die Probe misslingt. Original nennt dann einen Preis von 0, mit Fix mindestens 1 Heller (wie bei gelungener Probe). Der Alchimie-Teil (14. Rezept) ist nicht sichtbar. Probenlog: Talentprobe Schätzen. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "178",
+      "titel": "Erschaffung: Grenzwerte uneinheitlich verglichen",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der Unterschied zwischen Vergleich mit und ohne Vorzeichen zeigt sich erst bei Eigenschaftswerten über 127, die es in der Erschaffung nicht gibt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "201",
+      "titel": "Startausrüstung: Lesen hinter dem Eintrag",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Nicht sichtbar: Beim vierten Eintrag wird nur ein Byte hinter der Liste gelesen und das Ergebnis verworfen. Die Startausrüstung ist mit und ohne Fix gleich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "372",
+      "titel": "Unverbrauchte Zauberversuche nach Typwechsel",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im fortgeschrittenen Modus im selben Entwurf vom Magier mit offenen Zauberversuchen zum Krieger wechseln. Beim nächsten manuellen Aufstieg die Talente abschließen. Original und WICHTIG können zur unbrauchbaren Zauberwahl führen. ALLES leert den Vorrat beim Aufstieg auch für ältere Helden. Magiebegabte behalten ihre Versuche. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "382",
+      "titel": "Erneute Shurinvergiftung während der Erholung",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im privaten Stand SHURIN2 mit Yazinda während der Erholung nochmals Shurinknollengift trinken. Original lässt die Genesung weiterlaufen. ALLES beginnt eine neue Vergiftung und behält die noch ausstehenden KK- und GE-Gutschriften. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "384",
+      "titel": "Dumpfschädel geht zu selten in Blaue Keuche über",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Mit DUMPF über Mitternacht rasten. Probenlog zum Krankheitsverlauf ansehen. Original und WICHTIG treffen bei W100 von 1 bis 4, ALLES von 1 bis 5. Nur die 5 ändert den Verlauf. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Helden & Werte (18)",
+      "herkunft": ""
+    },
+    {
+      "nr": "4",
+      "titel": "Nächtlicher Dieb bestiehlt nur den ersten Helden",
+      "was_war_falsch": "Bei einem nächtlichen Diebstahl im Schlafsaal fehlen nur Sachen aus dem Rucksack des ersten Helden.",
+      "so_pruefst_du_es": "Eine einfache Herberge in Lowangen, Schlafsaal mieten und schlafen, bis morgens „IRGENDJEMAND HAT SICH WÄHREND DER NACHT AN EUREM GEPÄCK ZU SCHAFFEN GEMACHT …“ kommt (20 % je Nacht, und kein wacher Held darf den Dieb bemerken). Im Original fehlen Rucksackgegenstände nur beim ersten Helden, mit Fix bei allen (je Platz 10 %). Testhilfe: TEST-Fassung: Dieb zu 90 %. Probenlog (Ereignisse): nächtlicher Dieb in der Herberge (W100 gegen 20). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "51",
+      "titel": "Herbergsdieb stiehlt nie Proviant, sondern Geld",
+      "was_war_falsch": "In einfachen Herbergen nimmt der Dieb nie Proviantpakete, sondern morgens immer Geld.",
+      "so_pruefst_du_es": "Einfache Herberge in Lowangen, mit Proviantpaketen im Rucksack und Geld schlafen. Morgens kommt in etwa 30 % der Nächte „ALS IHR MORGENS EURE AUSRÜSTUNG ÜBERPRÜFT, STELLT IHR FEST, DASS IHR BESTOHLEN WORDEN SEID.“ Im Original fehlen dann 10–100 Silber, die Proviantpakete bleiben. Mit Fix fehlt ein Proviantpaket und das Geld bleibt. Beim seltenen Nachtdieb (Nr. 4) verschwinden mit Fix zusätzlich bis zu 2 Pakete je Held. Testhilfe: TEST-Fassung: Dieb zu 90 %. Probenlog (Ereignisse): nächtlicher Dieb in der Herberge. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "71",
+      "titel": "Lagerhaus beim ersten Besuch manchmal gesperrt",
+      "was_war_falsch": "Beim ersten Besuch eines Lagerhauses ist es mit etwa 4 % Wahrscheinlichkeit sofort für Monate geschlossen bzw. ausgeraubt.",
+      "so_pruefst_du_es": "Spielstand, in dem noch nie ein Lagerhaus betreten wurde, dann ein Lagerhaus betreten (8–18 Uhr). Im Original ist es beim ersten Besuch in 4 % der Fälle sofort „VOLLSTÄNDIG ABGEBRANNT“ bzw. „VON EINER BARBARENHORDE AUSGEPLÜNDERT“ und für Monate zu. Mit Fix wird beim ersten Besuch gar nicht gewürfelt, erst nach 30 Tagen. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "72",
+      "titel": "Boron-Wunder: Totenerweckung viel zu häufig",
+      "was_war_falsch": "Nach dem Boron-Wunder „Schutz vor Untoten“ erwecken weitere Boron-Wunder drei Tage lang fast immer einen toten Helden.",
+      "so_pruefst_du_es": "Mit einem toten Helden im Boron-Tempel Wunder erbitten, bis „BORON GEWÄHRT EUCH SCHUTZ VOR UNTOTEN.“ kommt, und innerhalb der folgenden 3 Tage weiter bitten. Im Original erweckt danach fast jedes gewährte Boron-Wunder den Toten („BORON SEI GEPRIESEN! ER SENDET … ZURÜCK …“). Mit Fix bleibt die Erweckung so selten wie sonst. Probenlog (Ereignisse): Wunderwurf im Tempel (W100 gegen Wert, Wunderwurf). offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "78",
+      "titel": "Lagerhaus: Verderb nach einem Jahr verkehrt herum",
+      "was_war_falsch": "Wer Waren knapp über ein Jahr einlagert, verliert fast alles, wer knapp 15 Monate wartet, fast nichts.",
+      "so_pruefst_du_es": "Mit Fix nicht zu sehen: Seit der Lagergebühr-Behebung (Nr. 352) gilt das Lager nach jedem Besuch als frisch, nach einem Jahr verdirbt dann nichts mehr. Die Behebung der umgekehrten Verlustrechnung wirkt nur, wenn ein Lager über ein Jahr nicht betreten wurde und die Gebühr nicht bezahlt werden konnte. Nicht gezielt prüfbar. nicht gezielt prüfbar",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "149",
+      "titel": "Ankunft in Lowangen: erster Textteil fehlt",
+      "was_war_falsch": "Bei einer Ankunft in Lowangen fehlt der erste Teil des Begrüßungstexts.",
+      "so_pruefst_du_es": "Antharon unterwegs getroffen, aber nicht in der Gruppe. Nach dem Orklager mit dem Salamanderstein zum ersten Mal Lowangen betreten. Im Original beginnt Gavrons Fenster gleich mit „ICH BIN GAVRON, DER BRUDER VON ANTHARON …“. Mit Fix steht davor „DA SCHÄLT SICH EIN SCHWARZHAARIGER KERL AUS DER MENGE UND KOMMT AUF EUCH ZUGELAUFEN.“ offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "155",
+      "titel": "Herberge: Abbruch löscht die alte Zimmerbuchung",
+      "was_war_falsch": "Bricht man in der Herberge eine Umbuchung ab, ist die alte Zimmerbuchung weg (das Geld kommt zurück).",
+      "so_pruefst_du_es": "Herberge mit Zimmerkategorien (nicht die einfachen in Lowangen): Zimmer mieten, dann erneut „Zimmer“, die Frage „IHR HABT HIER SCHON EIN ZIMMER GEMIETET! WOLLT IHR EIN ANDERES ZIMMER NEHMEN?“ mit Ja beantworten und die Zimmerauswahl mit ESC abbrechen. Im Original ist die Buchung weg (Geld zurück, kein Schlafen möglich). Mit Fix gilt die alte Buchung wieder, und der Preis ist wieder abgezogen. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "186",
+      "titel": "Stadtereignisse: Text fehlt, gleiche Antworten",
+      "was_war_falsch": "Bei einem Stadtereignis erscheint ein Text nie, und zwei Antworten führen zum selben Text.",
+      "so_pruefst_du_es": "Gashok, nach dem Hinweis auf Valpor von Kuslik (Gespräch GASINFO2) zum ersten Mal an seiner Tür: „Na und?“ → „IHR SEHT GAR NICHT AUS WIE EIN MÖRDER …“ → „DIE ANDEREN ZUGEZOGENEN VIELLEICHT?“. Im Original verlangt er sofort Geld (2 D werden abgezogen) und nennt dann die beiden Namen („ERHOLT VON TIEFHUSEN … UND DEREGORN VON DONNERBACH …“). Mit Fix kommt beim ersten Mal kostenlos „ALSO WEDER ZU ERHOLT VON TIEFHUSEN NOCH ZU DEREGORN VON DONNERBACH PASSEN IHRE NAMEN …“. Teilfix: beim Wiederkommen (rematch) führen Antwort 2 und 3 weiter zum selben Text. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "206",
+      "titel": "Absturz bei der Bengram-Verwechslung in Tjolmar",
+      "was_war_falsch": "Wird ein Zwerg in Tjolmar für den Verräter Bengram gehalten und ist kaum noch ein Held einsatzfähig, kann das Spiel abstürzen; die Bettler-Spende zieht außerdem auch ohne Geld ab.",
+      "so_pruefst_du_es": "Tjolmar mit mindestens 3 Helden, darunter ein männlicher Zwerg und höchstens ein weiterer handlungsfähiger Held (z. B. einer bewusstlos). Das Zufallsereignis „DAS IST DOCH BENGRAM, EINER DER VERRÄTER!“ abwarten, die MU-Proben gehen überwiegend daneben. Im Original zeigt der Folgetext Unsinnsnamen, und das Spiel kann abstürzen. Mit Fix gibt es keinen Text, nur der eine Held nimmt W4 LE. Bettler-Teil: in einer Stadt außer Gashok mit weniger als 1 D (100 Heller) einem Bettler mit Ja spenden. Im Original wird trotzdem abgezogen (Geld ins Minus), mit Fix nicht. Testhilfe: TEST-Fassung: Stadtereignis zu 50 % je Schritt. Probenlog: Eigenschaftsprobe MU (alle Helden), Eigenschaftsprobe GE (+3, die anderen). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "216",
+      "titel": "Lowangen, zweites Stadttor: Unsinnstext",
+      "was_war_falsch": "Bei der Ankunft am zweiten Stadttor von Lowangen erscheint ein unsinniger Text.",
+      "so_pruefst_du_es": "Nach dem Orklager zum ersten Mal Lowangen betreten, und zwar durch das zweite Stadttor (Felder (28,4), (29,5), (30,4)). Im Original zeigt das Fenster mit Gavrons Bild Zeichensalat. Mit Fix steht dort „WIE AUS DEM BODEN GEWACHSEN STEHT PLÖTZLICH EINE GESTALT VOR EUCH.“ offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "352",
+      "titel": "Lagerhaus: Waren kehren zurück, Lagerkosten explodieren",
+      "was_war_falsch": "Nach mehreren Einlagerungen werden die Lagerkosten absurd hoch und sperren das Lager, als verloren gemeldete Waren liegen beim nächsten Besuch wieder da.",
+      "so_pruefst_du_es": "Etwas einlagern, ein paar Tage reisen oder rasten und wieder hineingehen. Original: Die Meldung nennt eine Gebühr, das Gruppengeld bleibt gleich, die Gebühr wächst bei jedem Besuch weiter. Mit Fix: Das Geld sinkt um genau diesen Betrag, danach beginnt die Zählung neu. Ebenso stimmt der Warenwert nach mehrmaligem Einlagern (keine Verdopplung). Bekannte Grenze: Weil das Lager nach dem Bezahlen als frisch gilt, verderben mit Fix keine Waren mehr nach einem Jahr (siehe Nr. 78). offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "374",
+      "titel": "Markthalle Lowangen: Ereignis bleibt hängen",
+      "was_war_falsch": "Nach einem zweiten Besuch der Markthalle endet der nächste Kampf schon nach dem ersten toten Gegner, und alle anderen fliehen.",
+      "so_pruefst_du_es": "Lowangen, Markthalle: „oder abwarten?“, dann „versuchen das Gesindel abzuwimmeln?“, gegen die Bettler kämpfen. Die Markthalle erneut betreten, bis die Bettler wieder kommen, und wieder kämpfen wollen: Es kommt nur „PLÖTZLICH KOMMEN EIN PAAR MESSER ZUM VORSCHEIN!“ ohne Kampf. Im Original fliehen danach im nächsten beliebigen Kampf nach dem ersten toten Gegner alle übrigen („ALS EINER DER BETTLER ZUSAMMENBRICHT …“), und der Kampf gilt als gewonnen. Mit Fix läuft der nächste Kampf normal. offen",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "11",
+      "titel": "Marktstand mit unbekanntem Feld",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Im Spiel unerreichbar. In der Hafenstadt liegt der Feldtyp „Marktstand“ nur auf den drei bekannten Feldern, deshalb gibt es keinen Fall mit unbestimmter Standart. Die drei Marktstände verhalten sich in beiden Fassungen gleich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "55",
+      "titel": "Fähre Hilvalla: zu wenig Geld zeigt Begrüßung erneut",
+      "was_war_falsch": "Hat man an der Fährstation in Hilvalla zu wenig Geld, erscheint beim nächsten Mal wieder der lange Begrüßungstext.",
+      "so_pruefst_du_es": "Hilvalla (Reisekarte) mit weniger als 3 bzw. 5 Dukaten: „zur Fährstation“ und eine Fahrt wählen, es kommt „FÜR EINE SOLCHE BOOTSFAHRT FEHLT EUCH LEIDER DAS NÖTIGE GELD!“. Im Original kommt danach wieder der lange Text „HILVALLA ALS DORF ZU BEZEICHNEN WÄRE ÜBERTRIEBEN …“. Mit Fix kommt „WAS HABT IHR ALS NÄCHSTES VOR. WOLLT IHR“. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "158",
+      "titel": "Schenke: leerer Text, merkwürdiger Rundenzähler",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar. In der Schenke ruft das Original das Textfenster auch mit leerem Text auf, das Fenster fängt leere Texte aber selbst ab. Die Behandlung des Rundenzählers nach „bezahlen“ bleibt (Teilfix) und hat keine sichtbare Folge. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "184",
+      "titel": "Straßenüberfall: Lesen hinter der Liste",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht gezielt sichtbar. Beim Straßenüberfall in der Stadt (trifft Helden ohne Hose, etwa jeder 16. Schritt) liest das Original bei einer reinen Frauen- bzw. Männergruppe einen Eintrag hinter der Liste. Ob dann ein falscher Name erscheint, hängt vom Speicherinhalt (Byte 0000:0034) ab. Mit Fix bleibt es bei den regulären Texten. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Städte & Orte (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "32",
+      "titel": "Entwicklereingabe überschreibt Speicher",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Beide Umschalttasten öffnen den Entwicklerbildschirm. Der Puffer hat 40 Plätze. Schon 40 Zeichen und die Eingabetaste schreiben über das Ende. Das Spiel kann danach normal weiterlaufen. WICHTIG lässt 39 Zeichen und die Eingabetaste zu. Die Eingabegrenze ist sichtbar, die Folge des Überschreibens ungewiss. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "129",
+      "titel": "Speicherfehler löscht die falsche Datei",
+      "was_war_falsch": "Ist der Datenträger beim Speichern voll, bleibt der kaputte Spielstand stehen, und eine andere Datei wird gelöscht. Prüfgrenze: Der Fehler setzt einen abgebrochenen Schreibvorgang voraus. Weder TEST noch ein Spielstand erzeugt ihn. Bitte kein Laufwerk dafür füllen. nicht gezielt prüfbar",
+      "so_pruefst_du_es": "",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "197",
+      "titel": "Blickrichtung nach dem Laden im Tempel",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Wie Andrean beobachtet hat, direkt nach Verlassen eines Gebäudes speichern und im Tempel laden. Für den Vergleich einen Ausgang wählen, an dem die Gruppe nicht nach Süden schaut. Im Original sieht sie nach dem Laden nach Süden. Bei normalem Speichern draußen bleibt die Richtung erhalten. Ab WICHTIG stimmt sie in beiden Fällen. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "379",
+      "titel": "DSA-1-Import setzt den Spielmodus auf „Anfänger“ zurück",
+      "was_war_falsch": "Wer „Fortgeschritten“ wählt (beim ersten Start oder in den Optionen) und dann eine Gruppe aus der Schicksalsklinge lädt, spielt danach im Anfängermodus: Der Import lädt den Grundzustand des Spiels mit, und der steht auf „Anfänger“. Gemeldet von Andrean.",
+      "so_pruefst_du_es": "Spielordner-Kopie ohne GAMES\\LASTGAME starten, „Fortgeschritten“ wählen, im Lademenü einen Schicksalsklinge-Spielstand laden (Import). Original: In den Optionen steht danach „Anfänger“. Mit Fix bleibt „Fortgeschritten“. Ebenso später: Optionen auf „Fortgeschritten“, dann einen DSA-1-Stand importieren. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": "Gemeldet von Andrean"
+    },
+    {
+      "nr": "17",
+      "titel": "Speicherleck beim Verlassen der 3D-Ansicht",
+      "was_war_falsch": "Nichts Sichtbares; bei jedem Verlassen geht ein wenig Speicher verloren.",
+      "so_pruefst_du_es": "Nur an zwei Stellen: Tiefhusen (Stadt 5) nach dem Phex-Finale oder Dungeon 6 (Orkfeste, BLUT1) nach dem Ereignis mit den orkischen Kriegshunden. Dort die 3D-Ansicht oft verlassen und zurückkehren (Lager, Spielstand-Menü). Den freien Speicher im Entwicklerbildschirm (beide Umschalttasten) vorher und nachher vergleichen. Im Original sinkt er mit jedem Verlassen um zwei Flächen eines 3D-Objekts. Mit Fix bleibt er gleich. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "33",
+      "titel": "Kalender: falscher Tagesüberlauf",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: date_set wird nur vom Lagerhaus aufgerufen, und zwar mit Tag 0. Der Überlaufzweig läuft nie. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "34",
+      "titel": "Kalender: Tick-Überlauf verliert Restzeit",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der einzige Aufrufer (Lagerhaus) übergibt 0 Ticks. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "86",
+      "titel": "CD-Zwischenspeicher bei Lesefehlern kaputt",
+      "was_war_falsch": "Nur bei einer fehlerhaften CD kann eine kaputte Zwischenspeicher-Datei entstehen.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Tritt nur bei Lesefehlern der CD oder einem unbekannten Dateityp auf. Das GOG-CD-Abbild in DOSBox liest fehlerfrei. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "88",
+      "titel": "Wegetexte: hängende Zeiger",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die alten Zeiger werden vor jeder neuen Nutzung überschrieben (Nachladen über g_tev_reload). Der Fix nullt sie nur zusätzlich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "91",
+      "titel": "Dateizugriff: Handle-Leck und späte Fehlerprüfung",
+      "was_war_falsch": "Nur bei Lesefehlern der Spieldaten können falsche Daten geladen werden.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Wirkt nur bei Lesefehlern der Spieldaten oder ungültigen Dateikennungen. Das Handle-Leck betrifft ein einziges Handle beim Start und zeigt sich nicht. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "209",
+      "titel": "Speicherfehler bei über 160 MB XMS",
+      "was_war_falsch": "Nur auf Rechnern mit mehr als 160 MB XMS-Speicher wird beim Start Speicher überschrieben.",
+      "so_pruefst_du_es": "Nur mit sehr viel Speicher: DOSBox-X oder DOSBox Staging mit memsize=200 (klassisches DOSBox erlaubt höchstens 63 MB, das GOG-Paket stellt 16 ein). Das Spiel reserviert beim Start XMS in 16-MB-Blöcken. Im Original schreiben der 11. und 12. Block über das Feld hinaus in g_xms_reserved und in den Pfadpuffer g_path_init. Mögliche Folge: Start- oder Ladefehler (welche, ist nicht vorhergesagt). Mit Fix startet es normal, mehr als 10 Blöcke werden nicht reserviert. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "230",
+      "titel": "CD-Prüfung bei leerer PATH.CFG",
+      "was_war_falsch": "Bei leerer Konfigurationsdatei meldet das Spiel meist, es gebe kein CD-ROM-Laufwerk.",
+      "so_pruefst_du_es": "Im kopierten Spielordner PATH.CFG durch eine leere Datei ersetzen. Original und Fix melden dann in der Regel beide „DAS IN PATH.CFG ANGEGEBEN LAUFWERK IST KEIN CD-ROM-LAUFWERK.“ und enden. Ein Unterschied entsteht nur, wenn der Zufallswert im Original zufällig der Buchstabe des CD-Laufwerks ist. Daher nicht gezielt prüfbar. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "231",
+      "titel": "CD-Prüfung bricht ohne Aufräumen ab",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Sichtbar ist nur der Rückgabecode. In DOSBox von Hand (nicht über die Startdatei) im kopierten Spielordner PATH.CFG umbenennen, die EXE starten („PATH.CFG NICHT GEFUNDEN.“), danach IF ERRORLEVEL 1 ECHO FEHLERCODE eingeben. Das Original endet per INT 20h mit Errorlevel 0, es kommt keine Ausgabe. Mit Fix endet es per exit(1), und „FEHLERCODE“ erscheint. Aufzuräumen gibt es zu diesem Zeitpunkt noch nichts. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "232",
+      "titel": "Speichern: Existenzprüfung mit > statt >=",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Nicht erreichbar: Handle 0 ist unter DOS immer stdin, _open liefert also nie 0. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "304",
+      "titel": "XMS-Vorgabe ohne Rücksprung",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Das Spiel ruft beim Start immer zuerst xms_present auf, die fehlerhafte Vorgabe wird nie benutzt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "307",
+      "titel": "Kopierroutine verliert ungerades Byte",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: flat_copy bekommt nur gerade Längen. Die Auslagerung rundet beim Schreiben auf, die einzige ungerade Lesung (9 Bytes, Nr. 198) läuft über den XMS-Sonderfall. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Technik & Speicher (16)",
+      "herkunft": ""
+    },
+    {
+      "nr": "110",
+      "titel": "Stabzauber prüft eine Eigenschaft doppelt",
+      "was_war_falsch": "Die Probe für Stabzauber prüft eine Eigenschaft doppelt und eine andere gar nicht.",
+      "so_pruefst_du_es": "Magier mit Zauberstab, „Magie anwenden“ → „Stabzauber“ für den 1. oder 2. Stabzauber (21 bzw. 23 AE). Im Probenlog steht die Dreifachprobe: Original KL/KL/KL, mit Fix KL/KL/CH wie vorgesehen. Beim 3. und 4. Stabzauber (KL/CH/CH) gibt es keinen Unterschied. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "159",
+      "titel": "Armatrutz eine Stufe höher als die AE erlaubt",
+      "was_war_falsch": "Armatrutz bietet eine Stufe an, die mehr AE kostet, als der Held hat; der Zauber wirkt trotzdem voll und verbraucht nur die vorhandene AE.",
+      "so_pruefst_du_es": "Armatrutz mit genau 10 AE sprechen. Original fragt „UM WIEVIELE PUNKTE SOLL DER RÜSTSCHUTZ ERHÖHT WERDEN (MAX 4)?“ (kostet 16 AE), wählt man 4, steigt der RS um 4 und die AE fällt nur auf 0; mit Fix ist das Maximum 3 (9 AE). Bei einer Quadratzahl als AE (z. B. 9) gibt es keinen Unterschied. Probenlog: Zauberprobe Armatrutz. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "166",
+      "titel": "Nihilatio Gravitas über die AE hinaus",
+      "was_war_falsch": "Nihilatio Gravitas bietet Stufen bis zur Heldenstufe an, auch wenn die AE dafür nicht reicht; der Zauber wirkt trotzdem voll.",
+      "so_pruefst_du_es": "Magier Stufe 5 mit 10 AE spricht Nihilatio Gravitas: Original „(… KÖNNTE MOMENTAN MAX. 5 SCHRITT SCHAFFEN)“ (25 AE), Stufe 5 gewählt gibt ein Feld von 10 Schritt und die AE fällt nur auf 0; mit Fix „MAX. 2 SCHRITT“. Umgekehrt Stufe 3 mit 50 AE: Original bis 10, mit Fix bis 3. Probenlog: Zauberprobe Nihilatio Gravitas. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "173",
+      "titel": "Hexenspeichel heilt mehr, als die AE bezahlt",
+      "was_war_falsch": "Hexenspeichel müsste doppelt so viel AE kosten, wie er heilt, wird aber nie durch die vorhandene AE begrenzt – man heilt für wenig AE viel.",
+      "so_pruefst_du_es": "Hexe mit 20 AE, einem anderen Helden fehlen 30 LE: Hexenspeichel, bei „WIEVIEL LE SOLL … VERSUCHEN BEI … ZU HEILEN?“ 20 eingeben. Original heilt er 30 LE, die AE fällt auf 0 (Kosten wären 60), mit Fix heilt er 10 LE für 20 AE (Kosten doppelt so hoch wie die Heilung, höchstens die vorhandene AE). Probenlog: Zauberprobe Hexenspeichel. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": true,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "188",
+      "titel": "Eigenschaften bei Verbündeten auf zwei Feldern",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Mit Böser Blick einen Zweifeldgegner auf die eigene Seite holen. Ein weiterer Feind muss im Kampf bleiben. Eigenschaften seid gelesen auf das Vorderfeld und danach auf das Hinterfeld richten. Ab WICHTIG kommt auf beiden Feldern die Zauberprobe, bei Erfolg erscheinen die Werte. Im Original scheitern beide Ziele schon vor der Probe. Angriffe und andere gegnerische Sprüche bleiben gesperrt. Balsam braucht ein Heldenziel. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "220",
+      "titel": "Meditation verbraucht bei wenig LE unnötig Lebenspunkte",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Mit fehlender AE und 6 LE erfolgreich meditieren. Im Original gehen 1 LE und die eingesetzte 1 AE verloren. Der negative Rechenwert von −2 wird nicht als AE abgezogen. Bei 7 bzw. 8 LE verliert man bis zu 2 bzw. 3 LE ohne Ertrag. WICHTIG verhindert den nutzlosen LE-Abzug. Der Einsatz bleibt. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "377",
+      "titel": "Visibili wirkt nur auf den Zaubernden",
+      "was_war_falsch": "Visibili macht nur den Zaubernden unsichtbar, und in einer Gruppe gibt es trotzdem jeden Kampf.",
+      "so_pruefst_du_es": "Gruppe aus mehreren Helden: Visibili sprechen („WIE LANGE (SPIELRUNDEN) SOLL … UNSICHTBAR WERDEN?“, 5 AE je Spielrunde), dann in einen Kampf laufen (Zufallsbegegnung oder fester Kampf). Original findet der Kampf statt, nur der Zaubernde ist unsichtbar, mit Fix sind alle lebenden Helden (auch der NSC) unsichtbar und der Kampf fällt aus. Eine Einzelheldin umgeht Kämpfe in beiden Fassungen. Probenlog: Zauberprobe Visibili. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "378",
+      "titel": "Gardianum fängt direkten Zauberschaden ab",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im Kampf Gardianum sprechen. Der persönliche Schild hat eingesetzte AE plus Stufe. Danach den geschützten Helden von einem zweiten Helden mit Fulminictus oder Ignifaxius treffen lassen. Auch die Gegner auf Weg 7 bzw. 225 eignen sich. Ab WICHTIG wird nach Feuerbann der Schild bis zur Erschöpfung verbraucht. Die AE des Angreifers werden dadurch nicht gespart. Im Probenlog die einzelnen Abzüge vergleichen. Der Schild endet nach dem Kampf. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "48",
+      "titel": "Brenne toter Stoff ohne Fackel: Meldung zufällig",
+      "was_war_falsch": "Ohne Fackel oder Lampe erscheint beim Zauber mal die Hinweismeldung, mal passiert gar nichts.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Unter DOS erscheint die Meldung auch im Original immer richtig (die betroffene Variable erbt stets denselben Wert, nie den Auslöser des Fehlers). Die Behebung bleibt vorsorglich. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "148",
+      "titel": "Nichtzauberer können das Zaubermenü öffnen",
+      "was_war_falsch": "Auch Helden ohne Magie können im Heldenbogen das Zaubermenü öffnen, scheitern dann aber.",
+      "so_pruefst_du_es": "Nicht gezielt prüfbar: Die Zauberseiten des Heldenbogens erreicht nur ein zauberkundiger Held, alle drei Wege dorthin prüfen den Heldentyp. Die Warnung „DIESER HELD BEHERRSCHT LEIDER KEINE ZAUBER.“ kommt in beiden Fassungen. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "163",
+      "titel": "Heldenzauber: Lesen hinter der Tabelle",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Schleife bricht für jede gültige Zaubernummer vor dem 13. Eintrag ab; der Lesezugriff hinter die Tabelle käme nur mit einer ungültigen Nummer zustande, die das Spiel nicht übergibt. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "383",
+      "titel": "Unzulässiges Selbstziel im Kampf",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Mit verbleibenden BP einen Fulminictus wählen und auf das eigene Feld zielen. Das Original sucht mögliche Standorte. ALLES meldet das unzulässige Selbstziel und kehrt zur Auswahl zurück. Erlaubte Selbstzauber bleiben verfügbar. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "385",
+      "titel": "Blitz dich find ohne Zauberprobe",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im Kampf einen Helden mit niedrigem Zauberwert auf einen Gegner zielen lassen. Original und WICHTIG überspringen die Probe. ALLES prüft KL/IN/GE. Bei Misserfolg bleibt die Blendung aus und es werden regulär 2 statt 5 AE berechnet. Selbstziele bleiben unzulässig. Im Probenlog nach Blitz suchen. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "386",
+      "titel": "Spurlos trittlos fährtenlos ohne Zauberprobe",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Außerhalb des Kampfes Spurlos mit niedrigem Zauberwert sprechen. Erst ALLES zeigt die Probe auf IN/GE/GE im Probenlog. Bei Misserfolg werden regulär 3 statt 7 AE berechnet. Ein gelungener Zauber meldet wie bisher den Erfolg. Eine Auswertung von Spuren gibt es nicht. ✅ im Spiel getestet",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "387",
+      "titel": "Speerwurf prüft das falsche Talent",
+      "was_war_falsch": "",
+      "so_pruefst_du_es": "Im Kampf einen normalen oder magischen Speer aus der Entfernung werfen. Im Probenlog steht im Original und in WICHTIG Schusswaffen, in ALLES und TEST Wurfwaffen. Im Inventar bleibt die Waffenart Speere. offen",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Magie (14)",
+      "herkunft": ""
+    },
+    {
+      "nr": "20",
+      "titel": "Fahrender Händler: Ware bezahlt, aber nicht erhalten",
+      "was_war_falsch": "Kauft man beim fahrenden Händler mehr, als ins Gepäck passt, zahlt man alles, bekommt aber nur einen Teil.",
+      "so_pruefst_du_es": "Beim fahrenden Händler mit fast vollem Gepäck mehr Ware in den Korb legen, als passt (z. B. mehrere schwere Teile), und kaufen, das Geld vorher und nachher vergleichen. Original kommt „IHR HABT MEHR GEKAUFT, ALS IHR TRAGEN KÖNNT!“, die Verteilung bricht beim ersten nicht passenden Posten ab (folgende Posten fehlen ganz), aber der volle Preis wird abgezogen. Mit Fix werden alle Posten verteilt, soweit Platz ist, und nur die gelieferte Ware wird bezahlt (abzüglich Rabatt). Probenlog: Talentprobe Feilschen. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "84",
+      "titel": "Laden: Ware bezahlt, aber nicht erhalten",
+      "was_war_falsch": "Kauft man im Laden mehr, als ins Gepäck passt, zahlt man alles, bekommt aber nur einen Teil.",
+      "so_pruefst_du_es": "In einem Laden mit fast vollem Gepäck mehr kaufen, als passt (z. B. mehrere Rüstungen), und den Kauf bestätigen. Original: „IHR HABT MEHR GEKAUFT, ALS IHR TRAGEN KÖNNT!“, ein Teil fehlt, bezahlt wird alles. Mit Fix bezahlt man nur die gelieferte Ware. Das gilt auch, wenn sich durch die Nachfrage der Preis während des Kaufs ändert. Probenlog: Talentprobe Feilschen. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "94",
+      "titel": "Laden: Gepäckwarnung fehlt oder falsch",
+      "was_war_falsch": "Die Kaufmaske warnt nicht zuverlässig, wenn die Ware nicht mehr ins Gepäck passt.",
+      "so_pruefst_du_es": "Laden mit z. B. 2 freien Rucksackplätzen: drei verschiedene nicht stapelbare Waren nacheinander mit „+“ in den Korb legen. Original kommt keine Warnung (verglichen wird die bisherige Stückzahl dieser einen Ware mit den freien Plätzen), mit Fix beim dritten Teil „SOVIEL KÖNNT IHR DOCH GAR NICHT TRAGEN!“. Zweiter Teil: eine stapelbare Ware mit Menge 1 im Korb, vorher eine Mengenabfrage mit Esc abbrechen, dann diese Ware mit „−“ zurücklegen. Original bleibt sie je nach letztem Wert liegen, mit Fix wird sie entfernt. ✅ im Spiel getestet",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "128",
+      "titel": "Fahrender Händler: falsche Menge beim Zurücklegen",
+      "was_war_falsch": "Beim fahrenden Händler stimmt beim Zurücklegen stapelbarer Ware manchmal die Menge nicht, und die Gepäckwarnung fehlt.",
+      "so_pruefst_du_es": "Wie Nr. 94, aber beim fahrenden Händler. (1) Mehrere verschiedene Teile mit „+“ wählen, bis die freien Plätze überschritten sind: Original fehlt „SOVIEL KÖNNT IHR DOCH GAR NICHT TRAGEN!“, mit Fix kommt die Warnung. (2) Eine stapelbare Ware mit Menge 1 nach einer abgebrochenen Mengenabfrage mit „−“ zurücklegen: Original wird sie je nach Restwert nicht entfernt, mit Fix schon. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "21",
+      "titel": "Händler-Warenliste überlappt bei riesigem Sortiment",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Eine Überlappung gäbe es erst ab 70 Waffen im Sortiment, fahrende Händler (Stufe 5/7/8) führen höchstens 44. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "85",
+      "titel": "Laden-Warenliste überlappt bei riesigem Sortiment",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Waffenläden (Stufe 17/19) und Marktstände (Stufe 5/8) haben höchstens 44 Waffen, die Überlappung käme erst ab 70. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Händler & Dienste (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "126",
+      "titel": "Großer AP-Bonus im Gespräch wird nie vergeben",
+      "was_war_falsch": "Bei zwei Gesprächsbelohnungen gibt es immer nur den kleinen Abenteuerpunkte-Bonus, nie den großen.",
+      "so_pruefst_du_es": "Lowangen, Amt des Magistrats: „WIR KÖNNEN DER STADT WAFFEN ANVERTRAUEN.“ bzw. „… NAHRUNG ÜBERLASSEN.“ und abgeben, die AP der Helden vorher und nachher vergleichen. Bei der kleinen Gabe („HABT DANK FÜR EURE MILDTÄTIGE GABE …“) gibt es im Original nur Heldenzahl × 1 AP, bei der großen („… UND SOLLT DAFÜR BELOHNT WERDEN!“ mit Geldbeutel) nur Heldenzahl × 2 AP. Mit Fix gibt es beim ersten Mal Heldenzahl × 10 bzw. × 20 AP, danach den kleinen Bonus. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "135",
+      "titel": "Gespräch mit Gegenstandswahl lässt sich nicht abbrechen",
+      "was_war_falsch": "In einem Gespräch, das einen Gegenstand verlangt, lässt sich die Auswahl nicht abbrechen; trägt niemand etwas, hängt das Spiel.",
+      "so_pruefst_du_es": "Dungeon 16 (Golem-Schmiede, Texte BINGE7): beim Golem nicht angreifen, sondern das Gespräch führen (GOLEM2.TLK), bis nach einem Helden und Gegenstand gefragt wird. Die Helden- oder Gegenstandswahl mit Esc/Rechtsklick abbrechen. Original fragt das Spiel sofort wieder, man kommt nur durch Wahl irgendeines Gegenstands heraus. Trägt kein Held etwas, hängt es ganz. Mit Fix beendet der Abbruch die Abfrage. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "174",
+      "titel": "Unmut eines Gesprächspartners wird vergessen",
+      "was_war_falsch": "Hat man einen Gesprächspartner verärgert, kann sein Unmut später ohne Grund vergessen sein.",
+      "so_pruefst_du_es": "Einen Gesprächspartner A (den ersten, den man in diesem Spiel verärgert) mit unpassenden Themen bis kurz vor die Gesprächsverweigerung reizen. Danach mit anderen Partnern sprechen, bei denen neue Themen dazukommen (dabei werden temporäre Themen entfernt), und wieder zu A gehen. Original ist A's Unmut dann zurückgesetzt, er redet wieder normal, mit Fix bleibt er verärgert. Ohne Anzeige des Unmutszählers ist das schwer sicher zu beurteilen. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "375",
+      "titel": "Agdan-Quest: kein Lowangen-Schlüssel",
+      "was_war_falsch": "Hat der erste Held keinen Platz, bekommt die Gruppe den Lowangen-Schlüssel nicht, obwohl das Gespräch ihn übergibt.",
+      "so_pruefst_du_es": "Lowangen, Gespräch mit Eolan (Agdan-Quest) bis zur Übergabe des Lowangen-Schlüssels führen, vorher den ersten handlungsfähigen Helden ganz voll packen (alle 16 Rucksackplätze). Original bekommt niemand den Schlüssel, Tagebucheintrag und Queststand stehen trotzdem, und der Geheimgang an der Burgruine bleibt zu. Mit Fix bekommt ihn ein anderer Held (bzw. es kommt die Frage nach dem Ablegen), sonst bietet Eolan ihn später erneut an. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "67",
+      "titel": "Dialogskript: Zeiger nicht genullt",
+      "was_war_falsch": "Nichts Sichtbares.",
+      "so_pruefst_du_es": "Nicht sichtbar: Das Skriptobjekt wird nur per new auf schon genulltem Speicher (farcalloc) angelegt, also waren die Zeiger auch im Original 0. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    },
+    {
+      "nr": "227",
+      "titel": "Dialogskript: Vergleich mit leerem Feld",
+      "was_war_falsch": "Nichts – der Fehler tritt im Spiel nicht auf.",
+      "so_pruefst_du_es": "Nicht erreichbar: Der Fehler käme nur, wenn eine Dialogdatei vor dem ersten TOPIC einen Eintrag mit Nummer 0 hätte. Das kommt in den Spieldaten nicht vor. nicht gezielt prüfbar",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Dialoge (6)",
+      "herkunft": ""
+    }
+  ],
+  "zusatzfunktionen": [
+    {
+      "titel": "Live-Probenlog (inkl. Stufenanstieg seit v1.3, Schaden und Ereignisse seit v1.5)",
+      "version": "v1.2 / v1.3 / v1.5 / v1.6 / v1.7 / v1.8",
+      "stufe": "ab Wichtige (Haken „Probenlog“)",
+      "text": "Zeigt live in einem zweiten Fenster neben dem Spiel (sowie in PROBEN.CSV und Probenlog_Sternenschweif.html) jede Probe: Eigenschaftsproben mit Wert, Zuschlag, W20 und Ergebnis, Talent- und Zauberproben mit allen drei Eigenschaften, jedem der drei W20 und Restpunkten, Fernkampf sowie jede Attacke und Parade im Kampf. Seit v1.3 werden auch alle Würfe beim Stufenanstieg (Talente, Zauber, Eigenschaften, LE/AE-Wurf und AE-Tausch) mitgeschrieben. Seit v1.5 wie in der Schicksalsklinge auch jeder Treffer mit Schaden, Zauberschaden mit Feuerbann und Gardianum, Gegnerzauber, Gegenschlag und Patzerfolge, Lagerüberfall, Reisebegegnungen, Krankheiten, Regeneration, Göttergunst, Fallen und Stürze. Seit v1.6 auch Wege, Ebenen und angeforderte Kampfklänge. Seit v1.7 auch Begegnungswürfe ohne Treffer, feste Kampfnummern und Gegnerzauberwirkungen. Ab v1.8 auch verteilte Kampf-AP."
+    },
+    {
+      "titel": "Testfassung SCHWEIF_TEST_CHANCEN",
+      "version": "v1.5",
+      "stufe": "nur DOS, zum Prüfen",
+      "text": "Wie ALLES, aber seltene Ereignisse gezielt erreichbar (Zufallsbegegnung auf Reisen, Geheimtür in Dungeon 3, Fund beim Tauchen, Herbergsdieb, Stadtereignis, Tollwut nach Tierbiss). Ab 1.6 auch hohe Nahkampftreffer für die Klangprüfung. Ab 1.7 Balsam in FST007_4. Ab 1.8 maximale gewürfelte Gegnerzahl bei Zufallskämpfen. Nur zum Prüfen einzelner Korrekturen, nicht zum normalen Spielen."
+    },
+    {
+      "titel": "Angepasste DOSBox-Mausempfindlichkeit & Spielstands-Ablage",
+      "version": "v1.1.1 / v1.2",
+      "stufe": "Alle Fix-Stufen (Windows, DOSBox & Linux)",
+      "text": "Verhindert das zu schnelle Rasen des Mauszeigers in der DOS-Fassung von Sternenschweif auf großen Bildschirmen, lässt den Original-Spielordner komplett unangetastet und unterstützt Windows (nativ & DOSBox), Linux (nativ & DOSBox/Staging) sowie den Browser."
+    }
+  ]
+}
