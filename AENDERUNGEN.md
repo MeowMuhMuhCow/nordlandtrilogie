@@ -6,14 +6,16 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.4“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5s“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5s“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
-## 22.12.2026 – Starter: scharfe Schrift in jeder Fenstergröße
+## 22.12.2026 – Starter 1.5: scharfe Schrift in jeder Fenstergröße
 
 - Der Starter zeichnet Schrift und Linien jetzt in der tatsächlichen Fenstergröße und bleibt beim Vergrößern scharf.
 - Das Fenster behält beim Ziehen an Kanten und Ecken sein Seitenverhältnis. Nur im maximierten Fenster bleibt neben dem Inhalt Hintergrund frei.
 - Die kleinste Fenstergröße ist 832×518 (80 %), weil die Schrift darunter zu klein zum Lesen wird.
 - Ohne Eingabe zeichnet der Starter nur noch viermal statt bis zu 60 Mal pro Sekunde neu. Bei Maus, Tastatur und Ziehen am Fenster reagiert er weiterhin sofort.
+- Der Starter lässt sich unter Windows jetzt per Doppelklick auf `SELBER_BAUEN.bat` aus dem Quelltext bauen.
+- Beides stammt von gitrys (Pull Requests #1 und #2 auf GitHub). Vielen Dank!
 
 ## 21.12.2026 – Die Schicksalsklinge nativ 1.4, Starter 1.4 und Linux-Paket 1.0.3
 

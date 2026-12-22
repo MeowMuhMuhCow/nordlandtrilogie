@@ -2997,7 +2997,7 @@ static inline bool point_in_rect(int px, int py, int rx, int ry, int rw, int rh)
 
 /* Kopfzeile (NACHTRAG 1 Etappe 6: Sprachumschalter entfernt, nur "Hilfe (F1)" rechts oben) */
 /* Versionsnummer des Starters (Aenderungen: AENDERUNGEN.md im Paket) */
-#define STARTER_VERSION "1.4"
+#define STARTER_VERSION "1.5"
 
 static const int HDR_HELP_X = 905;
 static const int HDR_HELP_Y = 29;
