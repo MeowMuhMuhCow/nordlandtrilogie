@@ -1,14 +1,46 @@
 {
   "spiel_id": "schicksalsklinge",
   "spiel_name": "Die Schicksalsklinge",
-  "aktuelle_version": "v1.5s",
+  "aktuelle_version": "v1.5t",
   "github_url": "https://github.com/MeowMuhMuhCow/schicksalsklinge/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.5t",
+      "datum": "22.12.2026",
+      "titel": "Startfelder, Kukriswaffen, Lindwurm, Reisen und Speerwurf",
+      "text": "Vielen Dank an Ralf1108 (GitHub) für fünf Pull Requests. Sie beheben die Fehler 461 bis 465 und vergrößern den Bildschirmpuffer in der nativen Fassung und im Browser auf 65.536 Byte.\n- WICHTIG · Nr. 461 · Der zweite Held erhält ein freies Nachbarfeld.\n- ALLES · Nr. 462 · Der Lindwurm startet nach dem üblichen Abschlag mit 125 LE.\n- WICHTIG · Nr. 463 · Dolch oder Mengbilar kommen direkt in die rechte Hand. Ein zweites Exemplar bleibt im Gepäck.\n- ALLES · Nr. 464 · Zwischen Oberorken und Felsteyn kann die Gruppe Gulmond am anderen Ufer entdecken.\n- ALLES · Nr. 465 · Nach der Vorbereitung auf das Duell erscheint der Kampfruf als Dialog. Der gleichlautende Schriftzug auf dem Duellbild entfällt.\n- ALLES · Nr. 466 · Beim Werfen beider Speere gilt Wurfwaffen.\nAlle sechs neuen Korrekturen sind noch von keinem Menschen im Spiel getestet.",
+      "korrekturen": [
+        {
+          "nr": "461",
+          "art": "neu"
+        },
+        {
+          "nr": "463",
+          "art": "neu"
+        },
+        {
+          "nr": "462",
+          "art": "neu"
+        },
+        {
+          "nr": "464",
+          "art": "neu"
+        },
+        {
+          "nr": "465",
+          "art": "neu"
+        },
+        {
+          "nr": "466",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.5s",
       "datum": "12.12.2026",
       "titel": "Lagerwachen, Harika und berichtigter Teststand",
-      "text": "Teststand vom 19.12.2026 mit 276 von 306 im Spiel geprüft. Bei Nr. 263 ist nur der Ablauf bestätigt. 30 nicht gezielt prüfbar, 0 offen.\n- Lagerwachen mit ESC abbrechen – die vorige Einteilung bleibt erhalten, auch wenn schon eine oder zwei neue Wachen gewählt waren. Gilt für Wildnis-, Stadt- und Dungeonlager; Nr. 459, nur ALLES.\n- Harikas Abschiedsgeschenk – jeder lebende Held der aktiven Gruppe erhält bis zu drei eigene Versuche für Schleichen +1. Keine alten Fehlversuche aus dem Grafikpuffer und kein Überspringen der Folgehelden; Nr. 460, nur ALLES.\n\n- Berichtigte Erklärungen: Nr. 196 hat keine feste Anzahl nötiger Skelettarius-Zauber. Der zusätzliche Ork-Schaden eines Zwergs stammt von der zerstörten Orkstatue, unabhängig von normaler oder magischer Orknase. DTHO56 wird nicht ausgelöst; die Tavernenreaktion nach einer Schlägerei entspricht dem Original.\n- Linux-Paket 1.0.1: neue Spiellogik, mit allen benötigten Bibliotheken und eigenem Lader; Startprüfung in leerer Umgebung.",
+      "text": "- Lagerwachen mit ESC abbrechen – die vorige Einteilung bleibt erhalten, auch wenn schon eine oder zwei neue Wachen gewählt waren. Gilt für Wildnis-, Stadt- und Dungeonlager; Nr. 459, nur ALLES.\n- Harikas Abschiedsgeschenk – jeder lebende Held der aktiven Gruppe erhält bis zu drei eigene Versuche für Schleichen +1. Keine alten Fehlversuche aus dem Grafikpuffer und kein Überspringen der Folgehelden; Nr. 460, nur ALLES.\n- Teststand nach Andreans Beitrag 156: 458, 45, 216 und 425 sind jetzt im DOS-Spiel bestätigt; 196 war irrtümlich als getestet geführt und gehört zu den nicht gezielt prüfbaren Fällen. Damals waren 271 von 306 bestätigt. Nach Beitrag 171 sind es 276, die übrigen 30 sind nicht gezielt prüfbar.\n- Berichtigte Erklärungen: Nr. 196 hat keine feste Anzahl nötiger Skelettarius-Zauber. Der zusätzliche Ork-Schaden eines Zwergs stammt von der zerstörten Orkstatue, unabhängig von normaler oder magischer Orknase. DTHO56 wird nicht ausgelöst; die Tavernenreaktion nach einer Schlägerei entspricht dem Original.\n- Linux-Paket 1.0.1: neue Spiellogik, mit allen benötigten Bibliotheken und eigenem Lader; Startprüfung in leerer Umgebung.",
       "korrekturen": [
         {
           "nr": "196",
@@ -2119,7 +2151,7 @@
       "so_pruefst_du_es": "Hafen: auf einer anderen Route als Thorwal–Prem nach 9 Uhr beim Hafenmeister nach den heutigen Schiffen fragen. Original liegt das Schiff noch bis Mitternacht im Hafen, jetzt ist es um 9 Uhr abgefahren.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 36"
     },
     {
@@ -2129,7 +2161,7 @@
       "so_pruefst_du_es": "Hafen Prem: Passage Prem–Hjalsingor (210 km) mit einer Karracke ansehen. Original kostet sie durch Überlauf z. B. 80 statt 735 Heller (Preisaufschlag 100), ebenso Luxuspassagen ab 115 km. Jetzt stimmt der Preis.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2139,7 +2171,7 @@
       "so_pruefst_du_es": "Hafen: Schnellsegler-Passage (Begleitschutz oder Luxus) ansehen und mitfahren. Original zeigt je nach Wetter eine absurde Dauer, bei ungünstigem Wetter stürzt die Reise mit Division durch 0 ab. Jetzt plausible Dauer, auch Langschiff/Karracke fahren richtig schnell.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2149,7 +2181,7 @@
       "so_pruefst_du_es": "In Overthorn eine Passage nach Hjalsingor buchen. Original: nach der Ankunft steht die Gruppe nicht am Hafen (wo, hängt von der vorigen Ankunft ab). Mit Fix: am Hafen. Gegenprobe: von Prem, Kord, Manrin, Rovik oder Guddasunden aus landet man auch im Original am Hafen.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, Original-Bug 40; hier im Code statt in der Tabelle behoben"
     },
     {
@@ -2159,7 +2191,7 @@
       "so_pruefst_du_es": "Landreise: nach einem einmaligen Ereignis auf der Karte umkehren und erneut vorbeiziehen. Original kommt es wieder, jetzt nicht. Umgekehrt: an einem Sumpf „UMKEHREN“ wählen und wieder umkehren, original wird der Sumpf danach übersprungen, jetzt kommt er erneut.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 50, 51, 52"
     },
     {
@@ -2169,7 +2201,7 @@
       "so_pruefst_du_es": "Rastplatz auf einer Landreise: Platz 1 und 2 leer oder in anderer Gruppe, sodass der Anführer auf Platz 3 oder später steht, dann Vorräte auffüllen. Original passiert gar nichts, jetzt folgt die Wildnisleben-Probe (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2179,7 +2211,7 @@
       "so_pruefst_du_es": "Landreise: einmal umkehren, dann auf dem Rückweg an Furt, Fähre, Sumpf, Hochmoor, Grat oder Brücke erneut „UMKEHREN“ wählen. Original reist die Gruppe weiter in dieselbe Richtung, jetzt dreht sie wieder Richtung Ziel.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 53"
     },
     {
@@ -2189,7 +2221,7 @@
       "so_pruefst_du_es": "Furt (z. B. Ingval, Kraval, Bodir): durchqueren. Original fällt fast nie jemand ins Wasser (nur bei genau einem Würfelwert, 95–100 % Erfolg), jetzt normale GE-Probe, bei Misslingen „‹Name› NIMMT EIN UNFREIWILLIGES BAD!“ (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 47"
     },
     {
@@ -2199,7 +2231,7 @@
       "so_pruefst_du_es": "Fähre über den Bodir: mit zu wenig Geld „WIR HABEN ES EILIG“ wählen, dann erneut. Original wächst der Preis bei jedem Versuch weiter (auch im Text), jetzt bleibt er beim 5-fachen Preis je Person.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2209,7 +2241,7 @@
       "so_pruefst_du_es": "Brückenbau (Auplog–Varnheim, Tjeula–Breida) oder Verstecken vor der alten Frau (Felsteyn–Einsiedlersee) mit Toten oder einer zweiten Gruppe im Spiel: Original würfeln auch diese mit, jetzt nur lebende Helden der Gruppe (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2219,7 +2251,7 @@
       "so_pruefst_du_es": "Weg Ottarje–Orvil, Erdrutsch: „DEN SCHUTTHÜGEL ÜBERKLETTERN“ mit Strickleiter im Gepäck, Kletterprobe (+3) misslingt (keine Seile/Strickleitern bei gefallenen Helden lassen – seit 1.5p zählen Tote und Versteinerte nicht mehr als Träger). Original stürzt der Held mit Strickleiter schwer (W9+3 LE), jetzt rutscht er nur (W8 LE). Schwer stürzt nur, wer weder Seil noch Strickleiter bei einem lebenden Gruppenmitglied hat. Seit 1.5p nennt das Probenlog (Filter „Ereignisse“) zusätzlich den Trägerplatz, z. B. „HJALDIS: Erdrutsch, Kletterprobe misslungen (−2) → rutscht ab: W8 = 5 → 5 LE (Seil nein, Strickleiter ja (Platz 2))“.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2229,7 +2261,7 @@
       "so_pruefst_du_es": "Gorahs Hütte (mit Umbriks Auftrag, Ottarje–Orvil oder Skjal–Orvil): Silentium wählen, mit einem Nicht-Magier oder misslungenem Zauber. Original geht es ohne Probe weiter, jetzt kommt die Auswahl erneut (bei Misserfolg „LEIDER MISSLINGT DER SILENTIUM“).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2239,7 +2271,7 @@
       "so_pruefst_du_es": "Kräutersuche an den Fundstellen für Jorugawurzel, Thonnysblüte (Skelellen–Phexcaer) oder Kairanhalm (Einsiedlersee): Original fehlt der versprochene Bonus (+10 % Fundchance, +1 Höchstmenge), jetzt greift er.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2249,7 +2281,7 @@
       "so_pruefst_du_es": "Weg Felsteyn–Orkanger, Wegelagerer im Hohlweg oder Räuber im Wald: zahlen wählen. Original werden 15 Dukaten für die ganze Gruppe abgezogen, jetzt 15 Dukaten pro Held wie im Text (reicht das Geld nicht, kommt der Kampf).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2259,7 +2291,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Klamm: „HINABSTEIGEN UND DURCH DEN BACH“ wählen. Original wird Dumpfschädel-Probe und Gegenstandsverlust für einen nicht gesetzten Helden gewürfelt (Müll, im Extremfall hängt das Spiel), jetzt trifft es den Anführer.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2269,7 +2301,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Klamm: „AN EINEM SEIL HINÜBERHANGELN“, der gewählte Springer verfehlt die Akrobatik-Probe und verschwindet. Original lässt er sich im Efferdtempel (Liskor) nicht wiederfinden, jetzt schon.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2279,7 +2311,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Harpyien: „VERSUCHEN ZU FLIEHEN?“ wählen. Original entkommt man immer ohne Probe, jetzt würfelt der Anführer Kriegskunst (+4 bzw. + Zahl der Harpyien), misslingt sie, folgt der Kampf (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2289,7 +2321,7 @@
       "so_pruefst_du_es": "Weg Skjal–Orvil, Nebeltal: „GERADEAUS DURCH DAS TAL“ wählen. Original wird die Orientierungsprobe (+2) mit Unsinnswerten gewürfelt, jetzt mit den Werten des Anführers (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2299,7 +2331,7 @@
       "so_pruefst_du_es": "Weg Skelellen–Phexcaer, Firunschrein: spenden und dort lagern (Schlafbonus +1 bis +4 je nach Spende). Original gilt der Bonus auch für spätere Wildnislager bis zu einem Rastplatz, jetzt nur für dieses eine Lager.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2309,7 +2341,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: verhindert einen Hänger im Gespräch mit der alten Frau (Felsteyn–Einsiedlersee), falls der Dialog je Zustand 33 erreicht (vermutlich nie).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2319,7 +2351,7 @@
       "so_pruefst_du_es": "Krakenmolch (Seereise): ein besonderer Kampf ohne Kampfbildschirm. Jede Runde macht jeder Held eine GE-Probe; misslingt sie, packt ihn der Krake (Würgegriff W6 LE, bei Patzer über Bord), sonst schlägt der Held mit einem stillen W20 gegen seinen AT-Wert zu – ohne Schaden und ohne Meldung, gezählt werden nur Treffer; nach 6 Treffern flieht der Krake, jeder Held verliert dann 3 LE. Parade gibt es keine. Seit 1.5o zeigt das Probenlog jeden dieser Schritte (Filter „Kampf“), z. B. „Krakenmolch, Runde 1: ARBOSH: GE-Probe gelungen (5) → greift an: W20 = 7 gegen AT 12 → TREFFER (1 von 6)“. Original zählt ein Treffer bei W20 ≥ AT, mit Fix bei W20 ≤ AT (gute Kämpfer vertreiben ihn schneller). Höhlenbär (Zufallsbegegnung auf Landreisen, erst mit Nr. 181): Original bekommen Helden mit hoher AT seltener die 5 AP und Helden mit guter PA öfter 2W6 Schaden, mit Fix gilt W20 ≤ AT bzw. PA.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2329,7 +2361,7 @@
       "so_pruefst_du_es": "Kvillotter (Zufallsbegegnung auf Landreisen, erst mit Fix 181): Original verschwindet die Schlange immer. Jetzt wird der Held mit der schlechtesten misslungenen GE-Probe gebissen (50 % Gift: 2×3W6 LE), GE-Proben im Probenlog.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2339,7 +2371,7 @@
       "so_pruefst_du_es": "Krakenmolch auf einer Seereise: Original packt er kaum zu (je 5 % Würgen bzw. Über-Bord, ab GE 19 nie). Jetzt führt jede misslungene GE-Probe zum Würgegriff (W6 LE), ein Patzer reißt den Helden über Bord (GE-Proben im Probenlog).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 21"
     },
     {
@@ -2349,7 +2381,7 @@
       "so_pruefst_du_es": "Krakenmolch auf einer Seereise: werden alle Helden über Bord gerissen oder kampfunfähig, hängt das Spiel im Original endlos. Jetzt endet der Kampf.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 22"
     },
     {
@@ -2359,7 +2391,7 @@
       "so_pruefst_du_es": "Landreisen: Zufallsbegegnungen beobachten. Original gibt es fast nur Kämpfe (WILD1), Jagden auf Karen, Wildschwein, Bison und Nashorn, Kvillotter und Höhlenbär kommen praktisch nie. Jetzt treten sie je nach Landschaft auf.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2369,7 +2401,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter) mit einer Teilgruppe: Orientierungsprobe immer misslingen lassen bis „DAS IST DAS ENDE!“. Original sterben auch alle Helden der anderen Gruppen (Spielende), jetzt nur die verirrte Gruppe.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 16"
     },
     {
@@ -2379,7 +2411,7 @@
       "so_pruefst_du_es": "Weg Orvil–Rovik, Steilklippe ohne Seil/Strickleiter: „DAS WAGNIS AUF EUCH NEHMEN“. Original stürzt tödlich ab, wer die Kletterprobe (−2) um genau einen Punkt verfehlt, jetzt nur bei einem Patzer (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2389,7 +2421,7 @@
       "so_pruefst_du_es": "Unterwegs Nachtlager aufschlagen, wo es keinen guten Lagerplatz gibt, und auf die leere Stelle des 7. Symbols klicken. Vorher reist die Gruppe darüber ohne Lager weiter, jetzt geht Weiterreisen nur über das sichtbare Symbol am guten Lagerplatz.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2399,7 +2431,7 @@
       "so_pruefst_du_es": "Taverne: in Felsteyn oder Orkanger das Gerücht vom Räuberlager bzw. in Ala oder Orvil den Hinweis auf den Rastplatz hören. Vorher finden danach Reiseereignis 75 bzw. die Spur mit Kampf (Ereignis 66) nie statt, jetzt bleiben sie möglich.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2409,7 +2441,7 @@
       "so_pruefst_du_es": "Seereise mit zweiter Gruppe an Land: die reisende Gruppe stirbt im Seekampf oder er wird per VERLASSEN beendet. Vorher landet danach die andere Gruppe im Totenschiff („Boron-Opfer-Trick“), jetzt bleibt sie, wo sie ist. Nur der echte Umweg führt dorthin.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2419,7 +2451,7 @@
       "so_pruefst_du_es": "Informantin Swafnild: mit ihr per Schiff mitfahren (Zeitsprung bis Mitternacht), vorher Fackel oder Laterne anzünden. Original verliert das Licht immer 25 Stunden Brenndauer und feste Uhrzeiten (z. B. Nüchternwerden um 10 Uhr) fallen aus, jetzt zählt die echte Zeit.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2429,7 +2461,7 @@
       "so_pruefst_du_es": "Wildnislager, Wachen einteilen: bei „WER SOLL DIE 1.WACHE ÜBERNEHMEN?“ ESC drücken. Original erscheint „DU KANNST DOCH AUCH KEINE ZWEI DINGE GLEICHZEITIG MACHEN!“, jetzt kommt die Auswahl einfach erneut.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2439,7 +2471,7 @@
       "so_pruefst_du_es": "Wildnislager zwischen 6 und 8 Uhr (1–2 Std. Schlaf) oder Stadt-/Dungeonlager mit 1–2 Std. schlafen, drei Wachen einteilen. Original steht nur „‹Name› HÄLT WACHE“ der ersten Wache, jetzt wechselt die Wache jede Stunde.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2449,7 +2481,7 @@
       "so_pruefst_du_es": "Hafen mit weniger als 1 Silberstück: beim Hafenmeister „DEN GELDHAI VERLASSEN“ wählen. Original brüllt er trotzdem „‹WAS?› … IHR HABT NOCH NICHT EINMAL …“, jetzt geht man ohne Meldung.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2459,7 +2491,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar (nur über einen langen Spielweg): Der NSC muss auf einer Landreise die Meldung „… HAT GROSSEN HUNGER!“ (oder Durst) bekommen haben, dann ohne Tavernenbesuch eine Schiffsreise machen und auf der nächsten Landreise wieder hungrig werden. Original bleibt der NSC dann stumm, während die Helden melden; mit Fix meldet er sich wieder.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2469,7 +2501,7 @@
       "so_pruefst_du_es": "Hafen: mehrmals hintereinander beim Hafenmeister nach den Schiffen fragen. Original heißen dieselben Schiffe jedes Mal anders, jetzt behalten sie ihren Namen, solange die Passage besteht.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 23"
     },
     {
@@ -2479,7 +2511,7 @@
       "so_pruefst_du_es": "Hafen: Reisedauer derselben Route mehrmals (an verschiedenen Tagen) ansehen. Original kommen nur wenige grobe Stundenwerte vor (Tempo erst auf km/h gerundet), jetzt fein abgestuft und auf die Stunde gerechnet.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 35"
     },
     {
@@ -2489,7 +2521,7 @@
       "so_pruefst_du_es": "Reisekarte: auf einer Landreise einen Umweg nehmen und zurückkehren. Original bleibt am Abzweig ein Punkt in Wegfarbe stehen (Linie um einen Punkt versetzt gelöscht), jetzt verschwindet die Umweg-Linie sauber.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2499,7 +2531,7 @@
       "so_pruefst_du_es": "Rastplatz auf einer Landreise: Vorräte von einem anderen Helden als dem Anführer auffüllen lassen, der im Lager vorher gejagt, gesammelt, gezaubert oder gewacht hat. Original kann „WAR SCHON AUF DER JAGD“ oder „KEINE ZWEI DINGE GLEICHZEITIG“ kommen, jetzt darf er.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2509,7 +2541,7 @@
       "so_pruefst_du_es": "Furten durch den Bodir (Vilnheim–Bodon) oder Hjaldorval (Vilnheim–Phexcaer): Original steht „IHR STEHT AM UFER DES DES BODIR“, jetzt nur ein „DES“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2519,7 +2551,7 @@
       "so_pruefst_du_es": "Weg Ala–Tjanset oder Ala–Thoss, alter Pfad: Sinnesschärfe-Probe (+6) des Anführers misslingt. Original fragt „DIE SPUR AUFNEHMEN?“ zu den Antworten „AUF DEN WEG UMKEHREN?/HIER RASTEN?“, jetzt die passende Frage zur Hütte.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2529,7 +2561,7 @@
       "so_pruefst_du_es": "Weg Orkanger–Clanegh, Nahrungsplatz: Tatzelwurm-Spur kennen und beim nächsten Besuch nicht jagen. Original erscheint in „WÄHREND DER JAGD SIND ‹Name› EINIGE SELTSAME SPUREN AUFGEFALLEN“ ein Müllname, jetzt der Anführer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2539,7 +2571,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter) oder Grat an der Klamm (Skjal–Orvil, alle weigern sich, „RAST MACHEN“): im erzwungenen Lager überfallen werden. Original fehlt danach das Kopfbild im Dialog, jetzt ist es wieder da.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2549,7 +2581,7 @@
       "so_pruefst_du_es": "Sumpf Phexcaer–Skelellen, Begegnung mit Olimone (Testspielstand OLIMONE: alle 6 Helden stehen mit komplett vollem Gepäck und GE 20 direkt am Wegweiser; in der Testfassung BLADEM_TEST_CHANCEN erscheint Olimone sofort bei Meile 1): das Gegenstandsfenster für das Rezept ohne Aufnahme schließen, sodass niemand das Rezept nehmen konnte. Original (und WICHTIG) steht im folgenden Abschlusstext („IHR PLAUDERT NOCH EINE WEILE …“) ein Müllname, mit Fix (ALLES) der Anführer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2559,7 +2591,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: auf dem Weg zu Hyggeliks Ruine (misslungene Schwimmen-Probe) richtet sich die Dumpfschädel-Chance jetzt nach der KK des betroffenen Helden (25 − KK) statt nach einem Zufallswert aus dem Speicher.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2569,7 +2601,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter): „anderen Weg suchen“, Orientierungsprobe (+8) gelingt gleich beim ersten Versuch. Original kommt immer „ENDLICH ERREICHT IHR EINE STELLE …“, jetzt beim ersten Versuch der eigene Text „STUNDE UM STUNDE MARSCHIERT IHR …“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2579,7 +2611,7 @@
       "so_pruefst_du_es": "Gorahs Lichtung (Ottarje–Orvil oder Skjal–Orvil, nur mit Umbriks Auftrag) auf dem Weg nach Orvil, danach die Hütte verlassen. Vorher dreht die Gruppe trotzdem um und reist von Orvil weg, jetzt nur, wenn sie von Orvil weg unterwegs war.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2589,7 +2621,7 @@
       "so_pruefst_du_es": "Reise Vilnheim–Phexcaer, Grenzpfahl am Schilfmeer des Bodir: in Richtung Vilnheim reisen. Vorher kommt auch dort „HIER ENDET DIE EIGENTLICHE STRASSE. IHR BEFINDET EUCH NUN IM ORKLAND“, jetzt nur auf dem Weg nach Phexcaer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2599,7 +2631,7 @@
       "so_pruefst_du_es": "Jagd unterwegs (Karene oder Wildschweine) mit einem einzelnen Helden: nach gelungenem Schleichen muss jetzt die Schusswaffen-Probe gelingen (im Probenlog), vorher war die Beute sicher. Allgemein reicht die aufgerundete Hälfte (3 Helden: 2 Treffer statt 1).",
       "stufe": "nur Alle",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2609,8 +2641,28 @@
       "so_pruefst_du_es": "Wildnis-, Stadt- oder Dungeonlager: „Wache einteilen“, ESC bei der ersten, zweiten oder dritten Wache. ALLES kehrt ins Lager zurück; eine vorherige Einteilung bleibt erhalten. Ohne vorherige Wachen kann ein Soloheld anschließend weiterhin jagen oder Kräuter suchen. Ungültige Helden (z. B. bereits mit Kräutersuche beschäftigt oder beim Brauen) werden weiter abgewiesen. Original/WICHTIG erzwingen die Wahl.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (50)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Gemeldet von Andrean"
+    },
+    {
+      "nr": "464",
+      "titel": "Kräuterplatz am Hjaldorval",
+      "was_war_falsch": "Zwischen Oberorken und Felsteyn kann die Gruppe Gulmond am anderen Ufer entdecken. gefunden und behoben von Ralf1108 (GitHub)",
+      "so_pruefst_du_es": "In ALLES von Oberorken nach Felsteyn reisen. Nach gelungener Sinnesschärfe +8 den Platz untersuchen und hinüber- und zurückschwimmen oder das Floß nehmen. Speichern, laden und zurückreisen. Der Platz bleibt bekannt. Zwischen Thoss und Liskor bei gelungenen Proben weiterhin auf den Ork-Monolithen achten.",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (52)",
+      "herkunft": ""
+    },
+    {
+      "nr": "465",
+      "titel": "Garzlokhs fehlender Kampfruf",
+      "was_war_falsch": "Nach der Vorbereitung auf das Duell erscheint der Kampfruf als Dialog. Der gleichlautende Schriftzug auf dem Duellbild entfällt. gefunden und behoben von Ralf1108 (GitHub)",
+      "so_pruefst_du_es": "Mit Grimring zum Orklager und die Vorbereitung abschließen. Hat der NSC das Schwert, erst an einen Helden weitergeben. In ALLES muss „Der Kampf möge beginnen!“ genau einmal als Dialog erscheinen. Danach sieht man das Gesicht ohne Schrift. Im Original und in WICHTIG steht der Satz nur im Bild.",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (52)",
+      "herkunft": ""
     },
     {
       "nr": "39",
@@ -3519,7 +3571,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: verhindert, dass ein Kampf endlos hängt, wenn die Helden in einer Runde keine Aktion mehr haben, die Gegner aber schon (vermutlich nach misslungener Flucht des letzten handlungsfähigen Helden). Nicht nachgestellt.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -3529,7 +3581,7 @@
       "so_pruefst_du_es": "Vorher speichern! Kampf mit Deko-Objekten, z. B. ein Wildniskampf auf Reisen (Bäume, Steine) oder ein Kampf in der Verfallenen Herberge. Einen Zauber mit Ziel wählen und statt eines Gegners ein Deko-Objekt anklicken. Original nimmt es als Ziel an (der Zauber wirkt auf Speicher hinter der Gegnerliste), mit Fix kommt „UNGÜLTIGES ZIEL!“ wie beim Angriff. Die Leiche eines in diesem Kampf gefallenen Gegners ist kein Deko-Objekt (sie behält ihre Gegnernummer) – Zauber auf Tote: siehe Nr. 446.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3539,7 +3591,7 @@
       "so_pruefst_du_es": "Es gibt im Spiel genau einen Kampf mit exakt 30 Beutestücken in FIGHT.LST: DASP18 (Nr. 212) in Daspota, Haus auf Feld (6,8) (über das Gespräch DASPOTA3.TLK auslösbar). Nach dem Sieg in der Beuteliste auf Seite 2 blättern: Original schreibt „MEHR“ über einen nicht gesetzten Zeiger (Speicherfehler oder Absturz möglich), mit Fix blättert die Liste normal.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3549,7 +3601,7 @@
       "so_pruefst_du_es": "Computerkampf mit einem Gegner, der durch Böser Blick auf eure Seite gewechselt ist: Original greifen die Helden ihn sofort an und zaubern auf ihn. Mit Fix lassen Helden und verzauberter Gegner einander in Ruhe, solange noch andere feindliche Gegner aktiv sind (und behandeln ihn in der Schusslinie wie einen Helden); sind alle übrigen Gegner besiegt, greifen die Helden ihn im Autokampf wie im Original an (erster Treffer ohne Parade hebt die Verzauberung auf), ohne ihn endlos zu umzingeln.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3559,7 +3611,7 @@
       "so_pruefst_du_es": "Kampf gegen einen gegnerischen Priester (Stufe 2, Zauber Balsam, Verwandlung beenden, Eisenrost): ihn mit Böser Blick auf eure Seite ziehen. Original hängt das Spiel in seinem Zug, mit Fix handelt er ohne Zauber weiter.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3569,7 +3621,7 @@
       "so_pruefst_du_es": "Kampf gegen Wolf, Hund, Tiger oder Löwe (belegen zwei Felder): flieht ein solches Tier zu einem Fluchtfeld am Rand, konnte der Kampf im Original einfrieren (Wegsuche endlos). Mit Fix flieht es normal und der Kampf läuft weiter.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3579,7 +3631,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: trifft ein mit Böser Blick verhexter Held mit einer Angstgift-Waffe einen Gefährten, schrieb das Original in zufälligen Speicher. Mit Fix wirkt Angstgift nur gegen Gegner.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3589,7 +3641,7 @@
       "so_pruefst_du_es": "Kampf, Fernangriff mit einer Wurfwaffe (Wurfbeil, Wurfdolch, Schneidzahn …, nicht ein Stapel Wurfsterne): Original trifft der Wurf immer ohne Probe und macht nur 1W6 wie waffenlos. Mit Fix gibt es für alle Wurfwaffen einschließlich Schneidzahn die Wurfwaffen-Probe (im Probenlog zu sehen) und den Waffenschaden.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Bright-Eyes, dort Original-Bug 32 und 61"
     },
     {
@@ -3599,7 +3651,7 @@
       "so_pruefst_du_es": "Gegner-Balsam steht in den Gegner-Spruchbüchern 8, 9 und 10 (Priester ID 57/58 und Hohepriester ID 59, z. B. in der Kultstätte des Namenlosen; weil Fernzauber zu 74 % Vorrang haben, heilen sie im regulären Spiel selten). Gezielt prüfbar in der Testfassung BLADEM_TEST_CHANCEN: Alte Zwingfeste in Thorwal, Ebene 1, Feld (1,2) (DTHO05), dort steht ein Priester (ID 57, 60 LE / 120 AE) neben einem Druiden – einen Gegner um 2–13 bzw. ab 16 LE verwunden und abwarten. Original heilt er bei 2 bis 13 LE Verlust 7 LE (auch über das Maximum) und ab 14 LE Verlust gar nichts. Mit Fix: Verlust bis 7 ganz, 8 bis 15 genau 7 LE, ab 16 die Hälfte (im Probenlog als Gegnerzauber sichtbar).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3609,7 +3661,7 @@
       "so_pruefst_du_es": "Endkampf im Heerlager der Orks: im Statusmenü vor dem Duell den Grimring ablegen. Original kämpft dann der Held auf Platz 1, auch wenn er nicht in der Gruppe oder kampfunfähig ist. Mit Fix kämpft der erste handlungsfähige Held der Gruppe.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3619,7 +3671,7 @@
       "so_pruefst_du_es": "Lager in der Wildnis oder im Dungeon, Wachen einteilen (Wache nicht auf dem ersten Heldenplatz) und auf einen nächtlichen Überfall warten. Vorher ist in der ersten Kampfrunde nur der erste Held wach, jetzt auch die Wache der laufenden Schicht.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3629,7 +3681,7 @@
       "so_pruefst_du_es": "Computerkampf oder NSC: Waffe eines Helden zerbrechen lassen, eine heile Nahkampfwaffe im Rucksack. Vorher kämpft er mit der zerbrochenen weiter, jetzt greift er (bei mehr als 2 BP) zur Ersatzwaffe und nimmt dabei keine zerbrochene.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3639,7 +3691,7 @@
       "so_pruefst_du_es": "Computerkampf mit Magie: zauberkundiger Held, der einen Kampfzauber nur mit Wert unter −5 kann. Vorher versucht er ihn trotzdem, verliert den Zug und die halben AE, jetzt zaubert er in diesem Zug nicht und kämpft normal.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3649,7 +3701,7 @@
       "so_pruefst_du_es": "Kampf: Gegner im Nahkampf angreifen, warten bis er sich wegbewegt, dann „ALTE OPTIONEN“ wählen. Vorher schlägt der Held trotzdem zu, obwohl der Gegner nicht mehr neben ihm steht, jetzt bleibt das Kampfmenü offen für eine neue Wahl.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3659,7 +3711,7 @@
       "so_pruefst_du_es": "Kampf gegen männliche menschliche Gegner (z. B. Kultisten, Räuber, Stadtwachen, Söldner): beim Tod eines männlichen Gegners ertönt jetzt das tiefe männliche Stöhnen (FX8.VOC) statt des hohen Frauenschreis (FX7.VOC). Weibliche Figuren behalten FX7.VOC.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean (Crystals-Forum)"
     },
     {
@@ -3669,8 +3721,18 @@
       "so_pruefst_du_es": "Testspielstand FLUCH (Platz 1 ARBOSH ist mit Böser Blick verhext) laden und einen Kampf betreten (z. B. Alte Zwingfeste in Thorwal), oder in der Testfassung BLADEM_TEST_CHANCEN auf Ebene 1, Feld (1,2) der Zwingfeste (DTHO05) einen Helden vom Druiden mit Böser Blick verhexen lassen. Original bleibt der verhexte Held im Kampf reglos stehen; mit Fix zieht er im Computerkampf los und greift Gefährten an.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean"
+    },
+    {
+      "nr": "461",
+      "titel": "Zwei Helden auf demselben Startfeld",
+      "was_war_falsch": "Der zweite Held erhält ein freies Nachbarfeld. gefunden und behoben von Ralf1108 (GitHub)",
+      "so_pruefst_du_es": "Mit sechs Helden in der Verfallenen Herberge auf Ebene 2 das Feld 5,14 betreten. Im Kampf 71 müssen ab WICHTIG Platz 3 und 6 getrennt stehen und beide zum Zug kommen. Weitere Fälle sind 116 und 121. Kampf 170 hat keinen bekannten Auslöser.",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Kampf (39)",
+      "herkunft": ""
     },
     {
       "nr": "8",
@@ -3679,7 +3741,7 @@
       "so_pruefst_du_es": "Kampf gegen Wolf, Hund, Tiger oder Löwe (belegen zwei Felder): tötet sich das Tier durch einen eigenen Attacke-Patzer, blieb im Original sein Hinterteil als unsichtbares Hindernis stehen (auch Ziel für Skelettarius). Mit Fix ist das Feld frei. Selten, AT im Probenlog zu sehen.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 3"
     },
     {
@@ -3689,7 +3751,7 @@
       "so_pruefst_du_es": "Im Spiel nicht prüfbar (Endstand 1.5r). Ausgewürfelt und gekürzt wird die Gegnerzahl nur beim Wolfskampf F0614B in der Goblinhöhle (Feld 8,5) und bei den Harpyien (F101). Feld 8,5 ist in den Kartendaten der Goblinhöhle aber eine Wand, dieser Kampf kommt im Spiel also nie; die Harpyien kommen nach einem Sieg ohnehin nicht wieder. Außerdem gilt ein Gegner, der vom Kampffeld flieht, schon im Original als tot, und gewonnen ist ein Kampf erst, wenn kein Gegner mehr aktiv ist – übrig bleiben könnten nur gefesselte Gegner, und die deckt Nr. 312 ab. Im Port mit einem direkt auf Feld 8,5 gesetzten Spielstand nachgestellt: Original und ALLES verhalten sich gleich (zwei Grimwölfe, Sieg, Kampfliste danach leer). Die Korrektur bleibt als Absicherung drin.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3699,7 +3761,7 @@
       "so_pruefst_du_es": "Kampf, Flucht über den oberen oder unteren Rand mit genau einem BP mehr, als der Weg zum Randfeld kostet. Original klappt die Flucht dort erst mit zwei BP mehr (am linken Rand schon mit einem), mit Fix reicht oben und unten wie links ein BP mehr.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3709,7 +3771,7 @@
       "so_pruefst_du_es": "Kampf, Bewegen: Cursor über den Rand auf ein freies Fluchtfeld setzen. Original erscheint oft „ZIEL: BLOCKIERT“, weil der Inhalt der vorigen Cursorposition geprüft wird, erst nach Cursorbewegung klappt es. Mit Fix wird gleich das Randfeld selbst geprüft.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3719,7 +3781,7 @@
       "so_pruefst_du_es": "Kampf, Bewegen: Cursor auf eine Leiche (toter Gegner, toter oder bewusstloser Held) setzen, die zu weit weg oder gar nicht erreichbar ist. Original zeigt „ZIEL: 99 BP“, mit Fix „ZIEL: ZU WEIT“ bzw. „ZIEL: KEIN WEG“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3729,7 +3791,7 @@
       "so_pruefst_du_es": "Thorwal, Kampf in einer Otta (Windreiter, Sturmkinder oder Garaldsson nach wiederholtem unerlaubtem Betreten): Beute ansehen. Original endet die Beuteliste am Knochen mit Rune, alles dahinter fehlt. Mit Fix fehlt nur der Knochen, der Rest wird angeboten.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -3739,7 +3801,7 @@
       "so_pruefst_du_es": "Kampf, Fernangriff auf ein Ziel, das bei der Ausführung nicht mehr in gerader Linie steht (z. B. weil es sich bewegt hat). Original kommt „ZIEL IST NICHT MEHR IN GÜLTIGER SCHUSSPOSITION!“ zweimal hintereinander, mit Fix einmal.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3749,7 +3811,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: bei der Suche nach Schuss- und Angriffslinien wurden Fluchtfelder am Rand als Heldenfeld gelesen (Lesezugriff vor dem Heldenfeld). Mit Fix beendet ein Fluchtfeld die Suche, ein Angriff entstand dadurch nie.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3759,7 +3821,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: im Computerkampf prüft das Spiel, ob ein Held umzingelt ist. Original liest es am rechten und unteren Rand ein Feld außerhalb des Schachbretts (nächste Zeile), mit Fix nur Felder von 0 bis 23.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3769,7 +3831,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: belegt eine Variable der Wegsuche im Kampf vor, die bei gleichem Start- und Zielfeld uninitialisiert bleiben konnte. Ob das je vorkommt, ist offen.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3779,7 +3841,7 @@
       "so_pruefst_du_es": "Kampf gegen Wolf, Hund, Tiger oder Löwe: Tier töten, dann mit einem Helden über das Feld seines unsichtbaren Hinterteils laufen. Original kann ein Held dort nur stehen bleiben, nicht hindurch, und für Gegner ist es gesperrt. Mit Fix ist das Feld frei begehbar.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3789,7 +3851,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar: Sucht ein Fernkämpfer-Gegner ein Feld, von dem aus er schießen kann, lief die Suche vom Helden aus nach rechts über Spalte 23 hinaus in die unsichtbare Spalte 24 und weiter am linken Rand der folgenden Zeilen. Ob der Gegner dadurch wirklich auf ein falsches Feld läuft, hängt von Aufstellung und Wegsuche ab; eine Stellung, die das sicher zeigt, gibt es nicht.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Behebung aus Bright-Eyes"
     },
     {
@@ -3799,7 +3861,7 @@
       "so_pruefst_du_es": "Im regulären Spiel wirkt kein Gegner Böser Blick auf Helden. Testspielstand FLUCH (seit 1.5q trägt der verhexte ARBOSH ein Kettenhemd, RS 4, BE 4; anlegen kann ein verhexter Held selbst nichts) in WICHTIG gegen ALLES in einen Kampf führen (im Original kommt der verhexte Held wegen Nr. 455 nicht zum Zug, daher dort nicht prüfbar). Fix 31 betrifft zwei Werte des angegriffenen Gefährten: (1) PA (Probenlog „… pariert“): ohne Fix nimmt das Spiel den AT- statt den PA-Zuschlag der Waffe, bei HJALDIS (Skraja) ist die PA dadurch um 2 zu hoch, bei TAMION (Vulkanglasdolch) um 1. (2) AT des Angegriffenen: wird nur beim freien Gegenschlag gewürfelt, wenn ARBOSH patzt (W20 = 20, bestätigt, dann 2W6 = 3 bis 8); seit 1.5q hat er eine eigene Probenlog-Zeile „… schlägt nach dem Patzer des Angreifers zurück (Gegenschlag)“. Ohne Fix zieht dieser AT-Wert die Rüstungsbehinderung des Angreifers ab (ARBOSH BE 4 → −2), mit Fix die eigene (HJALDIS, TAMION: BE 0 → 2 Punkte höher als ohne Fix). In der Testfassung BLADEM_TEST_CHANCEN geht es auch über den Druiden in der Alten Zwingfeste (Ebene 1, Feld (1,2)). Von uns im Port nachgestellt (1.5q, FLUCH im Kampf DTHO05): HJALDIS pariert mit PA 8 (WICHTIG) bzw. 6 (ALLES), Gegenschlag-AT 6 bzw. 8, bei gleichen Würfen.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -3809,7 +3871,7 @@
       "so_pruefst_du_es": "Kampf: Held greift an, der Gegner patzt bei der Parade (W20 = 20, Probenlog) und es gibt einen Freischlag (2W6 = 3 bis 8). Original wird dabei der Verteidiger animiert, mit Fix der angreifende Held, der den Freischlag ausführt.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -3819,7 +3881,7 @@
       "so_pruefst_du_es": "Kampf, der beim erneuten Betreten wiederkommt (z. B. im Dungeon): einen Gegner mit Band und Fessel fesseln, Kampf gewinnen, Feld erneut betreten. Vorher kämpft der Gefesselte wieder (AP gibt es erneut), jetzt gilt er als besiegt.",
       "stufe": "nur Alle",
       "exploit": true,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3829,7 +3891,7 @@
       "so_pruefst_du_es": "Seereise mit Piratenangriff: den Seekampf verlieren oder per VERLASSEN/LADEN beenden. Vorher erscheint danach trotzdem der Ausrüstungsbildschirm, jetzt nicht mehr. Nach Sieg oder Flucht kommt er weiterhin.",
       "stufe": "nur Alle",
       "exploit": true,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": ""
     },
     {
@@ -3839,7 +3901,7 @@
       "so_pruefst_du_es": "Fernkampfwaffe, Munition verschießen, nächste Runde „Alte Optionen“: Meldung und neue Wahl.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean (Crystals-Forum)"
     },
     {
@@ -3849,7 +3911,7 @@
       "so_pruefst_du_es": "Im Kampf einen Gegner töten, dann einen Zauber (nicht Skelettarius) auf die Leiche sprechen: jetzt „HIER BRAUCHST DU KEINE KRAFT MEHR ZU VERSCHWENDEN“ und neue Wahl, Original: Runde verbraucht.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean (Crystals-Forum)"
     },
     {
@@ -3859,7 +3921,7 @@
       "so_pruefst_du_es": "Axxeleratus auf einen Kämpfer, in der nächsten Runde „Alte Optionen“ (Angriff auf denselben Gegner). Original: die zweite Aktion kommt als Menü mit allen BP, Fix: der Angriff wird automatisch wiederholt wie nach einem Angriff über das Menü.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean (Crystals-Forum)"
     },
     {
@@ -3869,8 +3931,28 @@
       "so_pruefst_du_es": "Im Kampf z. B. Fulminictus wählen und den Zaubernden selbst anklicken. Original: Zauberprobe, Meldung, Runde verloren. Fix: Meldung ohne Probe, neue Wahl.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Kampf (36)",
+      "bereich": "Kampf (39)",
       "herkunft": "Gemeldet von Andrean (Crystals-Forum)"
+    },
+    {
+      "nr": "462",
+      "titel": "Lindwurm mit negativer Lebensenergie",
+      "was_war_falsch": "Der Lindwurm startet nach dem üblichen Abschlag mit 125 LE. gefunden und behoben von Ralf1108 (GitHub)",
+      "so_pruefst_du_es": "Ein regulärer Auslöser ist nicht bekannt. In einem vorbereiteten Kampf mit dem Lindwurm (DOBE22 oder F080) mit einer Waffe treffen, die mehr als 6 TP anrichtet. In ALLES verliert er LE. Im Original und in WICHTIG bleibt gewöhnlicher Waffenschaden wirkungslos. Die Figur sieht wie eine Harpyie aus.",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (39)",
+      "herkunft": ""
+    },
+    {
+      "nr": "466",
+      "titel": "Speerwurf prüft das falsche Talent",
+      "was_war_falsch": "Beim Werfen beider Speere gilt Wurfwaffen.",
+      "so_pruefst_du_es": "Probenlog einschalten, im Fernkampf einen normalen und dann einen magischen Speer werfen. In WICHTIG steht bei der Fernkampfprobe Schusswaffen, in ALLES Wurfwaffen. Ein Bogen bleibt bei Schusswaffen. Die Schneidzahn-Regel von Nr. 34 bleibt bestehen.",
+      "stufe": "nur Alle",
+      "exploit": false,
+      "bereich": "Kampf (39)",
+      "herkunft": ""
     },
     {
       "nr": "186",
@@ -4399,7 +4481,7 @@
       "so_pruefst_du_es": "Das magische Bastardschwert im Inventar über BENUTZEN verwenden. Original: das Spiel stürzt ab, Fix: Meldung „… KANN NICHT BENUTZT WERDEN!“.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes, dort Original-Bug 58"
     },
     {
@@ -4409,7 +4491,7 @@
       "so_pruefst_du_es": "Drachenhort (Runin): den Hebel für die Mumien betätigen, während jemand in der Gruppe den grünen Ring hat. Original: Hände verbrannt, 2 LE, Fix: „NICHTS PASSIERT.“ Die übrigen von Analüs versprochenen Wirkungen fehlen weiterhin.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -4419,7 +4501,7 @@
       "so_pruefst_du_es": "Im Inventar zwei gleiche Stapel zusammenlegen oder Stapel an andere Helden geben, mehrfach wiederholen. Original: der Platzzähler driftet, irgendwann nimmt der Held nichts mehr auf, obwohl Platz frei ist, Stapel über 99. Fix: Zähler stimmt, Stapel höchstens 99.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -4429,7 +4511,7 @@
       "so_pruefst_du_es": "Ein Held ohne ablegbaren Gegenstand verliert etwas (z. B. Diebstahl beim Rasten in der Stadt, Furt auf Reisen). Original: das Spiel hängt in einer Endlosschleife, Fix: es geht nichts verloren und das Spiel läuft weiter.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -4439,7 +4521,7 @@
       "so_pruefst_du_es": "Einen Bonusgegenstand direkt zwischen zwei Körperplätzen umlegen (z. B. Kraftgürtel linke ↔ rechte Hand). Original: der Bonus wird jedes Mal neu aufgeschlagen (KK +5 je Mal). Fix: Werte bleiben gleich, ein unpassender Platz meldet „… KANN AN DIESER POSITION NICHT GETRAGEN WERDEN“.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4449,8 +4531,18 @@
       "so_pruefst_du_es": "Held A zaubert etwas, danach füllt Held B seine brennende Laterne über BENUTZEN mit Öl nach. Original sucht Öl und Laterne bei A und ändert bei B einen falschen Platz (oder meldet „KEIN LAMPENÖL“), Fix: B nimmt sein eigenes Öl.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
+    },
+    {
+      "nr": "463",
+      "titel": "Ersatz für verbrauchte Kukriswaffen",
+      "was_war_falsch": "Dolch oder Mengbilar kommen direkt in die rechte Hand. Ein zweites Exemplar bleibt im Gepäck. gefunden und behoben von Ralf1108 (GitHub)",
+      "so_pruefst_du_es": "Mit vollem Rucksack einen Treffer mit Kukrisdolch oder Kukrismengbilar landen. Ab WICHTIG bleibt die normale Waffe in der Hand. Gewicht, belegte Plätze und AT/PA bleiben gleich. Mit freiem Platz, aber mindestens KK mal 100 Unzen plus 20 Unzen Last wiederholen.",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Gegenstände & Inventar (19)",
+      "herkunft": ""
     },
     {
       "nr": "216",
@@ -4459,7 +4551,7 @@
       "so_pruefst_du_es": "Im Spiel gibt es keine Truhe mit Auswahlliste, die einen Gegenstand mit 20 und mehr Zeichen enthält (längster Name: STARKER HEILTRANK, 17), darum ist der Fehler im Original nicht zu sehen. Testfassung BLADEM_TEST_CHANCEN (seit 1.5r): Alte Zwingfeste Ebene 1, Speisekammer Feld (7,6) mit Blick nach Norden: zuerst kommt eine Testtruhe mit MAGISCHER BROTBEUTEL, DOLCH, REZEPT FÜR STARKEN HEILTRANK, SCHWERT, EITRIGER KRÖTENSCHEMEL, MAGISCHER WASSERSCHLAUCH, danach die normale Speisekammer. Mit Fix stehen alle Namen sauber untereinander; ohne Fix (im Port nachgestellt) stünde dort „MAGISCHER BROTBEUTELDOLCH“, „REZEPT FÜR STARKEN HSCHWERT“ und „EITRIGER KRÖTENSCHEMMAGISCHER WASSERSCHLAUCH“. Die Testtruhe füllt sich bei jedem Betreten neu. Von uns im Port nachgestellt (1.5r, Testtruhe mit und ohne Fix). Von Andrean unter DOS bestätigt (Beitrag 156).",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4469,7 +4561,7 @@
       "so_pruefst_du_es": "Truhe mit mehreren gleichen Gegenständen öffnen, einen wählen und bei „WIE VIELE MITNEHMEN?“ ESC drücken. Original fragt immer wieder, nur 0 beendet. Fix: ESC nimmt nichts mit.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4479,7 +4571,7 @@
       "so_pruefst_du_es": "Einem Helden einen vollen Wasserschlauch in die Hand geben (sonst kein Getränk) und reisen, bis der Durst über 90 steigt. Original: er trinkt nicht daraus und bekommt Durst, Fix: er trinkt aus dem Schlauch in der Hand.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -4489,7 +4581,7 @@
       "so_pruefst_du_es": "Schleuder in die rechte Hand nehmen und ein Waffengift über BENUTZEN auftragen. Original: „… IST NUN VERGIFTET!“, Fix: „… HAT NICHTS ZUM VERGIFTEN IN DER RECHTEN HAND!“ wie bei Bögen und Armbrust.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -4499,7 +4591,7 @@
       "so_pruefst_du_es": "Eine Tarnele essen. Original: es erscheint ein leeres Meldungsfenster oder der Text der letzten Meldung, Fix: kein Fenster (einen eigenen Text für die Tarnele gibt es weiterhin nicht).",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4509,7 +4601,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: ein Antikrankheitselixier für einen gesunden Helden schreibt im Original in einen unbenutzten Krankheitseintrag. Fix: ohne Krankheit wird nichts geändert.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4519,7 +4611,7 @@
       "so_pruefst_du_es": "Curians Stab (Bruchfaktor 5 in den Daten) bei Paraden oder gegen Eisenrost einsetzen, ebenso Zauberstab, Hexenbesen, magische Orknase, magisches Kurzschwert, Grimring bei Paraden Held gegen Held. Vorher können sie zerbrechen, jetzt sind sie unzerbrechlich.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4529,7 +4621,7 @@
       "so_pruefst_du_es": "Inventar: einen Stapel mit genau einem Stück (z. B. 1 Pfeil) wegwerfen. Vorher fragt das Spiel „WIE VIELE … SOLL ICH WEGWERFEN?“, jetzt wird das Stück ohne Mengenabfrage weggeworfen.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4539,7 +4631,7 @@
       "so_pruefst_du_es": "Gegenstände zwischen zwei Helden tauschen, sodass der Gebende den schwereren zurückbekommt und über seine Traglast (KK × 100) käme. Vorher klappt der Tausch, jetzt kommt für ihn „… HAT DAS ZUMUTBARE LIMIT AN GEWICHT BEREITS ERREICHT!“.",
       "stufe": "nur Alle",
       "exploit": true,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4549,7 +4641,7 @@
       "so_pruefst_du_es": "Inventar: eine Zweihandwaffe (z. B. Zweihänder) von der rechten in die freie linke Hand ziehen. Vorher kommt fälschlich „… KANN KEINE ZWEIHÄNDIGE WAFFE IN DER EINEN UND ETWAS ANDERES IN DER ANDEREN HAND …“, jetzt wechselt die Waffe die Hand.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4559,7 +4651,7 @@
       "so_pruefst_du_es": "Krieger (oder andere Klasse, die keine Gifte verwenden darf) mit Waffengift im Gepäck: das Gift über BENUTZEN auf die Waffe auftragen. Vorher klappt das, jetzt kommt „… ALS KRIEGER KANN … NICHT VERWENDEN!“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     },
     {
@@ -4569,7 +4661,7 @@
       "so_pruefst_du_es": "Nur Hjores Kartenteil besitzen (sonst keins) und die Schatzkarte aufrufen. Vorher kommt „DU HAST DOCH NOCH GAR KEINE KARTENTEILE GEFUNDEN!“, jetzt wird die Karte mit diesem Teil gezeigt.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Gegenstände & Inventar (18)",
+      "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
     }
   ],

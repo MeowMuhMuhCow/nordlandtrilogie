@@ -18,7 +18,7 @@ Alles an einem Ort für alle drei Teile der Nordlandtrilogie:
    - **DOS-Fassung patchen / In DOSBox spielen:** Erzeugt aus deiner deutschen GOG-Fassung fehlerbereinigte DOS-Programme (`Wichtige Fixes` und `Alle Fixes`), ohne deine Originaldateien zu verändern. Danach startet **„In DOSBox spielen“** die gewählte DOS-Fassung (`Original`, `Wichtige` oder `Alle`, inkl. Anzeige, Intro und Probenlog) direkt über deine GOG-DOSBox.
    - **Im Browser spielen:** Öffnet die Online-Fassung im Standardbrowser mit der gewählten Fix-Stufe (`?stufe=original|wichtig|alles`) und Intro-Einstellung.
 
-### Die Schicksalsklinge nativ 1.4
+### Die Schicksalsklinge nativ 1.5
 
 Klicke beim Zahnrad der Schicksalsklinge unter **Nativ · Musik** auf **CUE wählen …** und öffne die `.cue` deines eigenen CD-Images. Der Starter merkt sich die Datei und wählt **CD-Audio**. Mit **×** hebst du die Auswahl auf. Pro Stück sucht das Spiel zuerst eine OGG-Datei, dann die Audiospur im Image. Fehlen beide, übernimmt im Spiel der Synth. Für Musik und Sprache im Vorspann brauchst du die CD-Spuren 02 und 03.
 

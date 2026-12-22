@@ -6,7 +6,14 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5s“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5t“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+
+## 22.12.2026 – Die Schicksalsklinge 1.5t, nativ 1.5 und Linux 1.0.4
+
+- Ab WICHTIG stehen alle Helden auf eigenen Feldern und verbrauchte Kukriswaffen werden auch bei vollem Gepäck ersetzt.
+- ALLES korrigiert die Lebensenergie des Lindwurms, den Kräuterplatz am Hjaldorval, Garzlokhs Kampfruf und den Speerwurf.
+- In der nativen Fassung und im Browser hat der Bildschirmpuffer jetzt 65.536 Byte. Danke an Ralf1108 auf GitHub für fünf Pull Requests.
+- 276 von 312 Korrekturen sind im Spiel bestätigt, 30 nicht gezielt prüfbar. Die sechs neuen sind offen. Der Starter bleibt bei 1.5.
 
 ## 22.12.2026 – Starter 1.5: scharfe Schrift in jeder Fenstergröße
 
