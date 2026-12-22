@@ -8,6 +8,13 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.4“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5s“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 22.12.2026 – Starter: scharfe Schrift in jeder Fenstergröße
+
+- Der Starter zeichnet Schrift und Linien jetzt in der tatsächlichen Fenstergröße und bleibt beim Vergrößern scharf.
+- Das Fenster behält beim Ziehen an Kanten und Ecken sein Seitenverhältnis. Nur im maximierten Fenster bleibt neben dem Inhalt Hintergrund frei.
+- Die kleinste Fenstergröße ist 832×518 (80 %), weil die Schrift darunter zu klein zum Lesen wird.
+- Ohne Eingabe zeichnet der Starter nur noch viermal statt bis zu 60 Mal pro Sekunde neu. Bei Maus, Tastatur und Ziehen am Fenster reagiert er weiterhin sofort.
+
 ## 21.12.2026 – Die Schicksalsklinge nativ 1.4, Starter 1.4 und Linux-Paket 1.0.3
 
 - Unter „Nativ · Musik“ öffnet „CUE wählen …“ das eigene CD-Image. Für jedes Stück gilt die Reihenfolge OGG, CUE/BIN, Synth. Die Audiospuren 02 und 03 liefern den Ton zum Vorspann.
