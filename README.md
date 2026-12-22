@@ -26,8 +26,24 @@ Das spielfertige Gesamtpaket **`Nordlandtrilogie_1.0_Test.zip`** (inkl. `NORDLAN
 
 ---
 
+## Starter selber bauen (Windows)
+
+Wer nur spielen will, braucht das nicht und nimmt das fertige Paket unter [Releases](https://github.com/MeowMuhMuhCow/nordlandtrilogie/releases).
+
+**Das brauchst du:**
+- den Quelltext: oben auf dieser Seite **Code → Download ZIP** und entpacken
+- einen kostenlosen C++-Compiler, der 32-Bit-Programme bauen kann, z. B. [w64devkit](https://github.com/skeeto/w64devkit/releases): die Datei `w64devkit-x86-….exe` herunterladen, starten und nach `Starter\Compiler` entpacken. Dev-C++ (TDM-GCC) und MSYS2 (mingw32) gehen auch.
+
+Python und SDL2 musst du nicht installieren.
+
+**So geht's:** Im Ordner `Starter` die Datei **`SELBER_BAUEN.bat`** doppelklicken. Danach liegt der Starter unter `Starter\build\NORDLANDTRILOGIE.EXE`. Von dort lässt er sich direkt starten. Wer ihn woanders hinkopiert, legt `spiele.json` und die `fanpatch_*.json` aus `Starter` daneben. Fehlt der Compiler, sagt das Skript, was zu tun ist. Liegt er in einem anderen Ordner, hilft `SELBER_BAUEN.bat -Compiler "D:\Ordner\bin"`.
+
+Die drei Spiele werden dabei nicht mitgebaut, ihr Quelltext liegt in den oben verlinkten Repositories.
+
+---
+
 ## Inhalt dieses Repositories
 
 - [`LIESMICH.md`](LIESMICH.md) — Kurzanleitung für Spieler (Deutsch)
 - [`LIZENZEN.md`](LIZENZEN.md) — Lizenzübersicht (GPL v3 / MIT / LGPL v2.1)
-- [`Starter/`](Starter/) — C/C++-Quelltext des gemeinsamen Starters (`NORDLANDTRILOGIE.EXE`) inkl. `spiele.json` und Bauskripten (`SELBER_BAUEN.bat`, `bauen_starter.py`)
+- [`Starter/`](Starter/) — C/C++-Quelltext des gemeinsamen Starters (`NORDLANDTRILOGIE.EXE`) inkl. `spiele.json` und Bauskripten (`SELBER_BAUEN.bat` mit `selber_bauen.ps1`, `bauen_starter.py`)
