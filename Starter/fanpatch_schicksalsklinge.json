@@ -1,14 +1,26 @@
 {
   "spiel_id": "schicksalsklinge",
   "spiel_name": "Die Schicksalsklinge",
-  "aktuelle_version": "v1.5u",
+  "aktuelle_version": "v1.5v",
   "github_url": "https://github.com/MeowMuhMuhCow/schicksalsklinge/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.5v",
+      "datum": "24.12.2026",
+      "titel": "Schiffsmusik und Heldentypen",
+      "text": "Danke an Zurgrimm für den Hinweis zur Schiffsmusik, an NRS für den Schiffsmusik-Patch, an kurisuke (GitHub) für die Korrektur der Heldentypen und an dsrys (auf GitHub gitrys) für die Maussteuerung.\n- WICHTIG · Nr. 415 · Auf Schiffsreisen läuft das eigene Schiffsstück statt der Händlermusik. Eigene Musikdatei nötig: TRACK16.WAV oder die unveränderte ZIP des Schiffsmusik-Patches von NRS (dsa1mus_2021-04-26.zip) in den Ordner der Bugfix-Fassung legen. Das gilt für DOS, Windows, Linux und den Browser. Ohne die Datei bleibt es bei der Händlermusik, ORIGINAL ändert sich nicht. Die Musik ist in keinem Paket enthalten.\n- Nur nativ und im Browser: Gaukler und Zwerge lasen in der Heldenerschaffung falsche Mindestwerte aus dem Nachbareintrag. Jetzt gelten in allen Stufen dieselben Werte wie unter DOS (Pull Request 15 von kurisuke). In DOS gab es den Fehler nicht.\n- Nur nativ: Der Mauszeiger hält am Bildrand an und reagiert beim Umkehren sofort, wie unter DOS (Pull Request 12 von gitrys).",
+      "korrekturen": [
+        {
+          "nr": "415",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.5u",
       "datum": "24.12.2026",
       "titel": "Spieldaten und Kräutersuche",
-      "text": "Danke an dsrys im Forum und gitrys auf GitHub für den Vergleich der Fassungen.\n- WICHTIG und ALLES verwenden jetzt auch unter Windows, Linux und im Browser die Korrekturen aus dem DOS-Datenpatch. Beim Start entsteht aus der eigenen passenden SCHICK.DAT und SCHICK.DAT.ndp eine geprüfte SCHICK_FIX.DAT im Spielstandordner, im Browser nur im Speicher. ORIGINAL liest weiterhin die eigene SCHICK.DAT. Fehlt der Patch, passt die Datei nicht oder lässt sich die Kopie nicht schreiben, läuft das Spiel mit den eigenen Daten weiter.\n- Nr. 3 und 333 zählen jetzt als behoben und sind für den Spieltest offen. Der Patch erfasst alle 19 Gegner. Die Gerüchte in Serske waren unter DOS schon enthalten.\n- Nr. 161 ist kein Fehler im Original. DOS vergleicht nur ein Byte und gewährt den Kräuterbonus auch bei Nummern über 127. Der Port macht das jetzt in allen Stufen. Die frühere Testmeldung bleibt als Beobachtung erhalten und zählt nicht mehr zu den behobenen Originalfehlern.",
+      "text": "Danke an dsrys (auf GitHub gitrys) für den Vergleich der Fassungen.\n- WICHTIG und ALLES verwenden jetzt auch unter Windows, Linux und im Browser die Korrekturen aus dem DOS-Datenpatch. Beim Start entsteht aus der eigenen passenden SCHICK.DAT und SCHICK.DAT.ndp eine geprüfte SCHICK_FIX.DAT im Spielstandordner, im Browser nur im Speicher. ORIGINAL liest weiterhin die eigene SCHICK.DAT. Fehlt der Patch, passt die Datei nicht oder lässt sich die Kopie nicht schreiben, läuft das Spiel mit den eigenen Daten weiter.\n- Nr. 3 und 333 zählen jetzt als behoben und sind für den Spieltest offen. Der Patch erfasst alle 19 Gegner. Die Gerüchte in Serske waren unter DOS schon enthalten.\n- Nr. 161 ist kein Fehler im Original. DOS vergleicht nur ein Byte und gewährt den Kräuterbonus auch bei Nummern über 127. Der Port macht das jetzt in allen Stufen. Die frühere Testmeldung bleibt als Beobachtung erhalten und zählt nicht mehr zu den behobenen Originalfehlern.",
       "korrekturen": [
         {
           "nr": "3",
@@ -2163,7 +2175,7 @@
       "so_pruefst_du_es": "Hafen: auf einer anderen Route als Thorwal–Prem nach 9 Uhr beim Hafenmeister nach den heutigen Schiffen fragen. Original liegt das Schiff noch bis Mitternacht im Hafen, jetzt ist es um 9 Uhr abgefahren.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 36"
     },
     {
@@ -2173,7 +2185,7 @@
       "so_pruefst_du_es": "Hafen Prem: Passage Prem–Hjalsingor (210 km) mit einer Karracke ansehen. Original kostet sie durch Überlauf z. B. 80 statt 735 Heller (Preisaufschlag 100), ebenso Luxuspassagen ab 115 km. Jetzt stimmt der Preis.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2183,7 +2195,7 @@
       "so_pruefst_du_es": "Hafen: Schnellsegler-Passage (Begleitschutz oder Luxus) ansehen und mitfahren. Original zeigt je nach Wetter eine absurde Dauer, bei ungünstigem Wetter stürzt die Reise mit Division durch 0 ab. Jetzt plausible Dauer, auch Langschiff/Karracke fahren richtig schnell.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2193,7 +2205,7 @@
       "so_pruefst_du_es": "In Overthorn eine Passage nach Hjalsingor buchen. Original: nach der Ankunft steht die Gruppe nicht am Hafen (wo, hängt von der vorigen Ankunft ab). Mit Fix: am Hafen. Gegenprobe: von Prem, Kord, Manrin, Rovik oder Guddasunden aus landet man auch im Original am Hafen.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, Original-Bug 40; hier im Code statt in der Tabelle behoben"
     },
     {
@@ -2203,7 +2215,7 @@
       "so_pruefst_du_es": "Landreise: nach einem einmaligen Ereignis auf der Karte umkehren und erneut vorbeiziehen. Original kommt es wieder, jetzt nicht. Umgekehrt: an einem Sumpf „UMKEHREN“ wählen und wieder umkehren, original wird der Sumpf danach übersprungen, jetzt kommt er erneut.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 50, 51, 52"
     },
     {
@@ -2213,7 +2225,7 @@
       "so_pruefst_du_es": "Rastplatz auf einer Landreise: Platz 1 und 2 leer oder in anderer Gruppe, sodass der Anführer auf Platz 3 oder später steht, dann Vorräte auffüllen. Original passiert gar nichts, jetzt folgt die Wildnisleben-Probe (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2223,7 +2235,7 @@
       "so_pruefst_du_es": "Landreise: einmal umkehren, dann auf dem Rückweg an Furt, Fähre, Sumpf, Hochmoor, Grat oder Brücke erneut „UMKEHREN“ wählen. Original reist die Gruppe weiter in dieselbe Richtung, jetzt dreht sie wieder Richtung Ziel.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 53"
     },
     {
@@ -2233,7 +2245,7 @@
       "so_pruefst_du_es": "Furt (z. B. Ingval, Kraval, Bodir): durchqueren. Original fällt fast nie jemand ins Wasser (nur bei genau einem Würfelwert, 95–100 % Erfolg), jetzt normale GE-Probe, bei Misslingen „‹Name› NIMMT EIN UNFREIWILLIGES BAD!“ (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 47"
     },
     {
@@ -2243,7 +2255,7 @@
       "so_pruefst_du_es": "Fähre über den Bodir: mit zu wenig Geld „WIR HABEN ES EILIG“ wählen, dann erneut. Original wächst der Preis bei jedem Versuch weiter (auch im Text), jetzt bleibt er beim 5-fachen Preis je Person.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2253,7 +2265,7 @@
       "so_pruefst_du_es": "Brückenbau (Auplog–Varnheim, Tjeula–Breida) oder Verstecken vor der alten Frau (Felsteyn–Einsiedlersee) mit Toten oder einer zweiten Gruppe im Spiel: Original würfeln auch diese mit, jetzt nur lebende Helden der Gruppe (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2263,7 +2275,7 @@
       "so_pruefst_du_es": "Weg Ottarje–Orvil, Erdrutsch: „DEN SCHUTTHÜGEL ÜBERKLETTERN“ mit Strickleiter im Gepäck, Kletterprobe (+3) misslingt (keine Seile/Strickleitern bei gefallenen Helden lassen – seit 1.5p zählen Tote und Versteinerte nicht mehr als Träger). Original stürzt der Held mit Strickleiter schwer (W9+3 LE), jetzt rutscht er nur (W8 LE). Schwer stürzt nur, wer weder Seil noch Strickleiter bei einem lebenden Gruppenmitglied hat. Seit 1.5p nennt das Probenlog (Filter „Ereignisse“) zusätzlich den Trägerplatz, z. B. „HJALDIS: Erdrutsch, Kletterprobe misslungen (−2) → rutscht ab: W8 = 5 → 5 LE (Seil nein, Strickleiter ja (Platz 2))“.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2273,7 +2285,7 @@
       "so_pruefst_du_es": "Gorahs Hütte (mit Umbriks Auftrag, Ottarje–Orvil oder Skjal–Orvil): Silentium wählen, mit einem Nicht-Magier oder misslungenem Zauber. Original geht es ohne Probe weiter, jetzt kommt die Auswahl erneut (bei Misserfolg „LEIDER MISSLINGT DER SILENTIUM“).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2283,7 +2295,7 @@
       "so_pruefst_du_es": "Weg Felsteyn–Orkanger, Wegelagerer im Hohlweg oder Räuber im Wald: zahlen wählen. Original werden 15 Dukaten für die ganze Gruppe abgezogen, jetzt 15 Dukaten pro Held wie im Text (reicht das Geld nicht, kommt der Kampf).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2293,7 +2305,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Klamm: „HINABSTEIGEN UND DURCH DEN BACH“ wählen. Original wird Dumpfschädel-Probe und Gegenstandsverlust für einen nicht gesetzten Helden gewürfelt (Müll, im Extremfall hängt das Spiel), jetzt trifft es den Anführer.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2303,7 +2315,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Klamm: „AN EINEM SEIL HINÜBERHANGELN“, der gewählte Springer verfehlt die Akrobatik-Probe und verschwindet. Original lässt er sich im Efferdtempel (Liskor) nicht wiederfinden, jetzt schon.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2313,7 +2325,7 @@
       "so_pruefst_du_es": "Weg Rybon–Thoss, Harpyien: „VERSUCHEN ZU FLIEHEN?“ wählen. Original entkommt man immer ohne Probe, jetzt würfelt der Anführer Kriegskunst (+4 bzw. + Zahl der Harpyien), misslingt sie, folgt der Kampf (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2323,7 +2335,7 @@
       "so_pruefst_du_es": "Weg Skjal–Orvil, Nebeltal: „GERADEAUS DURCH DAS TAL“ wählen. Original wird die Orientierungsprobe (+2) mit Unsinnswerten gewürfelt, jetzt mit den Werten des Anführers (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2333,7 +2345,7 @@
       "so_pruefst_du_es": "Weg Skelellen–Phexcaer, Firunschrein: spenden und dort lagern (Schlafbonus +1 bis +4 je nach Spende). Original gilt der Bonus auch für spätere Wildnislager bis zu einem Rastplatz, jetzt nur für dieses eine Lager.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2343,7 +2355,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: verhindert einen Hänger im Gespräch mit der alten Frau (Felsteyn–Einsiedlersee), falls der Dialog je Zustand 33 erreicht (vermutlich nie).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2353,7 +2365,7 @@
       "so_pruefst_du_es": "Krakenmolch (Seereise): ein besonderer Kampf ohne Kampfbildschirm. Jede Runde macht jeder Held eine GE-Probe; misslingt sie, packt ihn der Krake (Würgegriff W6 LE, bei Patzer über Bord), sonst schlägt der Held mit einem stillen W20 gegen seinen AT-Wert zu – ohne Schaden und ohne Meldung, gezählt werden nur Treffer; nach 6 Treffern flieht der Krake, jeder Held verliert dann 3 LE. Parade gibt es keine. Seit 1.5o zeigt das Probenlog jeden dieser Schritte (Filter „Kampf“), z. B. „Krakenmolch, Runde 1: ARBOSH: GE-Probe gelungen (5) → greift an: W20 = 7 gegen AT 12 → TREFFER (1 von 6)“. Original zählt ein Treffer bei W20 ≥ AT, mit Fix bei W20 ≤ AT (gute Kämpfer vertreiben ihn schneller). Höhlenbär (Zufallsbegegnung auf Landreisen, erst mit Nr. 181): Original bekommen Helden mit hoher AT seltener die 5 AP und Helden mit guter PA öfter 2W6 Schaden, mit Fix gilt W20 ≤ AT bzw. PA.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2363,7 +2375,7 @@
       "so_pruefst_du_es": "Kvillotter (Zufallsbegegnung auf Landreisen, erst mit Fix 181): Original verschwindet die Schlange immer. Jetzt wird der Held mit der schlechtesten misslungenen GE-Probe gebissen (50 % Gift: 2×3W6 LE), GE-Proben im Probenlog.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2373,7 +2385,7 @@
       "so_pruefst_du_es": "Krakenmolch auf einer Seereise: Original packt er kaum zu (je 5 % Würgen bzw. Über-Bord, ab GE 19 nie). Jetzt führt jede misslungene GE-Probe zum Würgegriff (W6 LE), ein Patzer reißt den Helden über Bord (GE-Proben im Probenlog).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 21"
     },
     {
@@ -2383,7 +2395,7 @@
       "so_pruefst_du_es": "Krakenmolch auf einer Seereise: werden alle Helden über Bord gerissen oder kampfunfähig, hängt das Spiel im Original endlos. Jetzt endet der Kampf.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 22"
     },
     {
@@ -2393,7 +2405,7 @@
       "so_pruefst_du_es": "Landreisen: Zufallsbegegnungen beobachten. Original gibt es fast nur Kämpfe (WILD1), Jagden auf Karen, Wildschwein, Bison und Nashorn, Kvillotter und Höhlenbär kommen praktisch nie. Jetzt treten sie je nach Landschaft auf.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2403,7 +2415,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter) mit einer Teilgruppe: Orientierungsprobe immer misslingen lassen bis „DAS IST DAS ENDE!“. Original sterben auch alle Helden der anderen Gruppen (Spielende), jetzt nur die verirrte Gruppe.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes, dort Original-Bug 16"
     },
     {
@@ -2413,7 +2425,7 @@
       "so_pruefst_du_es": "Weg Orvil–Rovik, Steilklippe ohne Seil/Strickleiter: „DAS WAGNIS AUF EUCH NEHMEN“. Original stürzt tödlich ab, wer die Kletterprobe (−2) um genau einen Punkt verfehlt, jetzt nur bei einem Patzer (im Probenlog zu sehen).",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2423,7 +2435,7 @@
       "so_pruefst_du_es": "Unterwegs Nachtlager aufschlagen, wo es keinen guten Lagerplatz gibt, und auf die leere Stelle des 7. Symbols klicken. Vorher reist die Gruppe darüber ohne Lager weiter, jetzt geht Weiterreisen nur über das sichtbare Symbol am guten Lagerplatz.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2433,7 +2445,7 @@
       "so_pruefst_du_es": "Taverne: in Felsteyn oder Orkanger das Gerücht vom Räuberlager bzw. in Ala oder Orvil den Hinweis auf den Rastplatz hören. Vorher finden danach Reiseereignis 75 bzw. die Spur mit Kampf (Ereignis 66) nie statt, jetzt bleiben sie möglich.",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2443,8 +2455,18 @@
       "so_pruefst_du_es": "Seereise mit zweiter Gruppe an Land: die reisende Gruppe stirbt im Seekampf oder er wird per VERLASSEN beendet. Vorher landet danach die andere Gruppe im Totenschiff („Boron-Opfer-Trick“), jetzt bleibt sie, wo sie ist. Nur der echte Umweg führt dorthin.",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
+    },
+    {
+      "nr": "415",
+      "titel": "Schiffsreise mit Händlermusik",
+      "was_war_falsch": "Auf See läuft dasselbe Stück wie beim Händler. Mit TRACK16.WAV oder der ZIP des Schiffsmusik-Patches von NRS im Ordner der Bugfix-Fassung spielt das eigene Schiffsstück.",
+      "so_pruefst_du_es": "Datei in den Ordner legen, im Hafen eine Passage buchen und an Bord gehen. Auf der Seekarte läuft ein anderes Stück als beim Händler. Nach der Ankunft und dem Verlassen des Hafens spielt wieder die Musik der Stadt. Ohne die Datei und im ORIGINAL bleibt die Händlermusik. Im Synth-Modus der nativen Fassung ändert sich nichts.",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Reise & Ereignisse (52)",
+      "herkunft": "Hinweis von Zurgrimm"
     },
     {
       "nr": "128",
@@ -2453,7 +2475,7 @@
       "so_pruefst_du_es": "Informantin Swafnild: mit ihr per Schiff mitfahren (Zeitsprung bis Mitternacht), vorher Fackel oder Laterne anzünden. Original verliert das Licht immer 25 Stunden Brenndauer und feste Uhrzeiten (z. B. Nüchternwerden um 10 Uhr) fallen aus, jetzt zählt die echte Zeit.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2463,7 +2485,7 @@
       "so_pruefst_du_es": "Wildnislager, Wachen einteilen: bei „WER SOLL DIE 1.WACHE ÜBERNEHMEN?“ ESC drücken. Original erscheint „DU KANNST DOCH AUCH KEINE ZWEI DINGE GLEICHZEITIG MACHEN!“, jetzt kommt die Auswahl einfach erneut.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2473,7 +2495,7 @@
       "so_pruefst_du_es": "Wildnislager zwischen 6 und 8 Uhr (1–2 Std. Schlaf) oder Stadt-/Dungeonlager mit 1–2 Std. schlafen, drei Wachen einteilen. Original steht nur „‹Name› HÄLT WACHE“ der ersten Wache, jetzt wechselt die Wache jede Stunde.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2483,7 +2505,7 @@
       "so_pruefst_du_es": "Hafen mit weniger als 1 Silberstück: beim Hafenmeister „DEN GELDHAI VERLASSEN“ wählen. Original brüllt er trotzdem „‹WAS?› … IHR HABT NOCH NICHT EINMAL …“, jetzt geht man ohne Meldung.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2493,7 +2515,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar (nur über einen langen Spielweg): Der NSC muss auf einer Landreise die Meldung „… HAT GROSSEN HUNGER!“ (oder Durst) bekommen haben, dann ohne Tavernenbesuch eine Schiffsreise machen und auf der nächsten Landreise wieder hungrig werden. Original bleibt der NSC dann stumm, während die Helden melden; mit Fix meldet er sich wieder.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2503,7 +2525,7 @@
       "so_pruefst_du_es": "Hafen: mehrmals hintereinander beim Hafenmeister nach den Schiffen fragen. Original heißen dieselben Schiffe jedes Mal anders, jetzt behalten sie ihren Namen, solange die Passage besteht.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 23"
     },
     {
@@ -2513,7 +2535,7 @@
       "so_pruefst_du_es": "Hafen: Reisedauer derselben Route mehrmals (an verschiedenen Tagen) ansehen. Original kommen nur wenige grobe Stundenwerte vor (Tempo erst auf km/h gerundet), jetzt fein abgestuft und auf die Stunde gerechnet.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Behebung aus Bright-Eyes, dort Original-Bug 35"
     },
     {
@@ -2523,7 +2545,7 @@
       "so_pruefst_du_es": "Reisekarte: auf einer Landreise einen Umweg nehmen und zurückkehren. Original bleibt am Abzweig ein Punkt in Wegfarbe stehen (Linie um einen Punkt versetzt gelöscht), jetzt verschwindet die Umweg-Linie sauber.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2533,7 +2555,7 @@
       "so_pruefst_du_es": "Rastplatz auf einer Landreise: Vorräte von einem anderen Helden als dem Anführer auffüllen lassen, der im Lager vorher gejagt, gesammelt, gezaubert oder gewacht hat. Original kann „WAR SCHON AUF DER JAGD“ oder „KEINE ZWEI DINGE GLEICHZEITIG“ kommen, jetzt darf er.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2543,7 +2565,7 @@
       "so_pruefst_du_es": "Furten durch den Bodir (Vilnheim–Bodon) oder Hjaldorval (Vilnheim–Phexcaer): Original steht „IHR STEHT AM UFER DES DES BODIR“, jetzt nur ein „DES“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2553,7 +2575,7 @@
       "so_pruefst_du_es": "Weg Ala–Tjanset oder Ala–Thoss, alter Pfad: Sinnesschärfe-Probe (+6) des Anführers misslingt. Original fragt „DIE SPUR AUFNEHMEN?“ zu den Antworten „AUF DEN WEG UMKEHREN?/HIER RASTEN?“, jetzt die passende Frage zur Hütte.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2563,7 +2585,7 @@
       "so_pruefst_du_es": "Weg Orkanger–Clanegh, Nahrungsplatz: Tatzelwurm-Spur kennen und beim nächsten Besuch nicht jagen. Original erscheint in „WÄHREND DER JAGD SIND ‹Name› EINIGE SELTSAME SPUREN AUFGEFALLEN“ ein Müllname, jetzt der Anführer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2573,7 +2595,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter) oder Grat an der Klamm (Skjal–Orvil, alle weigern sich, „RAST MACHEN“): im erzwungenen Lager überfallen werden. Original fehlt danach das Kopfbild im Dialog, jetzt ist es wieder da.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2583,7 +2605,7 @@
       "so_pruefst_du_es": "Sumpf Phexcaer–Skelellen, Begegnung mit Olimone (Testspielstand OLIMONE: alle 6 Helden stehen mit komplett vollem Gepäck und GE 20 direkt am Wegweiser; in der Testfassung BLADEM_TEST_CHANCEN erscheint Olimone sofort bei Meile 1): das Gegenstandsfenster für das Rezept ohne Aufnahme schließen, sodass niemand das Rezept nehmen konnte. Original (und WICHTIG) steht im folgenden Abschlusstext („IHR PLAUDERT NOCH EINE WEILE …“) ein Müllname, mit Fix (ALLES) der Anführer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2593,7 +2615,7 @@
       "so_pruefst_du_es": "Im Spiel nicht direkt sichtbar: auf dem Weg zu Hyggeliks Ruine (misslungene Schwimmen-Probe) richtet sich die Dumpfschädel-Chance jetzt nach der KK des betroffenen Helden (25 − KK) statt nach einem Zufallswert aus dem Speicher.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Bright-Eyes"
     },
     {
@@ -2603,7 +2625,7 @@
       "so_pruefst_du_es": "Schneewächte (Orkanger–Clanegh, nur Winter): „anderen Weg suchen“, Orientierungsprobe (+8) gelingt gleich beim ersten Versuch. Original kommt immer „ENDLICH ERREICHT IHR EINE STELLE …“, jetzt beim ersten Versuch der eigene Text „STUNDE UM STUNDE MARSCHIERT IHR …“.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2613,7 +2635,7 @@
       "so_pruefst_du_es": "Gorahs Lichtung (Ottarje–Orvil oder Skjal–Orvil, nur mit Umbriks Auftrag) auf dem Weg nach Orvil, danach die Hütte verlassen. Vorher dreht die Gruppe trotzdem um und reist von Orvil weg, jetzt nur, wenn sie von Orvil weg unterwegs war.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2623,7 +2645,7 @@
       "so_pruefst_du_es": "Reise Vilnheim–Phexcaer, Grenzpfahl am Schilfmeer des Bodir: in Richtung Vilnheim reisen. Vorher kommt auch dort „HIER ENDET DIE EIGENTLICHE STRASSE. IHR BEFINDET EUCH NUN IM ORKLAND“, jetzt nur auf dem Weg nach Phexcaer.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2633,7 +2655,7 @@
       "so_pruefst_du_es": "Jagd unterwegs (Karene oder Wildschweine) mit einem einzelnen Helden: nach gelungenem Schleichen muss jetzt die Schusswaffen-Probe gelingen (im Probenlog), vorher war die Beute sicher. Allgemein reicht die aufgerundete Hälfte (3 Helden: 2 Treffer statt 1).",
       "stufe": "nur Alle",
       "exploit": true,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2643,7 +2665,7 @@
       "so_pruefst_du_es": "Wildnis-, Stadt- oder Dungeonlager: „Wache einteilen“, ESC bei der ersten, zweiten oder dritten Wache. ALLES kehrt ins Lager zurück; eine vorherige Einteilung bleibt erhalten. Ohne vorherige Wachen kann ein Soloheld anschließend weiterhin jagen oder Kräuter suchen. Ungültige Helden (z. B. bereits mit Kräutersuche beschäftigt oder beim Brauen) werden weiter abgewiesen. Original/WICHTIG erzwingen die Wahl.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": "Gemeldet von Andrean"
     },
     {
@@ -2653,7 +2675,7 @@
       "so_pruefst_du_es": "In ALLES von Oberorken nach Felsteyn reisen. Nach gelungener Sinnesschärfe +8 den Platz untersuchen und hinüber- und zurückschwimmen oder das Floß nehmen. Speichern, laden und zurückreisen. Der Platz bleibt bekannt. Zwischen Thoss und Liskor bei gelungenen Proben weiterhin auf den Ork-Monolithen achten.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {
@@ -2663,7 +2685,7 @@
       "so_pruefst_du_es": "Mit Grimring zum Orklager und die Vorbereitung abschließen. Hat der NSC das Schwert, erst an einen Helden weitergeben. In ALLES muss „Der Kampf möge beginnen!“ genau einmal als Dialog erscheinen. Danach sieht man das Gesicht ohne Schrift. Im Original und in WICHTIG steht der Satz nur im Bild.",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Reise & Ereignisse (51)",
+      "bereich": "Reise & Ereignisse (52)",
       "herkunft": ""
     },
     {

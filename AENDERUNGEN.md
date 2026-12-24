@@ -6,7 +6,14 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5u“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.6“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5v“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+
+## 24.12.2026 – Die Schicksalsklinge 1.5v, nativ 1.7, Linux 1.0.6 und Starter 1.6
+
+- Schiffsmusik: Liegt `TRACK16.WAV` oder die unveränderte ZIP des Schiffsmusik-Patches von NRS neben dem Starter oder im Ordner des Spiels, läuft auf Schiffsreisen ab WICHTIG das eigene Stück. Das gilt für die Windows-Fassung, für DOSBox und beim Auswählen des Spielordners im Browser. Die Musik ist nicht im Paket.
+- Gaukler und Zwerge haben in der nativen Heldenerschaffung wieder dieselben Mindestwerte wie unter DOS. Danke an kurisuke auf GitHub.
+- Der Mauszeiger der nativen Fassung hält am Bildrand an und reagiert beim Umkehren sofort. Danke an dsrys (auf GitHub gitrys).
+- 275 von 314 Korrekturen sind im Spiel bestätigt, 30 nicht gezielt prüfbar, neun offen.
 
 ## 24.12.2026 – Die Schicksalsklinge 1.5u, nativ 1.6 und Linux 1.0.5
 
