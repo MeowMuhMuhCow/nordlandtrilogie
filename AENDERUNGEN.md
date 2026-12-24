@@ -6,7 +6,13 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5t“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.5“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5u“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+
+## 24.12.2026 – Die Schicksalsklinge 1.5u, nativ 1.6 und Linux 1.0.5
+
+- WICHTIG und ALLES wenden SCHICK.DAT.ndp jetzt automatisch an. ORIGINAL verwendet die eigene Datei unverändert.
+- Nr. 3 und 333 sind offen für den Spieltest. Nr. 161 war ein Portierungsfehler. 275 von 313 bestätigt, 30 nicht gezielt prüfbar, acht offen.
+- Das Starterprogramm bleibt bei 1.5.
 
 ## 22.12.2026 – Die Schicksalsklinge 1.5t, nativ 1.5 und Linux 1.0.4
 
