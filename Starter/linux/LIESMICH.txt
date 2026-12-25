@@ -1,0 +1,39 @@
+Das Schwarze Auge: Die Nordlandtrilogie für Linux
+=================================================
+
+Ein Startfenster für alle drei Teile: Die Schicksalsklinge, Sternenschweif und Schatten über Riva.
+Spieldaten liegen nicht bei. Du brauchst die deutschen Fassungen der Spiele (GOG oder CD).
+
+SO GEHT ES
+1. Archiv entpacken:  tar xzf Nordlandtrilogie_Linux.tar.gz
+2. Nordlandtrilogie_starten.sh starten (Doppelklick und "Ausführen", oder im Terminal).
+3. Der Starter sucht die Spiele selbst: im eigenen Ordner, eine Ebene höher und an den üblichen Orten
+   (GOG Games, Steam, Heroic, Wine). Findet er eins nicht, ziehst du den Spielordner ins Fenster
+   oder klickst auf "Ordner ...".
+4. Auf "Spielen (Linux)" klicken. F1 zeigt die Hilfe.
+
+Installiert werden muss nichts. Alle Bibliotheken liegen bei, auch eine eigene C-Bibliothek.
+Nötig ist ein 64-Bit-Linux auf einem PC (x86_64) mit X11 oder Wayland. Das Steam Deck passt auch.
+
+VERKNÜPFUNG IM STARTMENÜ
+Im entpackten Ordner diese zwei Zeilen im Terminal ausführen:
+  mkdir -p ~/.local/share/applications
+  sed "s|/PFAD/ZU|$PWD|" Nordlandtrilogie.desktop > ~/.local/share/applications/Nordlandtrilogie.desktop
+
+STEAM DECK
+Im Desktop-Modus entpacken, in Steam "Spiel hinzufügen" und Nordlandtrilogie_starten.sh auswählen.
+
+GUT ZU WISSEN
+- Das Patchen der DOS-Fassung gibt es nur im Starter für Windows. Der Knopf ist hier ausgegraut.
+- "Ordner ..." öffnet den Dialog deiner Arbeitsumgebung. Gibt es keinen, tippst du den Pfad ein.
+- Die Einstellungen stehen in _starter/einstellungen.ini, im gleichen Format wie unter Windows.
+- Die Spiele lassen sich auch ohne Starter starten: Schicksalsklinge/Nativ, Sternenschweif/Nativ, Riva/Nativ.
+  Dort steht in LIESMICH_LINUX.txt mehr zu Spielständen, CD-Musik und Probenlog.
+- Eigene CD-Abbilder richtet nordland_einrichten.py von Obi-Wahn ein. Danke dafür und für die Tests!
+  https://github.com/MeowMuhMuhCow/nordlandtrilogie, Ordner Linux
+- NORDLAND_SYSTEM_GLIBC=1 nimmt für das Startfenster die C-Bibliothek deines Systems statt der beigelegten.
+
+LIZENZEN
+Starter: GPL v3 (Datei COPYING), Übersicht für alle Teile in LIZENZEN.md. Was neu ist, steht in AENDERUNGEN.md. Schriften: Selawik (SIL Open Font License 1.1) und
+DejaVu Sans, die Lizenztexte liegen in _starter/Schrift. Zeichnen der Schrift: stb_truetype (gemeinfrei).
+Mitgelieferte Bibliotheken: siehe Ordner lib bei jedem Spiel.

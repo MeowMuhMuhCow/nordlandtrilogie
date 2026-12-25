@@ -18,7 +18,7 @@ Alles an einem Ort für alle drei Teile der Nordlandtrilogie:
    - **DOS-Fassung patchen / In DOSBox spielen:** Erzeugt aus deiner deutschen GOG-Fassung fehlerbereinigte DOS-Programme (`Wichtige Fixes` und `Alle Fixes`), ohne deine Originaldateien zu verändern. Danach startet **„In DOSBox spielen“** die gewählte DOS-Fassung (`Original`, `Wichtige` oder `Alle`, inkl. Anzeige, Intro und Probenlog) direkt über deine GOG-DOSBox.
    - **Im Browser spielen:** Öffnet die Online-Fassung im Standardbrowser mit der gewählten Fix-Stufe (`?stufe=original|wichtig|alles`) und Intro-Einstellung.
 
-### Die Schicksalsklinge nativ 1.7
+### Die Schicksalsklinge nativ 1.8
 
 WICHTIG und ALLES erzeugen die korrigierte Kopie automatisch. SCHICK.DAT.ndp neben den Programmen lassen.
 
@@ -26,11 +26,11 @@ WICHTIG und ALLES erzeugen die korrigierte Kopie automatisch. SCHICK.DAT.ndp neb
 
 Klicke beim Zahnrad der Schicksalsklinge unter **Nativ · Musik** auf **CUE wählen …** und öffne die `.cue` deines eigenen CD-Images. Der Starter merkt sich die Datei und wählt **CD-Audio**. Mit **×** hebst du die Auswahl auf. Pro Stück sucht das Spiel zuerst eine OGG-Datei, dann die Audiospur im Image. Fehlen beide, übernimmt im Spiel der Synth. Für Musik und Sprache im Vorspann brauchst du die CD-Spuren 02 und 03.
 
-Die Spieldateien bleiben im Spielordner. Die CUE-Datei verweist auf eine oder mehrere BIN-Dateien mit unkomprimierten CD-Audiospuren (BINARY, 2352 Bytes je Sektor). Der Port liest die Musik direkt. Unter Linux wählst du die CUE-Datei mit `--optionen` oder `--musik=cd --cue="/pfad/Spiel CD.cue"` am Startskript. Mit `--cue=` hebst du die Auswahl auf.
+Die Spieldateien bleiben im Spielordner. Die CUE-Datei verweist auf eine oder mehrere BIN-Dateien mit unkomprimierten CD-Audiospuren (BINARY, 2352 Bytes je Sektor). Der Port liest die Musik direkt. Sternenschweif und Schatten über Riva nehmen die `.cue` aus dem Spielordner, wenn dort keine OGG-Dateien liegen. Unter Linux wählst du die CUE-Datei im Starter oder mit `--optionen` oder `--musik=cd --cue="/pfad/Spiel CD.cue"` am Startskript. Mit `--cue=` hebst du die Auswahl auf.
 
 **Synth / GM** nutzt unter Windows den MIDI-Ausgang, bei fehlendem MIDI-Gerät und unter Linux den AdLib-Synth. Der Synth spielt ohne langes Haltepedal. **Aus** schaltet die Musik ab.
 
-Mit **W/S** gehst du vor und zurück, mit **A/D** drehst du dich. Entferne den Haken **WSAD zum Bewegen**, um wieder nur die Pfeiltasten zu nutzen. Der Starter speichert beide Optionen. Unter Linux startest du das Startskript mit `--optionen`.
+Mit **W/S** gehst du vor und zurück, mit **A/D** drehst du dich. Entferne den Haken **WSAD zum Bewegen**, um wieder nur die Pfeiltasten zu nutzen. Der Starter speichert beide Optionen. Unter Linux geht das im Starter genauso oder am Startskript mit `--optionen`. Den Starter für Linux mit allen drei Spielen gibt es als `Nordlandtrilogie_Linux.tar.gz` unter https://github.com/MeowMuhMuhCow/nordlandtrilogie/releases.
 
 ### Welche Option gilt auf welchem Weg?
 

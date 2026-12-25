@@ -15,6 +15,11 @@ Jeder Spiel-Unterordner behält seine eigene vollständige Lizenzdatei:
 - **Lizenz:** GNU General Public License Version 3 (**GPLv3**)
 - **Bibliotheken:**
   - **SDL2-Header (`SDL.h`) & Win32-Provider (`sdl2_win32_provider.c`):** **zlib-Lizenz** (Copyright Sam Lantinga). Nutzt direkt die Windows-Systembibliotheken (`user32`, `gdi32`, `winmm`, `shell32`), sodass keine externe `SDL2.dll` benötigt wird.
+- **Nur im Starter für Linux:**
+  - **SDL2** (Sam Lantinga u. a.) und die übrigen Bibliotheken in `_starter/lib`: Liste und Lizenztexte liegen dort in `BIBLIOTHEKEN.txt` und `lizenzen/`.
+  - **stb_truetype** (Sean Barrett): **Public Domain (Unlicense) / MIT-Lizenz**
+  - Schrift **Selawik** (Microsoft): **SIL Open Font License 1.1**, Text in `_starter/Schrift/LIZENZ_Selawik.txt`
+  - Schrift **DejaVu Sans**: Bitstream-Vera-/DejaVu-Lizenz, Text in `_starter/Schrift/LIZENZ_DejaVu.txt`
 
 ### 2. Teil 1 – Die Schicksalsklinge (`Schicksalsklinge/`)
 - **Lizenz:** GNU General Public License Version 3 (**GPLv3**), Details in `Schicksalsklinge/COPYING`.

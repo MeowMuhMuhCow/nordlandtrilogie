@@ -1,9 +1,16 @@
 {
   "spiel_id": "schicksalsklinge",
   "spiel_name": "Die Schicksalsklinge",
-  "aktuelle_version": "v1.5v",
+  "aktuelle_version": "v1.5w",
   "github_url": "https://github.com/MeowMuhMuhCow/schicksalsklinge/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.5w",
+      "datum": "25.12.2026",
+      "titel": "Texte und Musikwechsel",
+      "text": "Danke an dsrys (auf GitHub gitrys) für beide Punkte und an Obi-Wahn für die gründlichen Linux-Tests.\n- WICHTIG und ALLES · Neun Textfehler im Datenpatch SCHICK.DAT.ndp berichtigt (Pull Request 18), zum Beispiel „Bronzefalsche“ statt „Bronzeflasche“, „jemandenen“ und „finden ihr“. Die DOS-Programme selbst sind unverändert, ORIGINAL liest weiter die eigene SCHICK.DAT.\n- Nur nativ: Beim Wechsel der CD-Musik bleibt das Spiel nicht mehr stehen. Vorher hielt es im Mittel eine halbe Sekunde an, höchstens eine ganze (Pull Request 17).\n- Die Schiffsmusik aus 1.5v ist jetzt im Spiel bestätigt, unter DOS und nativ.",
+      "korrekturen": []
+    },
     {
       "version": "v1.5v",
       "datum": "24.12.2026",

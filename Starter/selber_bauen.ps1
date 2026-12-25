@@ -101,7 +101,8 @@ try {
     Invoke-Schritt "Starter-Hauptprogramm uebersetzen" "$MingwBin\g++.exe" @(
         "-m32", "-std=gnu++11", "-O2", "-fno-ident", "-Isrc",
         "-c", "src/starter_main.cpp", "-o", "build/obj/starter_main.o")
-    Invoke-Schritt "Symbol uebersetzen" "$MingwBin\windres.exe" @(
+    Invoke-Schritt "Symbol uebersetzen" "cmd.exe" @(
+        "/c", "windres.exe",   # ohne Ordner: windres vertraegt keine Leerzeichen im eigenen Pfad
         "-F", "pe-i386", "-Isrc", "src/starter_icon.rc", "-O", "coff", "-o", "build/obj/starter_icon.res")
     Invoke-Schritt "NORDLANDTRILOGIE.EXE linken" "$MingwBin\g++.exe" @(
         "-m32", "-mwindows", "-static", "-O2", "-s", "-fno-ident", "-o", "build/obj/NORDLANDTRILOGIE.EXE",

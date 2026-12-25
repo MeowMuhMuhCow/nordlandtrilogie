@@ -24,6 +24,8 @@ Was sich wann geändert hat: [AENDERUNGEN.md](AENDERUNGEN.md)
 
 Das spielfertige Gesamtpaket **`Nordlandtrilogie_1.0_Test.zip`** (inkl. `NORDLANDTRILOGIE.EXE` sowie `Nativ/`, `DOS/` und `Browser/` für alle drei Teile) steht unter **[Releases](https://github.com/MeowMuhMuhCow/nordlandtrilogie/releases)** bereit.
 
+**Linux:** Dort liegt auch **`Nordlandtrilogie_Linux.tar.gz`** mit demselben Startfenster und den Linux-Fassungen aller drei Spiele. Entpacken, `Nordlandtrilogie_starten.sh` starten, fertig. Wer noch die alten CDs hat, richtet die Spiele mit [`Linux/nordland_einrichten.py`](Linux/) von Obi-Wahn ein.
+
 ---
 
 ## Starter selber bauen (Windows)
@@ -38,6 +40,17 @@ Python und SDL2 musst du nicht installieren.
 
 **So geht's:** Im Ordner `Starter` die Datei **`SELBER_BAUEN.bat`** doppelklicken. Danach liegt der Starter unter `Starter\build\NORDLANDTRILOGIE.EXE`. Von dort lässt er sich direkt starten. Wer ihn woanders hinkopiert, legt `spiele.json` und die `fanpatch_*.json` aus `Starter` daneben. Fehlt der Compiler, sagt das Skript, was zu tun ist. Liegt er in einem anderen Ordner, hilft `SELBER_BAUEN.bat -Compiler "D:\Ordner\bin"`.
 
+### Starter selber bauen (Linux)
+
+Du brauchst `g++` und SDL2 mit Entwicklerdateien (Fedora: `gcc-c++ SDL2-devel`, Debian/Ubuntu: `g++ libsdl2-dev`). Dann im Ordner `Starter`:
+
+```
+./selber_bauen.sh
+./build/NORDLANDTRILOGIE
+```
+
+Windows und Linux nutzen denselben Quelltext `src/starter_main.cpp`. Die Unterschiede stehen in `src/starter_system.h` und `src/starter_system_linux.cpp`.
+
 Die drei Spiele werden dabei nicht mitgebaut, ihr Quelltext liegt in den oben verlinkten Repositories.
 
 ---
@@ -46,4 +59,5 @@ Die drei Spiele werden dabei nicht mitgebaut, ihr Quelltext liegt in den oben ve
 
 - [`LIESMICH.md`](LIESMICH.md) — Kurzanleitung für Spieler (Deutsch)
 - [`LIZENZEN.md`](LIZENZEN.md) — Lizenzübersicht (GPL v3 / MIT / LGPL v2.1)
+- [`Linux/`](Linux/) — Anleitung für Linux und das Einrichtungsskript für eigene CDs
 - [`Starter/`](Starter/) — C/C++-Quelltext des gemeinsamen Starters (`NORDLANDTRILOGIE.EXE`) inkl. `spiele.json` und Bauskripten (`SELBER_BAUEN.bat` mit `selber_bauen.ps1`, `bauen_starter.py`)

@@ -6,7 +6,21 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.6“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5v“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5w“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+
+## 25.12.2026 – Starter 1.7 für Linux, Die Schicksalsklinge 1.5w und nativ 1.8, Linux 1.0.7 und 1.0.2
+
+Vielen Dank an Obi-Wahn für die genauen Berichte unter Linux, die Tests mit eigenen CDs und das Einrichtungsskript. Danke auch an gitrys für zwei Pull Requests zur Schicksalsklinge.
+
+- Den Starter gibt es jetzt auch für Linux. Das Paket `Nordlandtrilogie_Linux.tar.gz` enthält ihn mit allen drei Spielen. Entpacken und `Nordlandtrilogie_starten.sh` starten, installieren muss man nichts. Unter Windows sieht der Starter aus wie bisher.
+- Linux, alle drei Spiele: Geht das Bild über die Grafikkarte nicht, wechselt das Spiel selbst auf Software oder auf X11. Vorher blieb das Fenster schwarz oder das Spiel stürzte ab.
+- Schatten über Riva: Unter Linux springt der Mauszeiger nicht mehr weg.
+- Sternenschweif und Schatten über Riva spielen CD-Musik jetzt auch direkt aus dem eigenen CD-Image (`.cue` und `.bin` im Spielordner). Das gilt für Windows und Linux.
+- Sternenschweif: Titel der zweiten CD kommen von der zweiten CD oder aus `MUSIC/CD2`. Bisher lief dort ein falscher Titel der ersten CD.
+- Die Schicksalsklinge: neun Textfehler berichtigt. In der nativen Fassung bleibt das Spiel beim Musikwechsel nicht mehr stehen.
+- Neu im Repo: `Linux/nordland_einrichten.py` von Obi-Wahn richtet alle drei Spiele aus eigenen CD-Images ein.
+- `SELBER_BAUEN.bat` kommt jetzt mit einem Compiler zurecht, der in einem Ordner mit Leerzeichen liegt.
+- Die Schicksalsklinge: 276 von 314 Korrekturen sind im Spiel bestätigt, 30 nicht gezielt prüfbar, acht offen.
 
 ## 24.12.2026 – Die Schicksalsklinge 1.5v, nativ 1.7, Linux 1.0.6 und Starter 1.6
 

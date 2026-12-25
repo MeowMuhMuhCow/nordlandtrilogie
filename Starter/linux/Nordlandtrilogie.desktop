@@ -1,0 +1,10 @@
+[Desktop Entry]
+# Vorlage: /PFAD/ZU durch den Ordner ersetzen, in dem Nordlandtrilogie_starten.sh liegt (siehe LIESMICH.txt).
+Type=Application
+Name=Nordlandtrilogie
+Comment=Das Schwarze Auge: Schicksalsklinge, Sternenschweif, Schatten über Riva
+Exec="/PFAD/ZU/Nordlandtrilogie_starten.sh"
+Icon=/PFAD/ZU/_starter/Symbol.png
+Terminal=false
+Categories=Game;RolePlaying;
+StartupWMClass=Nordlandtrilogie
