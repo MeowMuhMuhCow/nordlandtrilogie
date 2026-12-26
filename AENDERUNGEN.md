@@ -8,6 +8,15 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5w“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 26.12.2026 – Starter 1.7.1 für Linux
+
+Danke an Obi-Wahn: Er hat alle drei Spiele, den Starter und das Einrichtungsskript auf Fedora und auf dem Steam Deck getestet. Beides hier kommt von ihm.
+
+- In der Übersicht gibt es jetzt den Knopf „Beenden (Esc)“. Im Spielmodus des Steam Decks hat das Fenster kein X.
+- In den Einstellungen der Schicksalsklinge steht jetzt der richtige Ordner der Spielstände: `Schicksalsklinge/Nativ/Spielstaende`. An den Spielständen selbst hat sich nichts geändert.
+- Der Starter für Windows bleibt bei 1.7, die Spiele sind unverändert.
+- In `LIESMICH.md` und `README.md` stimmt jetzt die Übersicht, wo die Spielstände liegen.
+
 ## 25.12.2026 – Starter 1.7 für Linux, Die Schicksalsklinge 1.5w und nativ 1.8, Linux 1.0.7 und 1.0.2
 
 Vielen Dank an Obi-Wahn für die genauen Berichte unter Linux, die Tests mit eigenen CDs und das Einrichtungsskript. Danke auch an gitrys für zwei Pull Requests zur Schicksalsklinge.

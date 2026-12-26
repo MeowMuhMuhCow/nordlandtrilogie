@@ -59,8 +59,9 @@ Mit **W/S** gehst du vor und zurück, mit **A/D** drehst du dich. Entferne den H
 
 | Fassung | Ordner der Spielstände |
 |---|---|
-| Windows: Schicksalsklinge, Sternenschweif | Wie im Original im GOG-Spielordner. Ist der Ordner schreibgeschützt, im Ordner `Spielstaende` neben dem Programm (z. B. `Sternenschweif\Nativ\Spielstaende`). |
-| Windows: Schatten über Riva | Immer im Ordner `Spielstaende` neben dem Programm: `Riva\Nativ\Spielstaende` (der GOG-Ordner wird nie verändert). |
+| Windows: alle drei Spiele | Wie im Original im GOG-Spielordner. Ist der Ordner schreibgeschützt, im Ordner `Spielstaende` neben dem Programm (z. B. `Sternenschweif\Nativ\Spielstaende`). |
+| Linux: Schicksalsklinge | Immer im Ordner `Schicksalsklinge/Nativ/Spielstaende`. |
+| Linux: Sternenschweif, Schatten über Riva | Wie unter Windows im Spielordner, bei Schreibschutz im Ordner `Spielstaende` neben dem Programm. |
 | DOS (gepatcht) | Im Zielordner, den der Starter beim Patchen anzeigt – dort liegen die Spielstände wie im Original. |
 | Browser | Im Browser selbst. Mit **„Spielstände sichern (Zip)“** und **„Spielstände einspielen“** oben auf der Seite lassen sie sich mitnehmen. |
 

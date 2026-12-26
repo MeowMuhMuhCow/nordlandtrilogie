@@ -26,6 +26,9 @@ Im Desktop-Modus entpacken, in Steam "Spiel hinzufügen" und Nordlandtrilogie_st
 GUT ZU WISSEN
 - Das Patchen der DOS-Fassung gibt es nur im Starter für Windows. Der Knopf ist hier ausgegraut.
 - "Ordner ..." öffnet den Dialog deiner Arbeitsumgebung. Gibt es keinen, tippst du den Pfad ein.
+- Spielstände der Schicksalsklinge liegen immer in Schicksalsklinge/Nativ/Spielstaende. Sternenschweif und Riva
+  speichern im Spielordner. Ist er schreibgeschützt, nehmen sie ihren eigenen Ordner Nativ/Spielstaende.
+- Beenden: Knopf "Beenden (Esc)" oben rechts oder die Taste Esc.
 - Die Einstellungen stehen in _starter/einstellungen.ini, im gleichen Format wie unter Windows.
 - Die Spiele lassen sich auch ohne Starter starten: Schicksalsklinge/Nativ, Sternenschweif/Nativ, Riva/Nativ.
   Dort steht in LIESMICH_LINUX.txt mehr zu Spielständen, CD-Musik und Probenlog.
