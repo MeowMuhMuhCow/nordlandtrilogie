@@ -8,6 +8,15 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5w“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 27.12.2026 – Die Schicksalsklinge nativ 1.9, Linux 1.0.8 und Browser
+
+Danke an kurisuke und gitrys für die Hinweise und an Henne und alle Mitwirkenden von Bright-Eyes für den Quelltext der Heldenerschaffung.
+
+- Die Schicksalsklinge: Die Heldenerschaffung würfelt in der nativen Fassung und im Browser jetzt wie das Original. Bisher waren mit „Neue Werte“ gewürfelte Helden dort etwas zu gut, und jede Zaubersteigerung gelang. Die DOS-Fassung war nie betroffen. Vorhandene Helden und Spielstände laden weiter.
+- Die Schicksalsklinge im Browser: Die Gruppe läuft jetzt auch mit W, A, S und D.
+- Der Quelltext der Browserfassungen aller drei Spiele liegt jetzt in den Repositories im Ordner `Browser`.
+- Die DOS-Fassung bleibt bei 1.5w. Der Starter, Sternenschweif und Schatten über Riva sind unverändert.
+
 ## 26.12.2026 – Starter 1.7.1 für Linux
 
 Danke an Obi-Wahn: Er hat alle drei Spiele, den Starter und das Einrichtungsskript auf Fedora und auf dem Steam Deck getestet. Beides hier kommt von ihm.
