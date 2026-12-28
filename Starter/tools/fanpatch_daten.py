@@ -173,6 +173,8 @@ def shorten_version_title(ver: str, raw_title: str, body: str, spiel_id: str) ->
         if ver == "1.0":
             return "Erste Veröffentlichung der Bugfix-Fassung (248 behobene Fehler)"
     elif spiel_id == "sternenschweif":
+        if ver == "1.9":
+            return "Attacke oder Parade beim Stufenanstieg, Schlachtfeldfieber im Probenlog"
         if ver == "1.8":
             return "Speerwurf, Eigenschaften bei Verbündeten und Kampf-AP im Probenlog"
         if ver == "1.7":
@@ -434,7 +436,7 @@ def parse_table_bugfixes(
         zusatzfunktionen = [
             {
                 "titel": "Live-Probenlog (inkl. Stufenanstieg seit v1.3, Schaden und Ereignisse seit v1.5)",
-                "version": "v1.2 / v1.3 / v1.5 / v1.6 / v1.7 / v1.8",
+                "version": "v1.2 / v1.3 / v1.5 / v1.6 / v1.7 / v1.8 / v1.9",
                 "stufe": "ab Wichtige (Haken „Probenlog“)",
                 "text": (
                     "Zeigt live in einem zweiten Fenster neben dem Spiel (sowie in PROBEN.CSV und "
@@ -444,7 +446,7 @@ def parse_table_bugfixes(
                     "Würfe beim Stufenanstieg (Talente, Zauber, Eigenschaften, LE/AE-Wurf und AE-Tausch) mitgeschrieben. "
                     "Seit v1.5 wie in der Schicksalsklinge auch jeder Treffer mit Schaden, Zauberschaden mit Feuerbann und "
                     "Gardianum, Gegnerzauber, Gegenschlag und Patzerfolge, Lagerüberfall, Reisebegegnungen, Krankheiten, "
-                    "Regeneration, Göttergunst, Fallen und Stürze. Seit v1.6 auch Wege, Ebenen und angeforderte Kampfklänge. Seit v1.7 auch Begegnungswürfe ohne Treffer, feste Kampfnummern und Gegnerzauberwirkungen. Ab v1.8 auch verteilte Kampf-AP."
+                    "Regeneration, Göttergunst, Fallen und Stürze. Seit v1.6 auch Wege, Ebenen und angeforderte Kampfklänge. Seit v1.7 auch Begegnungswürfe ohne Treffer, feste Kampfnummern und Gegnerzauberwirkungen. Ab v1.8 auch verteilte Kampf-AP. Ab v1.9 auch das Schlachtfeldfieber von der Ansteckung bis zur Genesung."
                 ),
             },
             {

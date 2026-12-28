@@ -8,6 +8,15 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5w“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 28.12.2026 – Sternenschweif, Fanpatch v1.9, nativ 1.1 und Linux 1.0.3
+
+Danke an Andrean für die Hinweise und Tests.
+
+- Sternenschweif: Beim Stufenanstieg wählt man ab WICHTIG nach einem gelungenen Nahkampftalent selbst zwischen Attacke und Parade. Im Original stieg immer nur die Attacke. Das automatische Steigern gleicht den niedrigeren Wert an.
+- Der Probenlog zeigt beim Schlachtfeldfieber auch die Ansteckung nach dem Kampf, den Beginn der Wirkung und die Genesung.
+- Andrean hat 48 von 237 Korrekturen bestätigt. 101 sind nicht gezielt prüfbar, 88 offen.
+- Der Starter, Die Schicksalsklinge und Schatten über Riva sind unverändert.
+
 ## 27.12.2026 – Die Schicksalsklinge nativ 1.9, Linux 1.0.8 und Browser
 
 Danke an kurisuke und gitrys für die Hinweise und an Henne und alle Mitwirkenden von Bright-Eyes für den Quelltext der Heldenerschaffung.

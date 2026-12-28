@@ -1,9 +1,21 @@
 {
   "spiel_id": "sternenschweif",
   "spiel_name": "Sternenschweif",
-  "aktuelle_version": "v1.8",
+  "aktuelle_version": "v1.9",
   "github_url": "https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.9",
+      "datum": "28.12.2026",
+      "titel": "Attacke oder Parade beim Stufenanstieg, Schlachtfeldfieber im Probenlog",
+      "text": "48 von 237 im Spiel geprüft, 101 nicht gezielt prüfbar, 88 offen.\n- Beim Stufenanstieg wählt man ab WICHTIG nach einem gelungenen Nahkampftalent selbst zwischen Attacke und Parade (Nr. 371). Das automatische Steigern gleicht den niedrigeren Wert an. Der Hinweis kam von Andrean.\n- Der Probenlog zeigt beim Schlachtfeldfieber jetzt auch die Ansteckung nach dem Kampf, den Beginn der Wirkung (KK −5) und die Genesung (KK +5). Beim Stufenanstieg steht dabei, ob Attacke oder Parade gestiegen ist. Beides gilt auch im Original mit Probenlog.",
+      "korrekturen": [
+        {
+          "nr": "371",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.8",
       "datum": "20.12.2026",
@@ -1445,7 +1457,7 @@
       "nr": "43",
       "titel": "Steinbock frisst die letzte Süßigkeit umsonst",
       "was_war_falsch": "Bietet man dem Steinbock die letzte Lakritze oder das letzte Bonbon an, ist es weg, aber er nimmt das Angebot nicht an.",
-      "so_pruefst_du_es": "Mit genau 1 Lakritze (oder 1 Bonbon) im Gepäck Weg 114 (Gebirge, Steinbock auf schmalem Pfad) bereisen, „IHM ETWAS ZU FRESSEN HINWERFEN?“ wählen und die Süßigkeit werfen. Original ist sie weg, aber der Steinbock schleudert sie als „UNNÜTZES DING“ den Hang hinunter und bleibt stehen. Mit Fix frisst er sie, die Szene mit den verklebten Zähnen kommt, und der Weg ist frei. Mit 2 oder mehr Stück klappt es auch im Original. offen",
+      "so_pruefst_du_es": "Mit genau 1 Lakritze (oder 1 Bonbon) im Gepäck Weg 114 (Gebirge, Steinbock auf schmalem Pfad) bereisen, „IHM ETWAS ZU FRESSEN HINWERFEN?“ wählen und die Süßigkeit werfen. Original ist sie weg, aber der Steinbock schleudert sie als „UNNÜTZES DING“ den Hang hinunter und bleibt stehen. Mit Fix frisst er sie, die Szene mit den verklebten Zähnen kommt, und der Weg ist frei. Mit 2 oder mehr Stück klappt es auch im Original. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
       "bereich": "Reise & Ereignisse (27)",
@@ -1635,7 +1647,7 @@
       "nr": "101",
       "titel": "Kräuterstelle an Weg 41: Zähler ohne Grenze",
       "was_war_falsch": "Der Wirselkraut-Fund an einem Weg bei Finsterkoppen wird mit jeder Durchreise schwerer, nach sehr vielen Durchreisen schwankt die Schwierigkeit.",
-      "so_pruefst_du_es": "Weg 41 (Steppe, laut BUGFIXES bei Finsterkoppen) bereisen und den Zuschlag der Pflanzenkunde-Probe ansehen (+3 je Durchreise, in beiden Fassungen). Der Unterschied kommt erst nach über 40 Durchreisen: Original zählt weiter und kippt nach 127 ins Negative, die Probe wird plötzlich leicht. Mit Fix bleibt der Zähler bei 40 (Zuschlag +125). Probenlog: Talentprobe Pflanzenkunde (Zuschlag). offen",
+      "so_pruefst_du_es": "Weg 41 (Steppe, laut BUGFIXES bei Finsterkoppen) bereisen und den Zuschlag der Pflanzenkunde-Probe ansehen (+3 je Durchreise, in beiden Fassungen). Der Unterschied kommt erst nach über 40 Durchreisen: Original zählt weiter und kippt nach 127 ins Negative, die Probe wird plötzlich leicht. Mit Fix bleibt der Zähler bei 40 (Zuschlag +125). Probenlog: Talentprobe Pflanzenkunde (Zuschlag). ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
       "bereich": "Reise & Ereignisse (27)",
@@ -2255,7 +2267,7 @@
       "nr": "98",
       "titel": "Schlafender NSC steht wach im Kampf",
       "was_war_falsch": "Schläft ein NSC bei einem Überfall, steht er bei kleiner Gruppe trotzdem wach im Kampf.",
-      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Ob ein Held im Kampf schläft, entscheidet sein eigener Merker (asleep), den das Lager beim Überfall setzt (OVL072 camp_wake_up) und den der Kampfaufbau nie löscht; der falsch indizierte Merker in der Aufstellung (f->heroes[i] statt [6]) wird nur zusätzlich gesetzt. Ein schlafender NSC schläft deshalb auch im Original. Die übrigen Teile (Zeile 24 bei der Aufstellung, Grenzprüfung vor dem Zugriff) wirken nur, wenn der Eintrittspunkt nahe am Feldrand liegt. Probenlog (Ereignisse): Überfallwurf im Lager. offen",
+      "so_pruefst_du_es": "Im Spiel nicht sichtbar: Ob ein Held im Kampf schläft, entscheidet sein eigener Merker (asleep), den das Lager beim Überfall setzt (OVL072 camp_wake_up) und den der Kampfaufbau nie löscht; der falsch indizierte Merker in der Aufstellung (f->heroes[i] statt [6]) wird nur zusätzlich gesetzt. Ein schlafender NSC schläft deshalb auch im Original. Die übrigen Teile (Zeile 24 bei der Aufstellung, Grenzprüfung vor dem Zugriff) wirken nur, wenn der Eintrittspunkt nahe am Feldrand liegt. Probenlog (Ereignisse): Überfallwurf im Lager. nicht gezielt prüfbar",
       "stufe": "Wichtig",
       "exploit": false,
       "bereich": "Kampf (24)",
@@ -2658,7 +2670,7 @@
       "so_pruefst_du_es": "Privater Stand TALENT2 mit Arva. Automatisch steigern. Schwerter steigt im Original zweimal, ab WICHTIG einmal. Stufenanstieg mit automatischem Steigern (Anfängermodus). Im Probenlog zählen, wie oft dasselbe Talent in dieser Stufe erfolgreich steigt. Original greift die Höchstzahl je Talent nie, ein Talent kann öfter steigen als erlaubt, und nach einem Erfolg bricht es früher ab (Fehlversuchszähler bleibt auf 1). Mit Fix steigt jedes Talent höchstens so oft wie erlaubt. offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2668,7 +2680,7 @@
       "so_pruefst_du_es": "Einen Helden Shurinknollengift trinken lassen (Gegenstand benutzen) und warten, bis KK und GE gesunken sind. Dann die Vergiftung heilen (Gegengift, Belmart) bzw. abklingen lassen und rasten, dabei KK/GE im Heldenbogen beobachten. Original kommt ein verlorener Punkt nur alle 128 Zeittakte zurück (wenn der Zähler überläuft), mit Fix alle 12, also etwa zehnmal so schnell. Testhilfe: Testspielstand SHURIN. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2678,7 +2690,7 @@
       "so_pruefst_du_es": "Heldenerschaffung, „Werte ändern“. Gute Eigenschaften senken (jedes Senken hebt schlechte um 2), bis die schlechten Eigenschaften fast alle bei 8 sind (zusammen höchstens 1 Punkt darunter). Original kommt dann sofort „LEIDER IST KEINERLEI ÄNDERUNG MEHR MÖGLICH!“, auch wenn man gute Eigenschaften noch heben könnte (gegen Senken der schlechten). Dasselbe gilt, wenn alle guten Eigenschaften auf 13 stehen. Mit Fix geht es weiter, solange eine der beiden Verschiebungen möglich ist. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2688,7 +2700,7 @@
       "so_pruefst_du_es": "Ein Held hat Blaue Keuche (entsteht zu 5 % je Tag aus Dumpfschädel). Weiterreisen bzw. rasten, bis sich jemand ansteckt (20 % je Held und Tag, solange keine Erholung eintritt). Original erkranken die anderen an Dumpfschädel, mit Fix an Blauer Keuche. Im Heldenbogen bei den Krankheiten zu sehen. Testhilfe: Testspielstand KEUCHE. Von uns im Port nachgestellt (KEUCHE, Krankheitstag ausgelöst): bei gleichen Würfen (98, 58, 89, 86, 61) prüft das Original die Gefährten auf Dumpfschädel, mit Fix auf Blaue Keuche. Probenlog (Ereignisse): Krankheitsprobe/Ansteckung und Krankheitsverlauf. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2698,7 +2710,7 @@
       "so_pruefst_du_es": "Privater Stand MAGIE161. Caldrin automatisch steigern lassen. Die ersten Zauber sind im Original Blitz, Blitz, Eisenrost. Ab WICHTIG sind es Blitz, Eisenrost, Fulminictus. Stufenanstieg einer Hexe, eines Druiden, eines Magiers oder eines Elfen mit automatischem Steigern, die Zauberversuche im Probenlog ansehen. Original wird beim Magier der erste Schulzauber je Runde zweimal versucht, und bei Hexe/Druide/Elf beginnt die erste Typzauber-Schleife ab der zweiten Runde mitten in der Liste, frühe Zauber werden übergangen. Bei Hexe und Druide fehlt außerdem der dritte Durchgang. Mit Fix kommt jeder Zauber der Listen der Reihe nach je einmal dran. offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2708,7 +2720,7 @@
       "so_pruefst_du_es": "In der Schicksalsklinge einen Magier (oder eine Hexe) mit Stab bzw. Besen in der Hand und vollem Rucksack (16 Plätze, keine Schlüssel) speichern und in Sternenschweif importieren. Original: Rucksackplatz 1 fehlt danach. Mit Fix: alles da, der neue Stab bzw. Besen liegt in der Hand. Ist ein Rucksackplatz frei, verliert keine Fassung etwas. Geldteil: Ein Held mit negativem Geld im DSA-1-Stand hat im Original danach 10 Dukaten, mit Fix 0. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2718,7 +2730,7 @@
       "so_pruefst_du_es": "In der Wildnis oder im Dungeon (nicht in der Herberge) 8 Stunden rasten und Hunger/Durst im Heldenbogen vorher und nachher vergleichen. Original steigt der Hunger beim Rasten gar nicht (2/3 bzw. 1/3 wird zu 0) und der Durst nur, wenn der Hungerzeitgeber abgelaufen ist. Mit Fix steigt der Hunger um etwa 2/3 Punkt je Stunde, der Durst um 2/3 bzw. 4/3 (zufällig gerundet). offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2728,7 +2740,7 @@
       "so_pruefst_du_es": "Stadt, „Talent anwenden“ → Tanzen mit einem Helden, der viel Musizieren und wenig Tanzen hat (oder umgekehrt). Original wird auf Musizieren geprobt (ein guter Musiker verdient auch beim Tanzen 100…300 Heller), mit Fix auf Tanzen. Probenlog: Talentprobe Tanzen (Original zeigt Musizieren). ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2738,7 +2750,7 @@
       "so_pruefst_du_es": "Ein Held mit Tollwut bekommt ab Tag 3 einen Anfall („… HAT PLÖTZLICH SCHAUM VOR DEM MUND …“), „BERUHIGT HABT?“ wählen. Im Probenlog stehen die CH-Proben aller Helden. Original: bestehen alle, kommt „ES GELINGT EUCH NICHT, … ZU BERUHIGEN.“, scheitert einer, gelingt es. Mit Fix gelingt es nur, wenn alle bestehen. Testhilfe: Testspielstand TOLLWUT oder TEST-Fassung (Tollwut sicher). offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2748,7 +2760,17 @@
       "so_pruefst_du_es": "💰 Im Heldenbogen dreimal Atmonblüten essen. Jede belegt zehn der 20 Plätze und erhöht zehn Talente um je 2. Nach fünf Stunden mit den Ausgangswerten vergleichen. Im Original können verdrängte Boni bleiben. Ab WICHTIG werden sie zurückgenommen. Talentänderungen erfolgen still, auch beim Verdrängen und Ablauf. Die Wertmeldung etwa für MR beim Menchalkaktus ist hier kein Prüfmerkmal. Ein allgemeiner Verzehrtext ist bei eingeschalteter Meldung vorgesehen. Warum auch er bei Andrean fehlte, ist offen. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
+      "herkunft": ""
+    },
+    {
+      "nr": "371",
+      "titel": "Stufenanstieg: Kampftalent steigert immer die Attacke",
+      "was_war_falsch": "Steigert man beim Stufenanstieg ein Nahkampftalent, wächst im Original immer nur die Attacke, die Parade nie. Teil 1 und Teil 3 fragen an dieser Stelle, nur in Sternenschweif fehlt die Abfrage.",
+      "so_pruefst_du_es": "Beim Stufenanstieg von Hand ein Nahkampftalent steigern (Waffenlos bis Zweihänder). Nach „Gelungen!“ fragt das Spiel mit Fix nach Attacke oder Parade und zeigt beide Werte. Abbrechen geht nicht, die Frage kommt dann wieder. Danach im Heldenbogen die Kampfwerte vergleichen, nur der gewählte Wert ist um 1 höher. Automatisches Steigern erhöht die Parade, wenn die Attacke höher ist, sonst die Attacke. Bei Schuss- und Wurfwaffen kommt keine Frage. Probenlog (Stufenanstieg): „auf Attacke“ oder „auf Parade“, im Original mit Probenlog steht immer Attacke. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2758,7 +2780,7 @@
       "so_pruefst_du_es": "",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2768,7 +2790,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar. Normalerweise sind die Versuche vorher verbraucht. ALLES begrenzt den Zugriff auf 25 Talente und 45 Zauber. Mehrfache Einträge bleiben absichtlich erhalten. Die Steigerungsliste erläutert Reihenfolge und Grenzen für jeden Typ. offen",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2778,7 +2800,7 @@
       "so_pruefst_du_es": "Talent Schätzen auf einen sehr billigen Gegenstand (Wert unter 2 Heller, halber Wert ergibt 0) anwenden, bis die Probe misslingt. Original nennt dann einen Preis von 0, mit Fix mindestens 1 Heller (wie bei gelungener Probe). Der Alchimie-Teil (14. Rezept) ist nicht sichtbar. Probenlog: Talentprobe Schätzen. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2788,7 +2810,7 @@
       "so_pruefst_du_es": "Nicht erreichbar: Der Unterschied zwischen Vergleich mit und ohne Vorzeichen zeigt sich erst bei Eigenschaftswerten über 127, die es in der Erschaffung nicht gibt. nicht gezielt prüfbar",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2798,7 +2820,7 @@
       "so_pruefst_du_es": "Nicht sichtbar: Beim vierten Eintrag wird nur ein Byte hinter der Liste gelesen und das Ergebnis verworfen. Die Startausrüstung ist mit und ohne Fix gleich. nicht gezielt prüfbar",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2808,7 +2830,7 @@
       "so_pruefst_du_es": "Im fortgeschrittenen Modus im selben Entwurf vom Magier mit offenen Zauberversuchen zum Krieger wechseln. Beim nächsten manuellen Aufstieg die Talente abschließen. Original und WICHTIG können zur unbrauchbaren Zauberwahl führen. ALLES leert den Vorrat beim Aufstieg auch für ältere Helden. Magiebegabte behalten ihre Versuche. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2818,7 +2840,7 @@
       "so_pruefst_du_es": "Im privaten Stand SHURIN2 mit Yazinda während der Erholung nochmals Shurinknollengift trinken. Original lässt die Genesung weiterlaufen. ALLES beginnt eine neue Vergiftung und behält die noch ausstehenden KK- und GE-Gutschriften. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2828,7 +2850,7 @@
       "so_pruefst_du_es": "Mit DUMPF über Mitternacht rasten. Probenlog zum Krankheitsverlauf ansehen. Original und WICHTIG treffen bei W100 von 1 bis 4, ALLES von 1 bis 5. Nur die 5 ändert den Verlauf. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Helden & Werte (18)",
+      "bereich": "Helden & Werte (19)",
       "herkunft": ""
     },
     {
@@ -2865,7 +2887,7 @@
       "nr": "72",
       "titel": "Boron-Wunder: Totenerweckung viel zu häufig",
       "was_war_falsch": "Nach dem Boron-Wunder „Schutz vor Untoten“ erwecken weitere Boron-Wunder drei Tage lang fast immer einen toten Helden.",
-      "so_pruefst_du_es": "Mit einem toten Helden im Boron-Tempel Wunder erbitten, bis „BORON GEWÄHRT EUCH SCHUTZ VOR UNTOTEN.“ kommt, und innerhalb der folgenden 3 Tage weiter bitten. Im Original erweckt danach fast jedes gewährte Boron-Wunder den Toten („BORON SEI GEPRIESEN! ER SENDET … ZURÜCK …“). Mit Fix bleibt die Erweckung so selten wie sonst. Probenlog (Ereignisse): Wunderwurf im Tempel (W100 gegen Wert, Wunderwurf). offen",
+      "so_pruefst_du_es": "Mit einem toten Helden im Boron-Tempel Wunder erbitten, bis „BORON GEWÄHRT EUCH SCHUTZ VOR UNTOTEN.“ kommt, und innerhalb der folgenden 3 Tage weiter bitten. Im Original erweckt danach fast jedes gewährte Boron-Wunder den Toten („BORON SEI GEPRIESEN! ER SENDET … ZURÜCK …“). Mit Fix bleibt die Erweckung so selten wie sonst. Probenlog (Ereignisse): Wunderwurf im Tempel (W100 gegen Wert, Wunderwurf). ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
       "bereich": "Städte & Orte (16)",
@@ -2905,7 +2927,7 @@
       "nr": "186",
       "titel": "Stadtereignisse: Text fehlt, gleiche Antworten",
       "was_war_falsch": "Bei einem Stadtereignis erscheint ein Text nie, und zwei Antworten führen zum selben Text.",
-      "so_pruefst_du_es": "Gashok, nach dem Hinweis auf Valpor von Kuslik (Gespräch GASINFO2) zum ersten Mal an seiner Tür: „Na und?“ → „IHR SEHT GAR NICHT AUS WIE EIN MÖRDER …“ → „DIE ANDEREN ZUGEZOGENEN VIELLEICHT?“. Im Original verlangt er sofort Geld (2 D werden abgezogen) und nennt dann die beiden Namen („ERHOLT VON TIEFHUSEN … UND DEREGORN VON DONNERBACH …“). Mit Fix kommt beim ersten Mal kostenlos „ALSO WEDER ZU ERHOLT VON TIEFHUSEN NOCH ZU DEREGORN VON DONNERBACH PASSEN IHRE NAMEN …“. Teilfix: beim Wiederkommen (rematch) führen Antwort 2 und 3 weiter zum selben Text. offen",
+      "so_pruefst_du_es": "Gashok, nach dem Hinweis auf Valpor von Kuslik (Gespräch GASINFO2) zum ersten Mal an seiner Tür: „Na und?“ → „IHR SEHT GAR NICHT AUS WIE EIN MÖRDER …“ → „DIE ANDEREN ZUGEZOGENEN VIELLEICHT?“. Im Original verlangt er sofort Geld (2 D werden abgezogen) und nennt dann die beiden Namen („ERHOLT VON TIEFHUSEN … UND DEREGORN VON DONNERBACH …“). Mit Fix kommt beim ersten Mal kostenlos „ALSO WEDER ZU ERHOLT VON TIEFHUSEN NOCH ZU DEREGORN VON DONNERBACH PASSEN IHRE NAMEN …“. Teilfix: beim Wiederkommen (rematch) führen Antwort 2 und 3 weiter zum selben Text. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
       "bereich": "Städte & Orte (16)",
@@ -3158,7 +3180,7 @@
       "so_pruefst_du_es": "Magier mit Zauberstab, „Magie anwenden“ → „Stabzauber“ für den 1. oder 2. Stabzauber (21 bzw. 23 AE). Im Probenlog steht die Dreifachprobe: Original KL/KL/KL, mit Fix KL/KL/CH wie vorgesehen. Beim 3. und 4. Stabzauber (KL/CH/CH) gibt es keinen Unterschied. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3168,7 +3190,7 @@
       "so_pruefst_du_es": "Armatrutz mit genau 10 AE sprechen. Original fragt „UM WIEVIELE PUNKTE SOLL DER RÜSTSCHUTZ ERHÖHT WERDEN (MAX 4)?“ (kostet 16 AE), wählt man 4, steigt der RS um 4 und die AE fällt nur auf 0; mit Fix ist das Maximum 3 (9 AE). Bei einer Quadratzahl als AE (z. B. 9) gibt es keinen Unterschied. Probenlog: Zauberprobe Armatrutz. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3178,7 +3200,7 @@
       "so_pruefst_du_es": "Magier Stufe 5 mit 10 AE spricht Nihilatio Gravitas: Original „(… KÖNNTE MOMENTAN MAX. 5 SCHRITT SCHAFFEN)“ (25 AE), Stufe 5 gewählt gibt ein Feld von 10 Schritt und die AE fällt nur auf 0; mit Fix „MAX. 2 SCHRITT“. Umgekehrt Stufe 3 mit 50 AE: Original bis 10, mit Fix bis 3. Probenlog: Zauberprobe Nihilatio Gravitas. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3188,7 +3210,7 @@
       "so_pruefst_du_es": "Hexe mit 20 AE, einem anderen Helden fehlen 30 LE: Hexenspeichel, bei „WIEVIEL LE SOLL … VERSUCHEN BEI … ZU HEILEN?“ 20 eingeben. Original heilt er 30 LE, die AE fällt auf 0 (Kosten wären 60), mit Fix heilt er 10 LE für 20 AE (Kosten doppelt so hoch wie die Heilung, höchstens die vorhandene AE). Probenlog: Zauberprobe Hexenspeichel. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": true,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3198,7 +3220,7 @@
       "so_pruefst_du_es": "Mit Böser Blick einen Zweifeldgegner auf die eigene Seite holen. Ein weiterer Feind muss im Kampf bleiben. Eigenschaften seid gelesen auf das Vorderfeld und danach auf das Hinterfeld richten. Ab WICHTIG kommt auf beiden Feldern die Zauberprobe, bei Erfolg erscheinen die Werte. Im Original scheitern beide Ziele schon vor der Probe. Angriffe und andere gegnerische Sprüche bleiben gesperrt. Balsam braucht ein Heldenziel. offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3208,7 +3230,7 @@
       "so_pruefst_du_es": "Mit fehlender AE und 6 LE erfolgreich meditieren. Im Original gehen 1 LE und die eingesetzte 1 AE verloren. Der negative Rechenwert von −2 wird nicht als AE abgezogen. Bei 7 bzw. 8 LE verliert man bis zu 2 bzw. 3 LE ohne Ertrag. WICHTIG verhindert den nutzlosen LE-Abzug. Der Einsatz bleibt. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3218,7 +3240,7 @@
       "so_pruefst_du_es": "Gruppe aus mehreren Helden: Visibili sprechen („WIE LANGE (SPIELRUNDEN) SOLL … UNSICHTBAR WERDEN?“, 5 AE je Spielrunde), dann in einen Kampf laufen (Zufallsbegegnung oder fester Kampf). Original findet der Kampf statt, nur der Zaubernde ist unsichtbar, mit Fix sind alle lebenden Helden (auch der NSC) unsichtbar und der Kampf fällt aus. Eine Einzelheldin umgeht Kämpfe in beiden Fassungen. Probenlog: Zauberprobe Visibili. offen",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3228,7 +3250,7 @@
       "so_pruefst_du_es": "Im Kampf Gardianum sprechen. Der persönliche Schild hat eingesetzte AE plus Stufe. Danach den geschützten Helden von einem zweiten Helden mit Fulminictus oder Ignifaxius treffen lassen. Auch die Gegner auf Weg 7 bzw. 225 eignen sich. Ab WICHTIG wird nach Feuerbann der Schild bis zur Erschöpfung verbraucht. Die AE des Angreifers werden dadurch nicht gespart. Im Probenlog die einzelnen Abzüge vergleichen. Der Schild endet nach dem Kampf. ✅ im Spiel getestet",
       "stufe": "Wichtig",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3238,7 +3260,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar: Unter DOS erscheint die Meldung auch im Original immer richtig (die betroffene Variable erbt stets denselben Wert, nie den Auslöser des Fehlers). Die Behebung bleibt vorsorglich. nicht gezielt prüfbar",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3248,7 +3270,7 @@
       "so_pruefst_du_es": "Nicht gezielt prüfbar: Die Zauberseiten des Heldenbogens erreicht nur ein zauberkundiger Held, alle drei Wege dorthin prüfen den Heldentyp. Die Warnung „DIESER HELD BEHERRSCHT LEIDER KEINE ZAUBER.“ kommt in beiden Fassungen. nicht gezielt prüfbar",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3258,7 +3280,7 @@
       "so_pruefst_du_es": "Im Spiel nicht sichtbar: Die Schleife bricht für jede gültige Zaubernummer vor dem 13. Eintrag ab; der Lesezugriff hinter die Tabelle käme nur mit einer ungültigen Nummer zustande, die das Spiel nicht übergibt. nicht gezielt prüfbar",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3268,7 +3290,7 @@
       "so_pruefst_du_es": "Mit verbleibenden BP einen Fulminictus wählen und auf das eigene Feld zielen. Das Original sucht mögliche Standorte. ALLES meldet das unzulässige Selbstziel und kehrt zur Auswahl zurück. Erlaubte Selbstzauber bleiben verfügbar. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3278,7 +3300,7 @@
       "so_pruefst_du_es": "Im Kampf einen Helden mit niedrigem Zauberwert auf einen Gegner zielen lassen. Original und WICHTIG überspringen die Probe. ALLES prüft KL/IN/GE. Bei Misserfolg bleibt die Blendung aus und es werden regulär 2 statt 5 AE berechnet. Selbstziele bleiben unzulässig. Im Probenlog nach Blitz suchen. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3288,7 +3310,7 @@
       "so_pruefst_du_es": "Außerhalb des Kampfes Spurlos mit niedrigem Zauberwert sprechen. Erst ALLES zeigt die Probe auf IN/GE/GE im Probenlog. Bei Misserfolg werden regulär 3 statt 7 AE berechnet. Ein gelungener Zauber meldet wie bisher den Erfolg. Eine Auswertung von Spuren gibt es nicht. ✅ im Spiel getestet",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3298,7 +3320,7 @@
       "so_pruefst_du_es": "Im Kampf einen normalen oder magischen Speer aus der Entfernung werfen. Im Probenlog steht im Original und in WICHTIG Schusswaffen, in ALLES und TEST Wurfwaffen. Im Inventar bleibt die Waffenart Speere. offen",
       "stufe": "nur Alle",
       "exploit": false,
-      "bereich": "Magie (14)",
+      "bereich": "Magie (15)",
       "herkunft": ""
     },
     {
@@ -3425,9 +3447,9 @@
   "zusatzfunktionen": [
     {
       "titel": "Live-Probenlog (inkl. Stufenanstieg seit v1.3, Schaden und Ereignisse seit v1.5)",
-      "version": "v1.2 / v1.3 / v1.5 / v1.6 / v1.7 / v1.8",
+      "version": "v1.2 / v1.3 / v1.5 / v1.6 / v1.7 / v1.8 / v1.9",
       "stufe": "ab Wichtige (Haken „Probenlog“)",
-      "text": "Zeigt live in einem zweiten Fenster neben dem Spiel (sowie in PROBEN.CSV und Probenlog_Sternenschweif.html) jede Probe: Eigenschaftsproben mit Wert, Zuschlag, W20 und Ergebnis, Talent- und Zauberproben mit allen drei Eigenschaften, jedem der drei W20 und Restpunkten, Fernkampf sowie jede Attacke und Parade im Kampf. Seit v1.3 werden auch alle Würfe beim Stufenanstieg (Talente, Zauber, Eigenschaften, LE/AE-Wurf und AE-Tausch) mitgeschrieben. Seit v1.5 wie in der Schicksalsklinge auch jeder Treffer mit Schaden, Zauberschaden mit Feuerbann und Gardianum, Gegnerzauber, Gegenschlag und Patzerfolge, Lagerüberfall, Reisebegegnungen, Krankheiten, Regeneration, Göttergunst, Fallen und Stürze. Seit v1.6 auch Wege, Ebenen und angeforderte Kampfklänge. Seit v1.7 auch Begegnungswürfe ohne Treffer, feste Kampfnummern und Gegnerzauberwirkungen. Ab v1.8 auch verteilte Kampf-AP."
+      "text": "Zeigt live in einem zweiten Fenster neben dem Spiel (sowie in PROBEN.CSV und Probenlog_Sternenschweif.html) jede Probe: Eigenschaftsproben mit Wert, Zuschlag, W20 und Ergebnis, Talent- und Zauberproben mit allen drei Eigenschaften, jedem der drei W20 und Restpunkten, Fernkampf sowie jede Attacke und Parade im Kampf. Seit v1.3 werden auch alle Würfe beim Stufenanstieg (Talente, Zauber, Eigenschaften, LE/AE-Wurf und AE-Tausch) mitgeschrieben. Seit v1.5 wie in der Schicksalsklinge auch jeder Treffer mit Schaden, Zauberschaden mit Feuerbann und Gardianum, Gegnerzauber, Gegenschlag und Patzerfolge, Lagerüberfall, Reisebegegnungen, Krankheiten, Regeneration, Göttergunst, Fallen und Stürze. Seit v1.6 auch Wege, Ebenen und angeforderte Kampfklänge. Seit v1.7 auch Begegnungswürfe ohne Treffer, feste Kampfnummern und Gegnerzauberwirkungen. Ab v1.8 auch verteilte Kampf-AP. Ab v1.9 auch das Schlachtfeldfieber von der Ansteckung bis zur Genesung."
     },
     {
       "titel": "Testfassung SCHWEIF_TEST_CHANCEN",
