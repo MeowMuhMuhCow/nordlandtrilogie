@@ -18,7 +18,7 @@ Alles an einem Ort für alle drei Teile der Nordlandtrilogie:
    - **DOS-Fassung patchen / In DOSBox spielen:** Erzeugt aus deiner deutschen GOG-Fassung fehlerbereinigte DOS-Programme (`Wichtige Fixes` und `Alle Fixes`), ohne deine Originaldateien zu verändern. Danach startet **„In DOSBox spielen“** die gewählte DOS-Fassung (`Original`, `Wichtige` oder `Alle`, inkl. Anzeige, Intro und Probenlog) direkt über deine GOG-DOSBox.
    - **Im Browser spielen:** Öffnet die Online-Fassung im Standardbrowser mit der gewählten Fix-Stufe (`?stufe=original|wichtig|alles`) und Intro-Einstellung.
 
-### Die Schicksalsklinge nativ 1.9
+### Die Schicksalsklinge nativ 1.10
 
 WICHTIG und ALLES erzeugen die korrigierte Kopie automatisch. SCHICK.DAT.ndp neben den Programmen lassen.
 

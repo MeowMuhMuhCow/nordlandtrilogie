@@ -6,7 +6,16 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 - Sternenschweif: https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md
 - Schatten über Riva: https://github.com/MeowMuhMuhCow/riva/blob/main/BUGFIXES.md
 
-Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5w“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5x“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
+
+## 31.12.2026 – Sternenschweif 1.10 und Die Schicksalsklinge 1.5x
+
+Danke an Andrean für die Hinweise und Tests und an gitrys für die Tippfehler.
+
+- **Sternenschweif nativ 1.2, Linux 1.0.4 und Browser:** Diese Fassungen haben bisher falsch gewürfelt, in allen Stufen. Ein W20 zeigte zum Beispiel nie 3, 7, 11, 15 oder 19. Jetzt fällt jede Zahl wie unter DOS. Manche Dungeonkämpfe blieben deshalb beim Start stehen, auch das ist behoben. Die DOS-Fassung war nie betroffen, vorhandene Spielstände laden weiter.
+- Sternenschweif, Fanpatch v1.10: 16 neue Korrekturen, zum Beispiel Zauber auf das hintere Feld großer Gegner, der Kobold in der Binge und Umkehren kurz vor dem Ziel. Der Probenlog nennt bei Dungeonkämpfen Dungeon, Feld und Gegner. 60 von 254 Korrekturen sind bestätigt, 105 nicht gezielt prüfbar, 89 offen.
+- Die Schicksalsklinge, Fanpatch v1.5x, nativ 1.10 und Linux 1.0.9: 81 Tippfehler in den Spieltexten sind berichtigt. Im Endkampf führt „Verlassen / Laden“ in ALLES sofort zur Auswahl des Spielstands. 281 von 316 Korrekturen sind bestätigt, 30 nicht gezielt prüfbar, fünf offen.
+- Der Starter und Schatten über Riva sind unverändert.
 
 ## 28.12.2026 – Sternenschweif, Fanpatch v1.9, nativ 1.1 und Linux 1.0.3
 
