@@ -8,6 +8,13 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5x“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 31.12.2026 – Aktualisierung aller drei Spiele
+
+- Schicksalsklinge 1.5y, Windows 1.11, Linux 1.0.10
+- Sternenschweif 1.11, Windows 1.3, Linux 1.0.5
+- Riva 1.0, Windows 1.1, Linux 1.0.3
+- Alle Pakete enthalten die GPL v3. Der Starter bleibt bei 1.7.
+
 ## 31.12.2026 – Sternenschweif 1.10 und Die Schicksalsklinge 1.5x
 
 Danke an Andrean für die Hinweise und Tests und an gitrys für die Tippfehler.

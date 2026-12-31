@@ -1,9 +1,37 @@
 {
   "spiel_id": "schicksalsklinge",
   "spiel_name": "Die Schicksalsklinge",
-  "aktuelle_version": "v1.5x",
+  "aktuelle_version": "v1.5y",
   "github_url": "https://github.com/MeowMuhMuhCow/schicksalsklinge/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.5y",
+      "datum": "31.12.2026",
+      "titel": "Jurge, Orkangriff, Hetmann, Eliane und Tavernen",
+      "text": "281 von 321 im Spiel geprüft, 30 nicht gezielt prüfbar, 10 offen.\nDie Ports behandeln fehlende Helden, Reiseunterbrechungen, Tasteneingaben und AdLib-Wiedergabe genauer.",
+      "korrekturen": [
+        {
+          "nr": "469",
+          "art": "neu"
+        },
+        {
+          "nr": "470",
+          "art": "neu"
+        },
+        {
+          "nr": "471",
+          "art": "neu"
+        },
+        {
+          "nr": "472",
+          "art": "neu"
+        },
+        {
+          "nr": "473",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.5x",
       "datum": "31.12.2026",
@@ -4754,6 +4782,56 @@
       "exploit": false,
       "bereich": "Gegenstände & Inventar (19)",
       "herkunft": ""
+    },
+    {
+      "nr": "469",
+      "titel": "Orkangriff zehn Tage zu früh",
+      "was_war_falsch": "Das Spiel endet schon am 17. Peraine im Jahr 17 Hal. Die Hinweise nennen den 27.",
+      "so_pruefst_du_es": "Ohne Sieg über den Orkchampion vom 16. auf den 17. und vom 26. auf den 27. Peraine warten. Erst beim zweiten Wechsel endet das Spiel. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.5y",
+      "herkunft": "gitrys"
+    },
+    {
+      "nr": "470",
+      "titel": "Zweite Zusage beim Hetmann",
+      "was_war_falsch": "Wer den baldigen Aufbruch verspricht, erhält den Auftrag trotzdem nicht.",
+      "so_pruefst_du_es": "Beim Hetmann die zweite Zusage wählen und den weiteren Auftrag mit der ersten Antwort vergleichen. Beide führen zur Annahme. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.5y",
+      "herkunft": "gitrys"
+    },
+    {
+      "nr": "471",
+      "titel": "Eliane wiederholt die Frage nach ihrer Identität",
+      "was_war_falsch": "Nach der hartnäckigen Nachfrage springt Eliane zurück zur Abweisung.",
+      "so_pruefst_du_es": "Bei Eliane Windenbek hartnäckig bleiben, bis sie sich zu erkennen gibt. Nun folgt die normale Vorstellung. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.5y",
+      "herkunft": "gitrys"
+    },
+    {
+      "nr": "472",
+      "titel": "Falsche Anrede für feste Informanten",
+      "was_war_falsch": "Auch bei bekannten Personen entscheidet ein Würfel über das Geschlecht.",
+      "so_pruefst_du_es": "In der Taverne nach Ragna oder Algrid und danach nach Jurge fragen. Über mehrere Versuche müssen die Anreden zur Person passen. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.5y",
+      "herkunft": "gitrys"
+    },
+    {
+      "nr": "473",
+      "titel": "Jurge wohnt in Skjal",
+      "was_war_falsch": "Das Schwarze Auge am Einsiedlersee nennt Breida.",
+      "so_pruefst_du_es": "Am Einsiedlersee ins Schwarze Auge schauen. Der Hinweis auf Jurge nennt Skjal. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Nachtrag 1.5y",
+      "herkunft": "gitrys"
     }
   ],
   "zusatzfunktionen": [

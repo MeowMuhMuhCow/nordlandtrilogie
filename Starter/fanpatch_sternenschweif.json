@@ -1,9 +1,29 @@
 {
   "spiel_id": "sternenschweif",
   "spiel_name": "Sternenschweif",
-  "aktuelle_version": "v1.10",
+  "aktuelle_version": "v1.11",
   "github_url": "https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.11",
+      "datum": "31.12.2026",
+      "titel": "Dragan, Kampfhunde und verärgerte Gesprächspartner",
+      "text": "60 von 257 im Spiel geprüft, 105 nicht gezielt prüfbar, 92 offen.\nDie Ports wechseln auch bei gleicher Titelnummer auf die andere CD.",
+      "korrekturen": [
+        {
+          "nr": "405",
+          "art": "neu"
+        },
+        {
+          "nr": "406",
+          "art": "neu"
+        },
+        {
+          "nr": "407",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.10",
       "datum": "31.12.2026",
@@ -3695,6 +3715,36 @@
       "stufe": "nur Alle",
       "exploit": false,
       "bereich": "Dialoge (7)",
+      "herkunft": ""
+    },
+    {
+      "nr": "405",
+      "titel": "Dragan behält die vierte Auskunft für sich",
+      "was_war_falsch": "Nach dem dritten Auftrag beendet Dragan das Gespräch schon nach einer neuen Antwort.",
+      "so_pruefst_du_es": "Nach dem dritten Auftrag zwei neue Themen erfragen. Auch nach Verlassen, Speichern und Laden ist die zweite Antwort noch möglich. Erst danach ist die Gruppe quitt. offen",
+      "stufe": "Wichtig",
+      "exploit": false,
+      "bereich": "Nachtrag 1.11",
+      "herkunft": "Zurgrimm"
+    },
+    {
+      "nr": "406",
+      "titel": "Nachrückende Kampfhunde belegen nur ein Feld",
+      "was_war_falsch": "Beim Nachrücken entscheidet die Grafik statt der Gegnerart über die Größe.",
+      "so_pruefst_du_es": "In FST152_3 oder FST152_4 auf nachrückende Kampfhunde warten. Hinter ihnen muss das zweite Feld belegt sein wie bei einem schon anfangs anwesenden Hund. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.11",
+      "herkunft": ""
+    },
+    {
+      "nr": "407",
+      "titel": "Der nächste Gesprächspartner bleibt länger verärgert",
+      "was_war_falsch": "Läuft der erste Eintrag ab, überspringt das Spiel den nachrückenden Partner.",
+      "so_pruefst_du_es": "Zwei Gesprächspartner kurz nacheinander verärgern. Nach Ablauf der Wartezeit beide erneut ansprechen. Der zweite verliert beim Ausscheiden des ersten keinen Zeitschritt. offen",
+      "stufe": "Alles",
+      "exploit": false,
+      "bereich": "Nachtrag 1.11",
       "herkunft": ""
     }
   ],
