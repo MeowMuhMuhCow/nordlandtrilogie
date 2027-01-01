@@ -1,9 +1,25 @@
 {
   "spiel_id": "sternenschweif",
   "spiel_name": "Sternenschweif",
-  "aktuelle_version": "v1.11",
+  "aktuelle_version": "v1.12",
   "github_url": "https://github.com/MeowMuhMuhCow/sternenschweif/blob/main/BUGFIXES.md",
   "versionen": [
+    {
+      "version": "v1.12",
+      "datum": "01.01.2027",
+      "titel": "Laden, Mühle in Gashok und Zwergenbinge",
+      "text": "75 von 259 im Spiel bestätigt, 106 nicht gezielt prüfbar, 78 offen.\nBeim Laden bleiben die Blickrichtung im Dungeon und die Rastdaten erhalten. Nach dem Ladebefehl im Reisekampf endet die alte Reise sofort. Auch die Antworten zur Mühle, die Pelzwände und das Portal der Zwergenbinge sind korrigiert. Nur in der DOS-Testfassung liegt die Schwelle für den Überfallwurf mit und ohne Wache bei 100. Esc beendet auch die zusätzlichen Filmszenen.",
+      "korrekturen": [
+        {
+          "nr": "408",
+          "art": "neu"
+        },
+        {
+          "nr": "409",
+          "art": "neu"
+        }
+      ]
+    },
     {
       "version": "v1.11",
       "datum": "31.12.2026",

@@ -8,6 +8,10 @@ Hier steht, was sich am Gesamtpaket und am gemeinsamen Starter `NORDLANDTRILOGIE
 
 Welche Fassung du gerade hast, zeigt der Starter oben neben dem Titel („Starter 1.7“) und auf jeder Spielkarte hinter dem Erscheinungsjahr („Fanpatch v1.5x“). Ein Klick auf „Fanpatch vX.Y“ öffnet den gesamten Verlauf und alle Fehlerkorrekturen direkt im Starter.
 
+## 01.01.2027 – Sternenschweif 1.12, Windows 1.4, Linux 1.0.6
+
+Beim Laden bleiben die Blickrichtung im Dungeon und die Rastdaten erhalten. Nach dem Ladebefehl im Reisekampf endet die alte Reise sofort. Auch die Antworten zur Mühle, die Pelzwände und das Portal der Zwergenbinge sind korrigiert. Nur in der DOS-Testfassung liegt die Schwelle für den Überfallwurf mit und ohne Wache bei 100. Esc beendet auch die zusätzlichen Filmszenen.
+
 ## 31.12.2026 – Aktualisierung aller drei Spiele
 
 - Schicksalsklinge 1.5y, Windows 1.11, Linux 1.0.10
